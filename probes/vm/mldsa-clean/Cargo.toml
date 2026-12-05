@@ -1,0 +1,11 @@
+[package]
+name = "mldsa-clean"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+pqcrypto-mldsa = { version = "0.1", default-features = false }
+pqcrypto-traits = "0.3"
+hex = "0.4"
+[features]
+avx2 = ["pqcrypto-mldsa/avx2"]
+[workspace]

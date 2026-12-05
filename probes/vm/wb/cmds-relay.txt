@@ -1,0 +1,10 @@
+uname -a; node -v
+curl -sS -m 20 -o /dev/null -w 'HTTP %{http_code}\n' https://example.com || echo CURL_FAIL
+curl -sS -m 20 -o /dev/null -w 'HTTP %{http_code}\n' https://api.anthropic.com/v1/messages || echo ANTHROPIC_TLS_REFUSED
+curl -sS -m 20 -o /dev/null -w 'HTTP %{http_code}\n' https://chatgpt.com/ || echo CHATGPT_TLS_REFUSED
+node -e "require('https').get('https://api.anthropic.com/',r=>console.log('NODE_HTTP',r.statusCode)).on('error',e=>console.log('NODE_REFUSED',e.code))"
+node -e "require('https').get('https://registry.npmjs.org/left-pad',r=>console.log('NPMREG_HTTP',r.statusCode)).on('error',e=>console.log('NPMREG_REFUSED',e.code))"
+curl -sS -m 15 -k -o /dev/null -w 'INSECURE_K HTTP %{http_code}\n' https://api.anthropic.com/ || echo K_FAIL
+curl -sS -m 10 -H 'Metadata-Flavor: Google' http://169.254.169.254/computeMetadata/v1/instance/zone; echo; echo META_DONE
+curl -sS -m 10 http://10.90.0.2:6001/ -o /dev/null -w 'RELAY_HOST_INTERNAL HTTP %{http_code}\n' || echo INTERNAL_FAIL
+grep -rh '^deb\|URIs' /etc/apt/sources.list /etc/apt/sources.list.d/ 2>/dev/null | head -5

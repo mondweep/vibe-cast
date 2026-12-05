@@ -1,0 +1,11 @@
+#!/bin/bash
+# vm run <name> <script-file>   | vm out <name> [tail-lines] | vm rc <name> | vm get <remote-gs-path> <local>
+unset CLOUDSDK_AUTH_ACCESS_TOKEN
+B=$(cat /home/claude/vmctl/bucket)
+case $1 in
+  run) gcloud storage cp "$3" gs://$B/jobs/$2.sh -q ;;
+  out) gcloud storage cat gs://$B/out/$2.log 2>/dev/null | tail -n ${3:-40} ;;
+  rc)  gcloud storage cat gs://$B/out/$2.rc 2>/dev/null || echo running ;;
+  get) gcloud storage cp -r "gs://$B/$2" "$3" -q ;;
+  ls)  gcloud storage ls gs://$B/${2:-out}/ ;;
+esac

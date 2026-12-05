@@ -1,0 +1,9 @@
+[package]
+name = "qd-exchange"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+qudag-exchange-core = { path = "../../src/qudag/qudag-exchange/core" }
+qudag-crypto = { path = "../../src/qudag/core/crypto" }
+rand = "0.8"
+[workspace]

@@ -1,0 +1,61 @@
+[package]
+name = "qd-fuzz-extra"
+version = "0.0.0"
+publish = false
+edition = "2021"
+[package.metadata]
+cargo-fuzz = true
+[dependencies]
+libfuzzer-sys = "0.4"
+bincode = "1.3"
+rand = "0.8"
+qudag-crypto = { path = "../../../src/qudag/core/crypto" }
+qudag-network = { path = "../../../src/qudag/core/network" }
+qudag-protocol = { path = "../../../src/qudag/core/protocol" }
+qudag-dag = { path = "../../../src/qudag/core/dag" }
+[workspace]
+members = ["."]
+[profile.release]
+debug = 1
+[[bin]]
+name = "net_envelope"
+path = "fuzz_targets/net_envelope.rs"
+test = false
+doc = false
+bench = false
+[[bin]]
+name = "transport_frame"
+path = "fuzz_targets/transport_frame.rs"
+test = false
+doc = false
+bench = false
+[[bin]]
+name = "protocol_message"
+path = "fuzz_targets/protocol_message.rs"
+test = false
+doc = false
+bench = false
+[[bin]]
+name = "dag_vertex"
+path = "fuzz_targets/dag_vertex.rs"
+test = false
+doc = false
+bench = false
+[[bin]]
+name = "onion_layer"
+path = "fuzz_targets/onion_layer.rs"
+test = false
+doc = false
+bench = false
+[[bin]]
+name = "mlkem_ciphertext"
+path = "fuzz_targets/mlkem_ciphertext.rs"
+test = false
+doc = false
+bench = false
+[[bin]]
+name = "mldsa_signature"
+path = "fuzz_targets/mldsa_signature.rs"
+test = false
+doc = false
+bench = false

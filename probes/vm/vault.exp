@@ -1,0 +1,13 @@
+#!/usr/bin/expect -f
+# usage: vault.exp <qudag> <password> <args...>
+set timeout 60
+set q [lindex $argv 0]; set pw [lindex $argv 1]; set rest [lrange $argv 2 end]
+log_user 1
+eval spawn $q vault $rest
+expect {
+  -nocase -re {password.*:} { send "$pw\r"; exp_continue }
+  -nocase -re {confirm.*:} { send "$pw\r"; exp_continue }
+  -nocase -re {\(y/n\)|\[y/n\]} { send "y\r"; exp_continue }
+  eof
+}
+catch wait result; exit [lindex $result 3]

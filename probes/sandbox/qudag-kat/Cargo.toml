@@ -1,0 +1,9 @@
+[package]
+name = "qudag-kat"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+qudag-crypto = { path = "../../src/qudag/core/crypto" }
+hex = "0.4"
+rand = "0.8"
+[workspace]

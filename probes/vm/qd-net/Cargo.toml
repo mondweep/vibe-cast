@@ -1,0 +1,8 @@
+[package]
+name = "qd-net"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+qudag-network = { path = "../../src/qudag/core/network" }
+tokio = { version = "1", features = ["full"] }
+[workspace]

@@ -1,0 +1,8 @@
+[package]
+name = "la-search"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+lean-agentic = { path = "../../src/lean-agentic/lean-agentic" }
+[profile.release]
+debug = false

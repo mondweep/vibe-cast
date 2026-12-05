@@ -1,0 +1,11 @@
+[package]
+name = "ruqu-probe"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+ruqu-core = { path = "../../src/ruqu/crates/ruqu-core" }
+rand = "0.8"
+rand_chacha = "0.3"
+[workspace]
+[profile.release]
+opt-level = 3
