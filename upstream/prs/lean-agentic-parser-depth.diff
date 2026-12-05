@@ -1,0 +1,146 @@
+diff --git a/leanr-syntax/src/parser.rs b/leanr-syntax/src/parser.rs
+index b4168f2..7095423 100644
+--- a/leanr-syntax/src/parser.rs
++++ b/leanr-syntax/src/parser.rs
+@@ -28,16 +28,49 @@ impl fmt::Display for ParseError {
+ 
+ impl std::error::Error for ParseError {}
+ 
++/// Default limit on expression nesting depth.
++///
++/// The parser is recursive descent, so every nested expression uses stack.
++/// Without a limit, input such as 10,000 nested parentheses overflows the
++/// stack and aborts the whole process. With the limit it returns a
++/// `ParseError` instead. 128 levels is deeper than hand-written Lean code
++/// needs and fits a 2 MiB thread stack even in debug builds, where each
++/// level costs roughly 13 KiB of stack. Use `with_max_depth` to change it.
++pub const DEFAULT_MAX_DEPTH: usize = 128;
++
+ /// Recursive descent parser
+ pub struct Parser {
+     tokens: Vec<Token>,
+     pos: usize,
++    depth: usize,
++    max_depth: usize,
+ }
+ 
+ impl Parser {
+     /// Create a new parser from tokens
+     pub fn new(tokens: Vec<Token>) -> Self {
+-        Self { tokens, pos: 0 }
++        Self {
++            tokens,
++            pos: 0,
++            depth: 0,
++            max_depth: DEFAULT_MAX_DEPTH,
++        }
++    }
++
++    /// Set the maximum expression nesting depth (see [`DEFAULT_MAX_DEPTH`]).
++    pub fn with_max_depth(mut self, max_depth: usize) -> Self {
++        self.max_depth = max_depth;
++        self
++    }
++
++    fn depth_error(&self) -> ParseError {
++        ParseError::new(
++            self.current().span,
++            format!(
++                "Expression nested too deeply (maximum depth is {})",
++                self.max_depth
++            ),
++        )
+     }
+ 
+     /// Parse a list of declarations
+@@ -315,14 +348,28 @@ impl Parser {
+ 
+     /// Parse an expression
+     pub fn parse_expr(&mut self) -> crate::Result<Expr> {
+-        self.parse_arrow_expr()
++        if self.depth >= self.max_depth {
++            return Err(self.depth_error());
++        }
++        self.depth += 1;
++        let result = self.parse_arrow_expr();
++        self.depth -= 1;
++        result
+     }
+ 
+     /// Parse arrow type: A -> B
+     fn parse_arrow_expr(&mut self) -> crate::Result<Expr> {
+         let mut expr = self.parse_forall_expr()?;
++        // Each arrow adds a level to the resulting tree, so a long chain
++        // also counts toward the depth limit (dropping a very deep tree
++        // recurses too).
++        let mut arrows = 0usize;
+ 
+         while self.check(&TokenKind::Arrow) {
++            arrows += 1;
++            if self.depth + arrows > self.max_depth {
++                return Err(self.depth_error());
++            }
+             let arrow_span = self.advance().span;
+             let to = self.parse_forall_expr()?;
+             let span = expr.span().to(to.span());
+@@ -778,4 +825,60 @@ mod tests {
+             _ => panic!("Expected inductive"),
+         }
+     }
++
++    // Regression tests for deeply nested input. Before the depth limit each
++    // of these overflowed the stack and aborted the process.
++
++    fn assert_depth_error(input: &str) {
++        match parse(input) {
++            Err(e) => assert!(
++                e.to_string().contains("nested too deeply"),
++                "unexpected error: {}",
++                e
++            ),
++            Ok(_) => panic!("expected a depth error"),
++        }
++    }
++
++    #[test]
++    fn test_deep_parens_rejected() {
++        let n = 10_000;
++        let input = format!("def x := {}y{}", "(".repeat(n), ")".repeat(n));
++        assert_depth_error(&input);
++    }
++
++    #[test]
++    fn test_unclosed_parens_rejected() {
++        let input = format!("def x := {}", "(".repeat(10_000));
++        assert_depth_error(&input);
++    }
++
++    #[test]
++    fn test_deep_lambdas_rejected() {
++        let input = format!("def x := {}y", "fun a => ".repeat(10_000));
++        assert_depth_error(&input);
++    }
++
++    #[test]
++    fn test_long_arrow_chain_rejected() {
++        let input = format!("axiom x : {}A", "A -> ".repeat(100_000));
++        assert_depth_error(&input);
++    }
++
++    #[test]
++    fn test_moderate_nesting_still_parses() {
++        let n = 100;
++        let input = format!("def x := {}y{}", "(".repeat(n), ")".repeat(n));
++        assert!(parse(&input).is_ok());
++        let input = format!("axiom x : {}A", "A -> ".repeat(100));
++        assert!(parse(&input).is_ok());
++    }
++
++    #[test]
++    fn test_custom_max_depth() {
++        let source = SourceFile::new(0, "test.lean".to_string(), "def x := ((y))".to_string());
++        let tokens = Lexer::new(source).tokenize();
++        assert!(Parser::new(tokens.clone()).with_max_depth(2).parse_decls().is_err());
++        assert!(Parser::new(tokens).with_max_depth(3).parse_decls().is_ok());
++    }
+ }

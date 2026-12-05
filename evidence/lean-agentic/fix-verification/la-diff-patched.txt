@@ -1,0 +1,11 @@
+unsound_accept: 0
+wrong_type: 0
+incomplete: 187
+    (A (L (S 0) (S 1)) (P (S 0) (V 0)))
+    (A (L (S 0) (V 0)) (P (S 0) (V 0)))
+    (A (L (S 3) (S 1)) (P (S 2) (S 1)))
+    (A (L (S 2) (V 0)) (P (S 1) (V 0)))
+    (A (L (S 1) (S 1)) (P (S 0) (S 0)))
+panics: 0
+{'total': 400000, 'both_reject': 397009, 'agree': 2804, 'la_type_unparsable': 0}
+mutation: {'well_typed_seeds': 1000, 'ill_typed_mutants': 982, 'rejected_by_la': 982} rate 1.0

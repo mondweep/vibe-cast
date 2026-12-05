@@ -1,0 +1,14 @@
+size 1: cumulative 6 tried, 0 accepted
+size 2: cumulative 6 tried, 0 accepted
+size 3: cumulative 114 tried, 0 accepted
+size 4: cumulative 114 tried, 0 accepted
+size 5: cumulative 4002 tried, 0 accepted
+size 6: cumulative 4002 tried, 0 accepted
+size 7: cumulative 178962 tried, 0 accepted
+size 8: cumulative 178962 tried, 0 accepted
+size 9: cumulative 8996946 tried, 0 accepted
+size 11 split (1,9): cumulative 167720658 tried, 0 accepted
+size 11 split (3,7): cumulative 224407698 tried, 0 accepted
+size 11 split (5,5): cumulative 269757330 tried, 0 accepted
+size 11 split (7,3): cumulative 326444370 tried, 0 accepted
+size 11 split (9,1): cumulative 485168082 tried, 0 accepted
