@@ -15,7 +15,7 @@ Upstream repositories were treated as untrusted and were only read and run here.
 
 | Path | What it is |
 |---|---|
-| `plan/` | The verification plan with claim IDs (02), the sandbox results (01), the VM prompt (03) and the meeting claims check |
+| `plan/` | The verification plan with claim IDs (02), the sandbox results (01) and the VM prompt (03) |
 | `probes/sandbox/` | Probes from the first (sandbox) pass, 4 Dec 2026 |
 | `probes/vm/` | Probes written for the VM pass, 5 Dec 2026 (oracles, differential checkers, fuzz targets, browser probes) |
 | `jobs/` | Every job script run on the VM, in order (`jNN-*.sh`) |
