@@ -67,8 +67,6 @@ pr() { # repo branch file apply-fn
 $(title_of "$HERE/$f")
 
 See the pull request description for details.
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 EOF
     gh auth setup-git >/dev/null 2>&1 || true
     git push -q "https://github.com/$ME/$name.git" "$br"
