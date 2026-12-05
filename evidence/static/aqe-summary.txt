@@ -1,0 +1,3 @@
+rvm/examples/agent-workbench aqe rc=1 error: unknown option '--json'
+qudag/integrations aqe rc=1 error: unknown option '--json'
+midstream/AIMDS aqe rc=1 error: unknown option '--json'

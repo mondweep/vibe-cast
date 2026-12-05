@@ -1,0 +1,6 @@
+spawn /home/assess/assess/src/qudag/target/release/qudag vault get probe-entry --show
+[2m2026-12-05T13:00:00.184692Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/commands.rs[0m[2m:[0m[2m1220:[0m Executing vault get command for label: probe-entry
+Enter master password: 
+[2m2026-12-05T13:00:00.184968Z[0m [32m INFO[0m ThreadId(01) [2mcore/vault/src/vault.rs[0m[2m:[0m[2m140:[0m Opening vault at: /home/assess/.qudag/vault.qdag
+Error getting entry: Command error: Failed to open vault: Invalid password
+get(wrong pw) rc=1

@@ -1,0 +1,14 @@
+spawn /home/assess/assess/src/qudag/target/release/qudag vault add probe-entry -u alice --generate
+[2m2026-12-05T12:59:59.874141Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/commands.rs[0m[2m:[0m[2m1168:[0m Executing vault add command for label: probe-entry
+Enter master password: 
+[2m2026-12-05T12:59:59.874421Z[0m [32m INFO[0m ThreadId(01) [2mcore/vault/src/vault.rs[0m[2m:[0m[2m140:[0m Opening vault at: /home/assess/.qudag/vault.qdag
+Generated password: AIf0ImfTOftmnOWW
+[2m2026-12-05T13:00:00.019572Z[0m [32m INFO[0m ThreadId(01) [2mcore/vault/src/dag_storage.rs[0m[2m:[0m[2m148:[0m Successfully added secret with label 'probe-entry'
+Correct-Horse-9!
+[2m2026-12-05T13:00:00.019946Z[0m [32m INFO[0m ThreadId(01) [2mcore/vault/src/vault.rs[0m[2m:[0m[2m212:[0m Added secret: probe-entry
+✓ Added password entry
+  Label: probe-entry
+  Username: alice
+  Password: [saved securely]
+Correct-Horse-9!
+add rc=0

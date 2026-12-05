@@ -1,0 +1,942 @@
+{
+  "version": "1.0.0",
+  "name": "ad",
+  "dependencies": {
+    "@claude-flow/aidefence": {
+      "version": "3.2.2",
+      "resolved": "https://registry.npmjs.org/@claude-flow/aidefence/-/aidefence-3.2.2.tgz",
+      "overridden": false,
+      "dependencies": {
+        "agentdb": {}
+      }
+    },
+    "aidefence": {
+      "version": "3.2.1",
+      "resolved": "https://registry.npmjs.org/aidefence/-/aidefence-3.2.1.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@ruvector/rvf": {
+          "version": "0.4.12",
+          "resolved": "https://registry.npmjs.org/@ruvector/rvf/-/rvf-0.4.12.tgz",
+          "overridden": false,
+          "dependencies": {
+            "@ruvector/rvf-node": {
+              "version": "0.4.7",
+              "resolved": "https://registry.npmjs.org/@ruvector/rvf-node/-/rvf-node-0.4.7.tgz",
+              "overridden": false
+            },
+            "@ruvector/rvf-solver": {
+              "version": "0.1.11",
+              "resolved": "https://registry.npmjs.org/@ruvector/rvf-solver/-/rvf-solver-0.1.11.tgz",
+              "overridden": false
+            },
+            "@ruvector/rvf-wasm": {
+              "version": "0.1.13",
+              "resolved": "https://registry.npmjs.org/@ruvector/rvf-wasm/-/rvf-wasm-0.1.13.tgz",
+              "overridden": false
+            }
+          }
+        },
+        "compression": {
+          "version": "1.8.2",
+          "resolved": "https://registry.npmjs.org/compression/-/compression-1.8.2.tgz",
+          "overridden": false,
+          "dependencies": {
+            "bytes": {
+              "version": "3.1.2",
+              "resolved": "https://registry.npmjs.org/bytes/-/bytes-3.1.2.tgz",
+              "overridden": false
+            },
+            "compressible": {
+              "version": "2.0.18",
+              "resolved": "https://registry.npmjs.org/compressible/-/compressible-2.0.18.tgz",
+              "overridden": false,
+              "dependencies": {
+                "mime-db": {
+                  "version": "1.54.0",
+                  "resolved": "https://registry.npmjs.org/mime-db/-/mime-db-1.54.0.tgz",
+                  "overridden": false
+                }
+              }
+            },
+            "debug": {
+              "version": "2.6.9",
+              "resolved": "https://registry.npmjs.org/debug/-/debug-2.6.9.tgz",
+              "overridden": false,
+              "dependencies": {
+                "ms": {
+                  "version": "2.0.0",
+                  "resolved": "https://registry.npmjs.org/ms/-/ms-2.0.0.tgz",
+                  "overridden": false
+                }
+              }
+            },
+            "destroy": {
+              "version": "1.2.0",
+              "resolved": "https://registry.npmjs.org/destroy/-/destroy-1.2.0.tgz",
+              "overridden": false
+            },
+            "negotiator": {
+              "version": "0.6.4",
+              "resolved": "https://registry.npmjs.org/negotiator/-/negotiator-0.6.4.tgz",
+              "overridden": false
+            },
+            "on-headers": {
+              "version": "1.1.0",
+              "resolved": "https://registry.npmjs.org/on-headers/-/on-headers-1.1.0.tgz",
+              "overridden": false
+            },
+            "safe-buffer": {
+              "version": "5.2.1",
+              "resolved": "https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.2.1.tgz",
+              "overridden": false
+            },
+            "vary": {
+              "version": "1.1.2",
+              "resolved": "https://registry.npmjs.org/vary/-/vary-1.1.2.tgz",
+              "overridden": false
+            }
+          }
+        },
+        "cors": {
+          "version": "2.8.6",
+          "resolved": "https://registry.npmjs.org/cors/-/cors-2.8.6.tgz",
+          "overridden": false,
+          "dependencies": {
+            "object-assign": {
+              "version": "4.1.1",
+              "resolved": "https://registry.npmjs.org/object-assign/-/object-assign-4.1.1.tgz",
+              "overridden": false
+            },
+            "vary": {
+              "version": "1.1.2"
+            }
+          }
+        },
+        "dotenv": {
+          "version": "16.6.1",
+          "resolved": "https://registry.npmjs.org/dotenv/-/dotenv-16.6.1.tgz",
+          "overridden": false
+        },
+        "express-rate-limit": {
+          "version": "7.5.1",
+          "resolved": "https://registry.npmjs.org/express-rate-limit/-/express-rate-limit-7.5.1.tgz",
+          "overridden": false,
+          "dependencies": {
+            "express": {
+              "version": "5.3.0"
+            }
+          }
+        },
+        "express": {
+          "version": "5.3.0",
+          "resolved": "https://registry.npmjs.org/express/-/express-5.3.0.tgz",
+          "overridden": false,
+          "dependencies": {
+            "accepts": {
+              "version": "2.0.0",
+              "resolved": "https://registry.npmjs.org/accepts/-/accepts-2.0.0.tgz",
+              "overridden": false,
+              "dependencies": {
+                "mime-types": {
+                  "version": "3.0.2"
+                },
+                "negotiator": {
+                  "version": "1.1.0",
+                  "resolved": "https://registry.npmjs.org/negotiator/-/negotiator-1.1.0.tgz",
+                  "overridden": false,
+                  "dependencies": {
+                    "content-type": {
+                      "version": "2.1.0"
+                    }
+                  }
+                }
+              }
+            },
+            "body-parser": {
+              "version": "2.4.0",
+              "resolved": "https://registry.npmjs.org/body-parser/-/body-parser-2.4.0.tgz",
+              "overridden": false,
+              "dependencies": {
+                "bytes": {
+                  "version": "3.1.2"
+                },
+                "content-type": {
+                  "version": "2.1.0"
+                },
+                "debug": {
+                  "version": "4.4.3",
+                  "resolved": "https://registry.npmjs.org/debug/-/debug-4.4.3.tgz",
+                  "overridden": false,
+                  "dependencies": {
+                    "ms": {
+                      "version": "2.1.3",
+                      "resolved": "https://registry.npmjs.org/ms/-/ms-2.1.3.tgz",
+                      "overridden": false
+                    }
+                  }
+                },
+                "http-errors": {
+                  "version": "2.0.1"
+                },
+                "iconv-lite": {
+                  "version": "0.7.3",
+                  "resolved": "https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.7.3.tgz",
+                  "overridden": false,
+                  "dependencies": {
+                    "safer-buffer": {
+                      "version": "2.1.2",
+                      "resolved": "https://registry.npmjs.org/safer-buffer/-/safer-buffer-2.1.2.tgz",
+                      "overridden": false
+                    }
+                  }
+                },
+                "on-finished": {
+                  "version": "2.4.2"
+                },
+                "qs": {
+                  "version": "6.17.1"
+                },
+                "raw-body": {
+                  "version": "3.0.2",
+                  "resolved": "https://registry.npmjs.org/raw-body/-/raw-body-3.0.2.tgz",
+                  "overridden": false,
+                  "dependencies": {
+                    "bytes": {
+                      "version": "3.1.2"
+                    },
+                    "http-errors": {
+                      "version": "2.0.1"
+                    },
+                    "iconv-lite": {
+                      "version": "0.7.3"
+                    },
+                    "unpipe": {
+                      "version": "1.0.0",
+                      "resolved": "https://registry.npmjs.org/unpipe/-/unpipe-1.0.0.tgz",
+                      "overridden": false
+                    }
+                  }
+                },
+                "type-is": {
+                  "version": "2.1.0"
+                }
+              }
+            },
+            "content-disposition": {
+              "version": "2.0.1",
+              "resolved": "https://registry.npmjs.org/content-disposition/-/content-disposition-2.0.1.tgz",
+              "overridden": false
+            },
+            "content-type": {
+              "version": "2.1.0",
+              "resolved": "https://registry.npmjs.org/content-type/-/content-type-2.1.0.tgz",
+              "overridden": false
+            },
+            "cookie-signature": {
+              "version": "1.2.2",
+              "resolved": "https://registry.npmjs.org/cookie-signature/-/cookie-signature-1.2.2.tgz",
+              "overridden": false
+            },
+            "cookie": {
+              "version": "0.7.2",
+              "resolved": "https://registry.npmjs.org/cookie/-/cookie-0.7.2.tgz",
+              "overridden": false
+            },
+            "debug": {
+              "version": "4.4.3",
+              "resolved": "https://registry.npmjs.org/debug/-/debug-4.4.3.tgz",
+              "overridden": false,
+              "dependencies": {
+                "ms": {
+                  "version": "2.1.3",
+                  "resolved": "https://registry.npmjs.org/ms/-/ms-2.1.3.tgz",
+                  "overridden": false
+                }
+              }
+            },
+            "depd": {
+              "version": "2.0.0",
+              "resolved": "https://registry.npmjs.org/depd/-/depd-2.0.0.tgz",
+              "overridden": false
+            },
+            "encodeurl": {
+              "version": "2.0.3",
+              "resolved": "https://registry.npmjs.org/encodeurl/-/encodeurl-2.0.3.tgz",
+              "overridden": false
+            },
+            "escape-html": {
+              "version": "1.0.3",
+              "resolved": "https://registry.npmjs.org/escape-html/-/escape-html-1.0.3.tgz",
+              "overridden": false
+            },
+            "etag": {
+              "version": "1.8.1",
+              "resolved": "https://registry.npmjs.org/etag/-/etag-1.8.1.tgz",
+              "overridden": false
+            },
+            "finalhandler": {
+              "version": "2.1.1",
+              "resolved": "https://registry.npmjs.org/finalhandler/-/finalhandler-2.1.1.tgz",
+              "overridden": false,
+              "dependencies": {
+                "debug": {
+                  "version": "4.4.3",
+                  "resolved": "https://registry.npmjs.org/debug/-/debug-4.4.3.tgz",
+                  "overridden": false,
+                  "dependencies": {
+                    "ms": {
+                      "version": "2.1.3",
+                      "resolved": "https://registry.npmjs.org/ms/-/ms-2.1.3.tgz",
+                      "overridden": false
+                    }
+                  }
+                },
+                "encodeurl": {
+                  "version": "2.0.3"
+                },
+                "escape-html": {
+                  "version": "1.0.3"
+                },
+                "on-finished": {
+                  "version": "2.4.2"
+                },
+                "parseurl": {
+                  "version": "1.3.3"
+                },
+                "statuses": {
+                  "version": "2.0.2"
+                }
+              }
+            },
+            "fresh": {
+              "version": "2.0.0",
+              "resolved": "https://registry.npmjs.org/fresh/-/fresh-2.0.0.tgz",
+              "overridden": false
+            },
+            "http-errors": {
+              "version": "2.0.1",
+              "resolved": "https://registry.npmjs.org/http-errors/-/http-errors-2.0.1.tgz",
+              "overridden": false,
+              "dependencies": {
+                "depd": {
+                  "version": "2.0.0"
+                },
+                "inherits": {
+                  "version": "2.0.4",
+                  "resolved": "https://registry.npmjs.org/inherits/-/inherits-2.0.4.tgz",
+                  "overridden": false
+                },
+                "setprototypeof": {
+                  "version": "1.2.0",
+                  "resolved": "https://registry.npmjs.org/setprototypeof/-/setprototypeof-1.2.0.tgz",
+                  "overridden": false
+                },
+                "statuses": {
+                  "version": "2.0.2"
+                },
+                "toidentifier": {
+                  "version": "1.0.1",
+                  "resolved": "https://registry.npmjs.org/toidentifier/-/toidentifier-1.0.1.tgz",
+                  "overridden": false
+                }
+              }
+            },
+            "merge-descriptors": {
+              "version": "2.0.0",
+              "resolved": "https://registry.npmjs.org/merge-descriptors/-/merge-descriptors-2.0.0.tgz",
+              "overridden": false
+            },
+            "mime-types": {
+              "version": "3.0.2",
+              "resolved": "https://registry.npmjs.org/mime-types/-/mime-types-3.0.2.tgz",
+              "overridden": false,
+              "dependencies": {
+                "mime-db": {
+                  "version": "1.54.0"
+                }
+              }
+            },
+            "on-finished": {
+              "version": "2.4.2",
+              "resolved": "https://registry.npmjs.org/on-finished/-/on-finished-2.4.2.tgz",
+              "overridden": false,
+              "dependencies": {
+                "ee-first": {
+                  "version": "1.1.1",
+                  "resolved": "https://registry.npmjs.org/ee-first/-/ee-first-1.1.1.tgz",
+                  "overridden": false
+                }
+              }
+            },
+            "once": {
+              "version": "1.4.0",
+              "resolved": "https://registry.npmjs.org/once/-/once-1.4.0.tgz",
+              "overridden": false,
+              "dependencies": {
+                "wrappy": {
+                  "version": "1.0.2",
+                  "resolved": "https://registry.npmjs.org/wrappy/-/wrappy-1.0.2.tgz",
+                  "overridden": false
+                }
+              }
+            },
+            "parseurl": {
+              "version": "1.3.3",
+              "resolved": "https://registry.npmjs.org/parseurl/-/parseurl-1.3.3.tgz",
+              "overridden": false
+            },
+            "proxy-addr": {
+              "version": "2.0.8",
+              "resolved": "https://registry.npmjs.org/proxy-addr/-/proxy-addr-2.0.8.tgz",
+              "overridden": false,
+              "dependencies": {
+                "forwarded": {
+                  "version": "0.2.0",
+                  "resolved": "https://registry.npmjs.org/forwarded/-/forwarded-0.2.0.tgz",
+                  "overridden": false
+                },
+                "ipaddr.js": {
+                  "version": "1.9.1",
+                  "resolved": "https://registry.npmjs.org/ipaddr.js/-/ipaddr.js-1.9.1.tgz",
+                  "overridden": false
+                }
+              }
+            },
+            "qs": {
+              "version": "6.17.1",
+              "resolved": "https://registry.npmjs.org/qs/-/qs-6.17.1.tgz",
+              "overridden": false,
+              "dependencies": {
+                "es-define-property": {
+                  "version": "1.0.1",
+                  "resolved": "https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.1.tgz",
+                  "overridden": false
+                },
+                "side-channel": {
+                  "version": "1.1.1",
+                  "resolved": "https://registry.npmjs.org/side-channel/-/side-channel-1.1.1.tgz",
+                  "overridden": false,
+                  "dependencies": {
+                    "es-errors": {
+                      "version": "1.3.0",
+                      "resolved": "https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz",
+                      "overridden": false
+                    },
+                    "object-inspect": {
+                      "version": "1.14.0",
+                      "resolved": "https://registry.npmjs.org/object-inspect/-/object-inspect-1.14.0.tgz",
+                      "overridden": false
+                    },
+                    "side-channel-list": {
+                      "version": "1.0.1",
+                      "resolved": "https://registry.npmjs.org/side-channel-list/-/side-channel-list-1.0.1.tgz",
+                      "overridden": false,
+                      "dependencies": {
+                        "es-errors": {
+                          "version": "1.3.0"
+                        },
+                        "object-inspect": {
+                          "version": "1.14.0"
+                        }
+                      }
+                    },
+                    "side-channel-map": {
+                      "version": "1.0.1",
+                      "resolved": "https://registry.npmjs.org/side-channel-map/-/side-channel-map-1.0.1.tgz",
+                      "overridden": false,
+                      "dependencies": {
+                        "call-bound": {
+                          "version": "1.0.4",
+                          "resolved": "https://registry.npmjs.org/call-bound/-/call-bound-1.0.4.tgz",
+                          "overridden": false,
+                          "dependencies": {
+                            "call-bind-apply-helpers": {
+                              "version": "1.0.2",
+                              "resolved": "https://registry.npmjs.org/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz",
+                              "overridden": false,
+                              "dependencies": {
+                                "es-errors": {
+                                  "version": "1.3.0"
+                                },
+                                "function-bind": {
+                                  "version": "1.1.2"
+                                }
+                              }
+                            },
+                            "get-intrinsic": {
+                              "version": "1.3.0"
+                            }
+                          }
+                        },
+                        "es-errors": {
+                          "version": "1.3.0"
+                        },
+                        "get-intrinsic": {
+                          "version": "1.3.0",
+                          "resolved": "https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.3.0.tgz",
+                          "overridden": false,
+                          "dependencies": {
+                            "call-bind-apply-helpers": {
+                              "version": "1.0.2"
+                            },
+                            "es-define-property": {
+                              "version": "1.0.1"
+                            },
+                            "es-errors": {
+                              "version": "1.3.0"
+                            },
+                            "es-object-atoms": {
+                              "version": "1.1.2",
+                              "resolved": "https://registry.npmjs.org/es-object-atoms/-/es-object-atoms-1.1.2.tgz",
+                              "overridden": false,
+                              "dependencies": {
+                                "es-errors": {
+                                  "version": "1.3.0"
+                                }
+                              }
+                            },
+                            "function-bind": {
+                              "version": "1.1.2",
+                              "resolved": "https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz",
+                              "overridden": false
+                            },
+                            "get-proto": {
+                              "version": "1.0.1",
+                              "resolved": "https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz",
+                              "overridden": false,
+                              "dependencies": {
+                                "dunder-proto": {
+                                  "version": "1.0.1",
+                                  "resolved": "https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz",
+                                  "overridden": false,
+                                  "dependencies": {
+                                    "call-bind-apply-helpers": {
+                                      "version": "1.0.2"
+                                    },
+                                    "es-errors": {
+                                      "version": "1.3.0"
+                                    },
+                                    "gopd": {
+                                      "version": "1.2.0"
+                                    }
+                                  }
+                                },
+                                "es-object-atoms": {
+                                  "version": "1.1.2"
+                                }
+                              }
+                            },
+                            "gopd": {
+                              "version": "1.2.0",
+                              "resolved": "https://registry.npmjs.org/gopd/-/gopd-1.2.0.tgz",
+                              "overridden": false
+                            },
+                            "has-symbols": {
+                              "version": "1.1.0",
+                              "resolved": "https://registry.npmjs.org/has-symbols/-/has-symbols-1.1.0.tgz",
+                              "overridden": false
+                            },
+                            "hasown": {
+                              "version": "2.0.4",
+                              "resolved": "https://registry.npmjs.org/hasown/-/hasown-2.0.4.tgz",
+                              "overridden": false,
+                              "dependencies": {
+                                "function-bind": {
+                                  "version": "1.1.2"
+                                }
+                              }
+                            },
+                            "math-intrinsics": {
+                              "version": "1.1.0",
+                              "resolved": "https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz",
+                              "overridden": false
+                            }
+                          }
+                        },
+                        "object-inspect": {
+                          "version": "1.14.0"
+                        }
+                      }
+                    },
+                    "side-channel-weakmap": {
+                      "version": "1.0.2",
+                      "resolved": "https://registry.npmjs.org/side-channel-weakmap/-/side-channel-weakmap-1.0.2.tgz",
+                      "overridden": false,
+                      "dependencies": {
+                        "call-bound": {
+                          "version": "1.0.4"
+                        },
+                        "es-errors": {
+                          "version": "1.3.0"
+                        },
+                        "get-intrinsic": {
+                          "version": "1.3.0"
+                        },
+                        "object-inspect": {
+                          "version": "1.14.0"
+                        },
+                        "side-channel-map": {
+                          "version": "1.0.1"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "range-parser": {
+              "version": "1.3.0",
+              "resolved": "https://registry.npmjs.org/range-parser/-/range-parser-1.3.0.tgz",
+              "overridden": false
+            },
+            "router": {
+              "version": "2.3.0",
+              "resolved": "https://registry.npmjs.org/router/-/router-2.3.0.tgz",
+              "overridden": false,
+              "dependencies": {
+                "debug": {
+                  "version": "4.4.3",
+                  "resolved": "https://registry.npmjs.org/debug/-/debug-4.4.3.tgz",
+                  "overridden": false,
+                  "dependencies": {
+                    "ms": {
+                      "version": "2.1.3",
+                      "resolved": "https://registry.npmjs.org/ms/-/ms-2.1.3.tgz",
+                      "overridden": false
+                    }
+                  }
+                },
+                "depd": {
+                  "version": "2.0.0"
+                },
+                "is-promise": {
+                  "version": "4.0.0",
+                  "resolved": "https://registry.npmjs.org/is-promise/-/is-promise-4.0.0.tgz",
+                  "overridden": false
+                },
+                "parseurl": {
+                  "version": "1.3.3"
+                },
+                "path-to-regexp": {
+                  "version": "8.4.2",
+                  "resolved": "https://registry.npmjs.org/path-to-regexp/-/path-to-regexp-8.4.2.tgz",
+                  "overridden": false
+                }
+              }
+            },
+            "send": {
+              "version": "1.2.1",
+              "resolved": "https://registry.npmjs.org/send/-/send-1.2.1.tgz",
+              "overridden": false,
+              "dependencies": {
+                "debug": {
+                  "version": "4.4.3",
+                  "resolved": "https://registry.npmjs.org/debug/-/debug-4.4.3.tgz",
+                  "overridden": false,
+                  "dependencies": {
+                    "ms": {
+                      "version": "2.1.3"
+                    }
+                  }
+                },
+                "encodeurl": {
+                  "version": "2.0.3"
+                },
+                "escape-html": {
+                  "version": "1.0.3"
+                },
+                "etag": {
+                  "version": "1.8.1"
+                },
+                "fresh": {
+                  "version": "2.0.0"
+                },
+                "http-errors": {
+                  "version": "2.0.1"
+                },
+                "mime-types": {
+                  "version": "3.0.2"
+                },
+                "ms": {
+                  "version": "2.1.3",
+                  "resolved": "https://registry.npmjs.org/ms/-/ms-2.1.3.tgz",
+                  "overridden": false
+                },
+                "on-finished": {
+                  "version": "2.4.2"
+                },
+                "range-parser": {
+                  "version": "1.3.0"
+                },
+                "statuses": {
+                  "version": "2.0.2"
+                }
+              }
+            },
+            "serve-static": {
+              "version": "2.2.1",
+              "resolved": "https://registry.npmjs.org/serve-static/-/serve-static-2.2.1.tgz",
+              "overridden": false,
+              "dependencies": {
+                "encodeurl": {
+                  "version": "2.0.3"
+                },
+                "escape-html": {
+                  "version": "1.0.3"
+                },
+                "parseurl": {
+                  "version": "1.3.3"
+                },
+                "send": {
+                  "version": "1.2.1"
+                }
+              }
+            },
+            "statuses": {
+              "version": "2.0.2",
+              "resolved": "https://registry.npmjs.org/statuses/-/statuses-2.0.2.tgz",
+              "overridden": false
+            },
+            "type-is": {
+              "version": "2.1.0",
+              "resolved": "https://registry.npmjs.org/type-is/-/type-is-2.1.0.tgz",
+              "overridden": false,
+              "dependencies": {
+                "content-type": {
+                  "version": "2.1.0"
+                },
+                "media-typer": {
+                  "version": "1.1.1",
+                  "resolved": "https://registry.npmjs.org/media-typer/-/media-typer-1.1.1.tgz",
+                  "overridden": false
+                },
+                "mime-types": {
+                  "version": "3.0.2"
+                }
+              }
+            },
+            "vary": {
+              "version": "1.1.2"
+            }
+          }
+        },
+        "helmet": {
+          "version": "7.2.0",
+          "resolved": "https://registry.npmjs.org/helmet/-/helmet-7.2.0.tgz",
+          "overridden": false
+        },
+        "prom-client": {
+          "version": "15.1.3",
+          "resolved": "https://registry.npmjs.org/prom-client/-/prom-client-15.1.3.tgz",
+          "overridden": false,
+          "dependencies": {
+            "@opentelemetry/api": {
+              "version": "1.10.0",
+              "resolved": "https://registry.npmjs.org/@opentelemetry/api/-/api-1.10.0.tgz",
+              "overridden": false
+            },
+            "tdigest": {
+              "version": "0.1.3",
+              "resolved": "https://registry.npmjs.org/tdigest/-/tdigest-0.1.3.tgz",
+              "overridden": false,
+              "dependencies": {
+                "bintrees": {
+                  "version": "1.0.2",
+                  "resolved": "https://registry.npmjs.org/bintrees/-/bintrees-1.0.2.tgz",
+                  "overridden": false
+                }
+              }
+            }
+          }
+        },
+        "winston": {
+          "version": "3.19.0",
+          "resolved": "https://registry.npmjs.org/winston/-/winston-3.19.0.tgz",
+          "overridden": false,
+          "dependencies": {
+            "@colors/colors": {
+              "version": "1.6.1",
+              "resolved": "https://registry.npmjs.org/@colors/colors/-/colors-1.6.1.tgz",
+              "overridden": false
+            },
+            "@dabh/diagnostics": {
+              "version": "2.0.9",
+              "resolved": "https://registry.npmjs.org/@dabh/diagnostics/-/diagnostics-2.0.9.tgz",
+              "overridden": false,
+              "dependencies": {
+                "@so-ric/colorspace": {
+                  "version": "1.1.6",
+                  "resolved": "https://registry.npmjs.org/@so-ric/colorspace/-/colorspace-1.1.6.tgz",
+                  "overridden": false,
+                  "dependencies": {
+                    "color": {
+                      "version": "5.0.3",
+                      "resolved": "https://registry.npmjs.org/color/-/color-5.0.3.tgz",
+                      "overridden": false,
+                      "dependencies": {
+                        "color-convert": {
+                          "version": "3.1.3",
+                          "resolved": "https://registry.npmjs.org/color-convert/-/color-convert-3.1.3.tgz",
+                          "overridden": false,
+                          "dependencies": {
+                            "color-name": {
+                              "version": "2.1.1",
+                              "resolved": "https://registry.npmjs.org/color-name/-/color-name-2.1.1.tgz",
+                              "overridden": false
+                            }
+                          }
+                        },
+                        "color-string": {
+                          "version": "2.1.4",
+                          "resolved": "https://registry.npmjs.org/color-string/-/color-string-2.1.4.tgz",
+                          "overridden": false,
+                          "dependencies": {
+                            "color-name": {
+                              "version": "2.1.1"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "text-hex": {
+                      "version": "1.0.0",
+                      "resolved": "https://registry.npmjs.org/text-hex/-/text-hex-1.0.0.tgz",
+                      "overridden": false
+                    }
+                  }
+                },
+                "enabled": {
+                  "version": "2.0.0",
+                  "resolved": "https://registry.npmjs.org/enabled/-/enabled-2.0.0.tgz",
+                  "overridden": false
+                },
+                "kuler": {
+                  "version": "2.0.0",
+                  "resolved": "https://registry.npmjs.org/kuler/-/kuler-2.0.0.tgz",
+                  "overridden": false
+                }
+              }
+            },
+            "async": {
+              "version": "3.2.6",
+              "resolved": "https://registry.npmjs.org/async/-/async-3.2.6.tgz",
+              "overridden": false
+            },
+            "is-stream": {
+              "version": "2.0.1",
+              "resolved": "https://registry.npmjs.org/is-stream/-/is-stream-2.0.1.tgz",
+              "overridden": false
+            },
+            "logform": {
+              "version": "2.7.0",
+              "resolved": "https://registry.npmjs.org/logform/-/logform-2.7.0.tgz",
+              "overridden": false,
+              "dependencies": {
+                "@colors/colors": {
+                  "version": "1.6.0",
+                  "resolved": "https://registry.npmjs.org/@colors/colors/-/colors-1.6.0.tgz",
+                  "overridden": false
+                },
+                "@types/triple-beam": {
+                  "version": "1.3.5",
+                  "resolved": "https://registry.npmjs.org/@types/triple-beam/-/triple-beam-1.3.5.tgz",
+                  "overridden": false
+                },
+                "fecha": {
+                  "version": "4.2.3",
+                  "resolved": "https://registry.npmjs.org/fecha/-/fecha-4.2.3.tgz",
+                  "overridden": false
+                },
+                "ms": {
+                  "version": "2.1.3",
+                  "resolved": "https://registry.npmjs.org/ms/-/ms-2.1.3.tgz",
+                  "overridden": false
+                },
+                "safe-stable-stringify": {
+                  "version": "2.5.0"
+                },
+                "triple-beam": {
+                  "version": "1.4.1"
+                }
+              }
+            },
+            "one-time": {
+              "version": "1.0.0",
+              "resolved": "https://registry.npmjs.org/one-time/-/one-time-1.0.0.tgz",
+              "overridden": false,
+              "dependencies": {
+                "fn.name": {
+                  "version": "1.1.0",
+                  "resolved": "https://registry.npmjs.org/fn.name/-/fn.name-1.1.0.tgz",
+                  "overridden": false
+                }
+              }
+            },
+            "readable-stream": {
+              "version": "3.6.2",
+              "resolved": "https://registry.npmjs.org/readable-stream/-/readable-stream-3.6.2.tgz",
+              "overridden": false,
+              "dependencies": {
+                "inherits": {
+                  "version": "2.0.4"
+                },
+                "string_decoder": {
+                  "version": "1.4.0",
+                  "resolved": "https://registry.npmjs.org/string_decoder/-/string_decoder-1.4.0.tgz",
+                  "overridden": false,
+                  "dependencies": {
+                    "safe-buffer": {
+                      "version": "5.2.1"
+                    }
+                  }
+                },
+                "util-deprecate": {
+                  "version": "1.0.2",
+                  "resolved": "https://registry.npmjs.org/util-deprecate/-/util-deprecate-1.0.2.tgz",
+                  "overridden": false
+                }
+              }
+            },
+            "safe-stable-stringify": {
+              "version": "2.5.0",
+              "resolved": "https://registry.npmjs.org/safe-stable-stringify/-/safe-stable-stringify-2.5.0.tgz",
+              "overridden": false
+            },
+            "stack-trace": {
+              "version": "0.0.10",
+              "resolved": "https://registry.npmjs.org/stack-trace/-/stack-trace-0.0.10.tgz",
+              "overridden": false
+            },
+            "triple-beam": {
+              "version": "1.4.1",
+              "resolved": "https://registry.npmjs.org/triple-beam/-/triple-beam-1.4.1.tgz",
+              "overridden": false
+            },
+            "winston-transport": {
+              "version": "4.9.0",
+              "resolved": "https://registry.npmjs.org/winston-transport/-/winston-transport-4.9.0.tgz",
+              "overridden": false,
+              "dependencies": {
+                "logform": {
+                  "version": "2.7.0"
+                },
+                "readable-stream": {
+                  "version": "3.6.2"
+                },
+                "triple-beam": {
+                  "version": "1.4.1"
+                }
+              }
+            }
+          }
+        },
+        "zod": {
+          "version": "4.6.7",
+          "resolved": "https://registry.npmjs.org/zod/-/zod-4.6.7.tgz",
+          "overridden": false
+        }
+      }
+    }
+  }
+}

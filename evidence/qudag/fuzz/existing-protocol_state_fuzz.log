@@ -1,0 +1,465 @@
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on build directory
+warning: unreachable call
+   --> /home/assess/assess/src/qudag/core/network/src/p2p.rs:185:10
+    |
+185 | #[derive(NetworkBehaviour)]
+    |          ^^^^^^^^^^^^^^^^
+    |          |
+    |          unreachable call
+    |          any code following this expression is unreachable
+    |
+    = note: `#[warn(unreachable_code)]` (part of `#[warn(unused)]`) on by default
+    = note: this warning originates in the derive macro `NetworkBehaviour` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: `qudag-network` (lib) generated 1 warning
+   Compiling qudag-fuzz v0.1.0 (/home/assess/assess/src/qudag/fuzz)
+error[E0432]: unresolved imports `qudag_protocol::state::StateSnapshot`, `qudag_protocol::message::ProtocolMessage`, `qudag_protocol::message::MessageHeader`, `qudag_protocol::node::NodeId`, `qudag_protocol::node::NodeStatus`, `qudag_protocol::config::ProtocolConfig`, `qudag_protocol::config::SecurityConfig`, `qudag_protocol::transaction`, `qudag_protocol::validation::Validator`, `qudag_protocol::synchronization::SyncManager`, `qudag_protocol::synchronization::SyncState`, `qudag_protocol::types::Hash`, `qudag_protocol::types::Timestamp`, `qudag_protocol::types::Nonce`
+  --> fuzz_targets/protocol_state_fuzz.rs:7:45
+   |
+ 7 |     state::{ProtocolState, StateTransition, StateSnapshot},
+   |                                             ^^^^^^^^^^^^^ no `StateSnapshot` in `state`
+ 8 |     message::{ProtocolMessage, MessageType, MessageHeader},
+   |               ^^^^^^^^^^^^^^^               ^^^^^^^^^^^^^ no `MessageHeader` in `message`
+   |               |
+   |               no `ProtocolMessage` in `message`
+ 9 |     node::{Node, NodeId, NodeStatus},
+   |                  ^^^^^^  ^^^^^^^^^^ no `NodeStatus` in `node`
+   |                  |
+   |                  no `NodeId` in `node`
+10 |     coordinator::Coordinator,
+11 |     config::{ProtocolConfig, SecurityConfig},
+   |              ^^^^^^^^^^^^^^  ^^^^^^^^^^^^^^ no `SecurityConfig` in `config`
+   |              |
+   |              no `ProtocolConfig` in `config`
+12 |     transaction::{Transaction, TransactionPool},
+   |     ^^^^^^^^^^^ could not find `transaction` in `qudag_protocol`
+13 |     validation::{Validator, ValidationResult},
+   |                  ^^^^^^^^^ no `Validator` in `validation`
+14 |     synchronization::{SyncManager, SyncState},
+   |                       ^^^^^^^^^^^  ^^^^^^^^^
+   |                       |
+   |                       no `SyncManager` in `synchronization`
+15 |     types::{Hash, Timestamp, Nonce},
+   |             ^^^^  ^^^^^^^^^  ^^^^^
+   |
+   = help: consider importing this struct instead:
+           qudag_protocol::rpc_server::NodeStatus
+   = help: consider importing this struct instead:
+           qudag_protocol::ProtocolConfig
+help: a similar name exists in the module
+   |
+ 8 -     message::{ProtocolMessage, MessageType, MessageHeader},
+ 8 +     message::{ProtocolVersion, MessageType, MessageHeader},
+   |
+help: a similar name exists in the module
+   |
+ 9 -     node::{Node, NodeId, NodeStatus},
+ 9 +     node::{Node, Node, NodeStatus},
+   |
+
+error[E0532]: expected tuple struct or tuple variant, found unit variant `ValidationResult::Invalid`
+   --> fuzz_targets/protocol_state_fuzz.rs:267:16
+    |
+267 |             Ok(ValidationResult::Invalid(reason)) => {
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+   ::: /home/assess/assess/src/qudag/core/protocol/src/validation.rs:33:5
+    |
+ 28 | pub enum ValidationResult {
+...
+ 33 |     Invalid,
+    |     ------- `ValidationResult::Invalid` defined here
+    |
+help: use the unit struct syntax instead
+    |
+267 -             Ok(ValidationResult::Invalid(reason)) => {
+267 +             Ok(ValidationResult::Invalid) => {
+    |
+
+error[E0532]: expected tuple struct or tuple variant, found unit variant `ValidationResult::Invalid`
+   --> fuzz_targets/protocol_state_fuzz.rs:288:16
+    |
+288 |             Ok(ValidationResult::Invalid(_)) => continue,
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+   ::: /home/assess/assess/src/qudag/core/protocol/src/validation.rs:33:5
+    |
+ 28 | pub enum ValidationResult {
+...
+ 33 |     Invalid,
+    |     ------- `ValidationResult::Invalid` defined here
+    |
+help: use the unit struct syntax instead
+    |
+288 -             Ok(ValidationResult::Invalid(_)) => continue,
+288 +             Ok(ValidationResult::Invalid) => continue,
+    |
+
+warning: unused imports: `HashMap` and `HashSet`
+ --> fuzz_targets/protocol_state_fuzz.rs:3:24
+  |
+3 | use std::collections::{HashMap, HashSet};
+  |                        ^^^^^^^  ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `StateTransition`
+ --> fuzz_targets/protocol_state_fuzz.rs:7:28
+  |
+7 |     state::{ProtocolState, StateTransition, StateSnapshot},
+  |                            ^^^^^^^^^^^^^^^
+
+error[E0599]: no variant, associated function, or constant named `Transaction` found for enum `MessageType` in the current scope
+  --> fuzz_targets/protocol_state_fuzz.rs:55:27
+   |
+55 |         1 => MessageType::Transaction,
+   |                           ^^^^^^^^^^^ variant, associated function, or constant not found in `MessageType`
+
+error[E0599]: no variant, associated function, or constant named `new` found for enum `qudag_protocol::ProtocolState` in the current scope
+   --> fuzz_targets/protocol_state_fuzz.rs:609:42
+    |
+609 |     let mut large_state = ProtocolState::new();
+    |                                          ^^^ variant, associated function, or constant not found in `qudag_protocol::ProtocolState`
+    |
+help: there is a method `ne` with a similar name, but with different arguments
+   --> /home/assess/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/cmp.rs:278:5
+    |
+253 | pub const trait PartialEq<Rhs: PointeeSized = Self>: PointeeSized {
+...
+278 |     fn ne(&self, other: &Rhs) -> bool {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0061]: this function takes 1 argument but 3 arguments were supplied
+   --> fuzz_targets/protocol_state_fuzz.rs:613:20
+    |
+613 |         let node = Node::new(
+    |                    ^^^^^^^^^
+614 |             config.node_id.clone(),
+615 |             config.stake,
+    |             ------------ unexpected argument #2 of type `u64`
+616 |             config.is_validator,
+    |             ------------------- unexpected argument #3 of type `bool`
+    |
+note: associated function defined here
+   --> /home/assess/assess/src/qudag/core/protocol/src/node.rs:108:18
+    |
+106 | impl Node {
+107 |     /// Create new node
+108 |     pub async fn new(config: NodeConfig) -> Result<Self, ProtocolError> {
+    |                  ^^^
+help: remove the extra arguments
+    |
+614 -             config.node_id.clone(),
+615 -             config.stake,
+616 -             config.is_validator,
+614 +             config.node_id.clone(),
+    |
+
+error[E0599]: no variant, associated function, or constant named `Synchronization` found for enum `MessageType` in the current scope
+  --> fuzz_targets/protocol_state_fuzz.rs:56:27
+   |
+56 |         2 => MessageType::Synchronization,
+   |                           ^^^^^^^^^^^^^^^ variant, associated function, or constant not found in `MessageType`
+
+error[E0599]: no variant, associated function, or constant named `new` found for enum `qudag_protocol::ProtocolState` in the current scope
+   --> fuzz_targets/protocol_state_fuzz.rs:573:45
+    |
+573 |     let mut protocol_state = ProtocolState::new();
+    |                                             ^^^ variant, associated function, or constant not found in `qudag_protocol::ProtocolState`
+    |
+help: there is a method `ne` with a similar name, but with different arguments
+   --> /home/assess/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/cmp.rs:278:5
+    |
+253 | pub const trait PartialEq<Rhs: PointeeSized = Self>: PointeeSized {
+...
+278 |     fn ne(&self, other: &Rhs) -> bool {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0061]: this function takes 1 argument but 3 arguments were supplied
+   --> fuzz_targets/protocol_state_fuzz.rs:577:20
+    |
+577 |         let node = Node::new(
+    |                    ^^^^^^^^^
+578 |             config.node_id.clone(),
+579 |             config.stake,
+    |             ------------ unexpected argument #2 of type `u64`
+580 |             config.is_validator,
+    |             ------------------- unexpected argument #3 of type `bool`
+    |
+note: associated function defined here
+   --> /home/assess/assess/src/qudag/core/protocol/src/node.rs:108:18
+    |
+106 | impl Node {
+107 |     /// Create new node
+108 |     pub async fn new(config: NodeConfig) -> Result<Self, ProtocolError> {
+    |                  ^^^
+help: remove the extra arguments
+    |
+578 -             config.node_id.clone(),
+579 -             config.stake,
+580 -             config.is_validator,
+578 +             config.node_id.clone(),
+    |
+
+error[E0605]: non-primitive cast: `MessageType` as `u8`
+   --> fuzz_targets/protocol_state_fuzz.rs:562:24
+    |
+562 |             assert_eq!(message.message_type as u8, deserialized_msg.message_type as u8);
+    |                        ^^^^^^^^^^^^^^^^^^^^^^^^^^ an `as` expression can be used to convert enum types to numeric types only if the enum type is unit-only or field-less
+    |
+    = note: see https://doc.rust-lang.org/reference/items/enumerations.html#casting for more information
+
+error[E0605]: non-primitive cast: `MessageType` as `u8`
+   --> fuzz_targets/protocol_state_fuzz.rs:562:52
+    |
+562 |             assert_eq!(message.message_type as u8, deserialized_msg.message_type as u8);
+    |                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ an `as` expression can be used to convert enum types to numeric types only if the enum type is unit-only or field-less
+    |
+    = note: see https://doc.rust-lang.org/reference/items/enumerations.html#casting for more information
+
+error[E0599]: no variant, associated function, or constant named `Heartbeat` found for enum `MessageType` in the current scope
+  --> fuzz_targets/protocol_state_fuzz.rs:57:27
+   |
+57 |         3 => MessageType::Heartbeat,
+   |                           ^^^^^^^^^ variant, associated function, or constant not found in `MessageType`
+
+error[E0599]: no variant, associated function, or constant named `Discovery` found for enum `MessageType` in the current scope
+  --> fuzz_targets/protocol_state_fuzz.rs:58:27
+   |
+58 |         4 => MessageType::Discovery,
+   |                           ^^^^^^^^^ variant, associated function, or constant not found in `MessageType`
+
+error[E0599]: no variant, associated function, or constant named `Custom` found for enum `MessageType` in the current scope
+  --> fuzz_targets/protocol_state_fuzz.rs:59:27
+   |
+59 |         _ => MessageType::Custom,
+   |                           ^^^^^^ variant, associated function, or constant not found in `MessageType`
+
+error[E0599]: no variant, associated function, or constant named `new` found for enum `qudag_protocol::ProtocolState` in the current scope
+   --> fuzz_targets/protocol_state_fuzz.rs:384:38
+    |
+384 |     let empty_state = ProtocolState::new();
+    |                                      ^^^ variant, associated function, or constant not found in `qudag_protocol::ProtocolState`
+    |
+help: there is a method `ne` with a similar name, but with different arguments
+   --> /home/assess/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/cmp.rs:278:5
+    |
+253 | pub const trait PartialEq<Rhs: PointeeSized = Self>: PointeeSized {
+...
+278 |     fn ne(&self, other: &Rhs) -> bool {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no variant, associated function, or constant named `new` found for enum `qudag_protocol::ProtocolState` in the current scope
+   --> fuzz_targets/protocol_state_fuzz.rs:122:45
+    |
+122 |     let mut protocol_state = ProtocolState::new();
+    |                                             ^^^ variant, associated function, or constant not found in `qudag_protocol::ProtocolState`
+    |
+help: there is a method `ne` with a similar name, but with different arguments
+   --> /home/assess/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/cmp.rs:278:5
+    |
+253 | pub const trait PartialEq<Rhs: PointeeSized = Self>: PointeeSized {
+...
+278 |     fn ne(&self, other: &Rhs) -> bool {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0061]: this function takes 1 argument but 3 arguments were supplied
+   --> fuzz_targets/protocol_state_fuzz.rs:126:20
+    |
+126 |         let node = Node::new(
+    |                    ^^^^^^^^^
+127 |             config.node_id.clone(),
+128 |             config.stake,
+    |             ------------ unexpected argument #2 of type `u64`
+129 |             config.is_validator,
+    |             ------------------- unexpected argument #3 of type `bool`
+    |
+note: associated function defined here
+   --> /home/assess/assess/src/qudag/core/protocol/src/node.rs:108:18
+    |
+106 | impl Node {
+107 |     /// Create new node
+108 |     pub async fn new(config: NodeConfig) -> Result<Self, ProtocolError> {
+    |                  ^^^
+help: remove the extra arguments
+    |
+127 -             config.node_id.clone(),
+128 -             config.stake,
+129 -             config.is_validator,
+127 +             config.node_id.clone(),
+    |
+
+error[E0599]: no variant, associated function, or constant named `Custom` found for enum `MessageType` in the current scope
+   --> fuzz_targets/protocol_state_fuzz.rs:399:26
+    |
+399 |             MessageType::Custom,
+    |                          ^^^^^^ variant, associated function, or constant not found in `MessageType`
+
+error[E0599]: no variant, associated function, or constant named `new` found for enum `qudag_protocol::ProtocolState` in the current scope
+   --> fuzz_targets/protocol_state_fuzz.rs:403:40
+    |
+403 |         let mut state = ProtocolState::new();
+    |                                        ^^^ variant, associated function, or constant not found in `qudag_protocol::ProtocolState`
+    |
+help: there is a method `ne` with a similar name, but with different arguments
+   --> /home/assess/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/cmp.rs:278:5
+    |
+253 | pub const trait PartialEq<Rhs: PointeeSized = Self>: PointeeSized {
+...
+278 |     fn ne(&self, other: &Rhs) -> bool {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no variant, associated function, or constant named `new` found for enum `qudag_protocol::ProtocolState` in the current scope
+   --> fuzz_targets/protocol_state_fuzz.rs:172:45
+    |
+172 |     let mut restored_state = ProtocolState::new();
+    |                                             ^^^ variant, associated function, or constant not found in `qudag_protocol::ProtocolState`
+    |
+help: there is a method `ne` with a similar name, but with different arguments
+   --> /home/assess/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/cmp.rs:278:5
+    |
+253 | pub const trait PartialEq<Rhs: PointeeSized = Self>: PointeeSized {
+...
+278 |     fn ne(&self, other: &Rhs) -> bool {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0061]: this function takes 1 argument but 3 arguments were supplied
+   --> fuzz_targets/protocol_state_fuzz.rs:280:20
+    |
+280 |         let node = Node::new(
+    |                    ^^^^^^^^^
+281 |             config.node_id.clone(),
+282 |             config.stake,
+    |             ------------ unexpected argument #2 of type `u64`
+283 |             config.is_validator,
+    |             ------------------- unexpected argument #3 of type `bool`
+    |
+note: associated function defined here
+   --> /home/assess/assess/src/qudag/core/protocol/src/node.rs:108:18
+    |
+106 | impl Node {
+107 |     /// Create new node
+108 |     pub async fn new(config: NodeConfig) -> Result<Self, ProtocolError> {
+    |                  ^^^
+help: remove the extra arguments
+    |
+281 -             config.node_id.clone(),
+282 -             config.stake,
+283 -             config.is_validator,
+281 +             config.node_id.clone(),
+    |
+
+error[E0599]: no variant, associated function, or constant named `new` found for enum `qudag_protocol::ProtocolState` in the current scope
+   --> fuzz_targets/protocol_state_fuzz.rs:408:36
+    |
+408 |     let mut state = ProtocolState::new();
+    |                                    ^^^ variant, associated function, or constant not found in `qudag_protocol::ProtocolState`
+    |
+help: there is a method `ne` with a similar name, but with different arguments
+   --> /home/assess/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/cmp.rs:278:5
+    |
+253 | pub const trait PartialEq<Rhs: PointeeSized = Self>: PointeeSized {
+...
+278 |     fn ne(&self, other: &Rhs) -> bool {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0061]: this function takes 1 argument but 3 arguments were supplied
+   --> fuzz_targets/protocol_state_fuzz.rs:410:17
+    |
+410 |     let node1 = Node::new(node_id.clone(), 100, true);
+    |                 ^^^^^^^^^                  ---  ---- unexpected argument #3 of type `bool`
+    |                                            |
+    |                                            unexpected argument #2 of type `{integer}`
+    |
+note: associated function defined here
+   --> /home/assess/assess/src/qudag/core/protocol/src/node.rs:108:18
+    |
+106 | impl Node {
+107 |     /// Create new node
+108 |     pub async fn new(config: NodeConfig) -> Result<Self, ProtocolError> {
+    |                  ^^^
+help: remove the extra arguments
+    |
+410 -     let node1 = Node::new(node_id.clone(), 100, true);
+410 +     let node1 = Node::new(node_id.clone());
+    |
+
+error[E0061]: this function takes 1 argument but 3 arguments were supplied
+   --> fuzz_targets/protocol_state_fuzz.rs:411:17
+    |
+411 |     let node2 = Node::new(node_id.clone(), 200, false);
+    |                 ^^^^^^^^^                  ---  ----- unexpected argument #3 of type `bool`
+    |                                            |
+    |                                            unexpected argument #2 of type `{integer}`
+    |
+note: associated function defined here
+   --> /home/assess/assess/src/qudag/core/protocol/src/node.rs:108:18
+    |
+106 | impl Node {
+107 |     /// Create new node
+108 |     pub async fn new(config: NodeConfig) -> Result<Self, ProtocolError> {
+    |                  ^^^
+help: remove the extra arguments
+    |
+411 -     let node2 = Node::new(node_id.clone(), 200, false);
+411 +     let node2 = Node::new(node_id.clone());
+    |
+
+error[E0061]: this function takes 1 argument but 3 arguments were supplied
+   --> fuzz_targets/protocol_state_fuzz.rs:348:20
+    |
+348 |         let node = Node::new(
+    |                    ^^^^^^^^^
+349 |             config.node_id.clone(),
+350 |             config.stake,
+    |             ------------ unexpected argument #2 of type `u64`
+351 |             config.is_validator,
+    |             ------------------- unexpected argument #3 of type `bool`
+    |
+note: associated function defined here
+   --> /home/assess/assess/src/qudag/core/protocol/src/node.rs:108:18
+    |
+106 | impl Node {
+107 |     /// Create new node
+108 |     pub async fn new(config: NodeConfig) -> Result<Self, ProtocolError> {
+    |                  ^^^
+help: remove the extra arguments
+    |
+349 -             config.node_id.clone(),
+350 -             config.stake,
+351 -             config.is_validator,
+349 +             config.node_id.clone(),
+    |
+
+error[E0599]: no variant, associated function, or constant named `Synchronization` found for enum `MessageType` in the current scope
+   --> fuzz_targets/protocol_state_fuzz.rs:304:49
+    |
+304 |         if message.message_type == MessageType::Synchronization {
+    |                                                 ^^^^^^^^^^^^^^^ variant, associated function, or constant not found in `MessageType`
+
+error[E0599]: no method named `register_node` found for opaque type `impl Future<Output = Result<Coordinator, qudag_protocol::ProtocolError>>` in the current scope
+   --> fuzz_targets/protocol_state_fuzz.rs:354:21
+    |
+354 |         coordinator.register_node(node)
+    |                     ^^^^^^^^^^^^^ method not found in `impl Future<Output = Result<Coordinator, qudag_protocol::ProtocolError>>`
+
+error[E0599]: no method named `process_message` found for opaque type `impl Future<Output = Result<Coordinator, qudag_protocol::ProtocolError>>` in the current scope
+   --> fuzz_targets/protocol_state_fuzz.rs:366:27
+    |
+366 |         match coordinator.process_message(&protocol_msg) {
+    |                           ^^^^^^^^^^^^^^^ method not found in `impl Future<Output = Result<Coordinator, qudag_protocol::ProtocolError>>`
+
+error[E0599]: no method named `get_active_nodes` found for opaque type `impl Future<Output = Result<Coordinator, qudag_protocol::ProtocolError>>` in the current scope
+   --> fuzz_targets/protocol_state_fuzz.rs:373:36
+    |
+373 |     let active_nodes = coordinator.get_active_nodes();
+    |                                    ^^^^^^^^^^^^^^^^ method not found in `impl Future<Output = Result<Coordinator, qudag_protocol::ProtocolError>>`
+
+Some errors have detailed explanations: E0061, E0432, E0532, E0599, E0605.
+For more information about an error, try `rustc --explain E0061`.
+warning: `qudag-fuzz` (bin "protocol_state_fuzz") generated 2 warnings
+error: could not compile `qudag-fuzz` (bin "protocol_state_fuzz") due to 29 previous errors; 2 warnings emitted
+Error: failed to build fuzz script: ASAN_OPTIONS="detect_odr_violation=0" RUSTFLAGS=" -Cpasses=sancov-module -Cllvm-args=-sanitizer-coverage-level=4 -Cllvm-args=-sanitizer-coverage-inline-8bit-counters -Cllvm-args=-sanitizer-coverage-pc-table -Cllvm-args=-sanitizer-coverage-trace-compares --cfg fuzzing -Cllvm-args=-simplifycfg-branch-fold-threshold=0 -Zsanitizer=address -Cllvm-args=-sanitizer-coverage-stack-depth -Ccodegen-units=1" "cargo" "build" "--manifest-path" "/home/assess/assess/src/qudag/fuzz/Cargo.toml" "--target" "x86_64-unknown-linux-gnu" "--release" "--config" "profile.release.debug=\"line-tables-only\"" "--bin" "protocol_state_fuzz"

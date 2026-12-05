@@ -1,0 +1,55 @@
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on shared package cache
+    Blocking waiting for file lock on build directory
+warning: unreachable call
+   --> /home/assess/assess/src/qudag/core/network/src/p2p.rs:185:10
+    |
+185 | #[derive(NetworkBehaviour)]
+    |          ^^^^^^^^^^^^^^^^
+    |          |
+    |          unreachable call
+    |          any code following this expression is unreachable
+    |
+    = note: `#[warn(unreachable_code)]` (part of `#[warn(unused)]`) on by default
+    = note: this warning originates in the derive macro `NetworkBehaviour` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: `qudag-network` (lib) generated 1 warning
+    Finished `release` profile [optimized + partial debuginfo] target(s) in 1.04s
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+warning: unreachable call
+   --> /home/assess/assess/src/qudag/core/network/src/p2p.rs:185:10
+    |
+185 | #[derive(NetworkBehaviour)]
+    |          ^^^^^^^^^^^^^^^^
+    |          |
+    |          unreachable call
+    |          any code following this expression is unreachable
+    |
+    = note: `#[warn(unreachable_code)]` (part of `#[warn(unused)]`) on by default
+    = note: this warning originates in the derive macro `NetworkBehaviour` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: `qudag-network` (lib) generated 1 warning
+    Finished `release` profile [optimized + partial debuginfo] target(s) in 0.82s
+     Running `fuzz/target/x86_64-unknown-linux-gnu/release/mldsa_signature -artifact_prefix=/home/assess/assess/probes/qd-fuzz/fuzz/artifacts/mldsa_signature/ -max_total_time=7200 -max_len=65536 -rss_limit_mb=4096 /home/assess/assess/probes/qd-fuzz/fuzz/corpus/mldsa_signature`
+INFO: Running with entropic power schedule (0xFF, 100).
+INFO: Seed: 961943941
+INFO: Loaded 1 modules   (1346 inline 8-bit counters): 1346 [0x581d0f12cb50, 0x581d0f12d092), 
+INFO: Loaded 1 PC tables (1346 PCs): 1346 [0x581d0f12d098,0x581d0f1324b8), 
+INFO:        0 files found in /home/assess/assess/probes/qd-fuzz/fuzz/corpus/mldsa_signature
+INFO: A corpus is not provided, starting from an empty corpus
+#2	INITED cov: 40 ft: 40 corp: 1/1b exec/s: 0 rss: 82Mb
+#524288	pulse  cov: 40 ft: 40 corp: 1/1b lim: 5212 exec/s: 174762 rss: 423Mb
+#1048576	pulse  cov: 40 ft: 40 corp: 1/1b lim: 10436 exec/s: 174762 rss: 424Mb
+#2097152	pulse  cov: 40 ft: 40 corp: 1/1b lim: 20884 exec/s: 174762 rss: 424Mb
+#4194304	pulse  cov: 40 ft: 40 corp: 1/1b lim: 41785 exec/s: 167772 rss: 424Mb
+#8388608	pulse  cov: 40 ft: 40 corp: 1/1b lim: 65536 exec/s: 158275 rss: 424Mb
+#16777216	pulse  cov: 40 ft: 40 corp: 1/1b lim: 65536 exec/s: 133152 rss: 424Mb
+#33554432	pulse  cov: 40 ft: 40 corp: 1/1b lim: 65536 exec/s: 145888 rss: 424Mb
+#67108864	pulse  cov: 40 ft: 40 corp: 1/1b lim: 65536 exec/s: 154628 rss: 424Mb
+#134217728	pulse  cov: 40 ft: 40 corp: 1/1b lim: 65536 exec/s: 159214 rss: 424Mb
+#268435456	pulse  cov: 40 ft: 40 corp: 1/1b lim: 65536 exec/s: 161708 rss: 424Mb

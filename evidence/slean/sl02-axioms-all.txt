@@ -1,0 +1,3 @@
+declarations audited: 217; axioms used anywhere: [Quot.sound,
+ Classical.choice,
+ propext]; declarations using other axioms: 0 []

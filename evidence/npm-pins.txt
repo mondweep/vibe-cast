@@ -1,0 +1,7 @@
+aidefence version = '3.2.1' dist.integrity = 'sha512-gZXFhN+SETYbp9+OJG1rVpKq92jZ00Ul3SWQ8WnBi3zTp9xNI71SLzAWEZyYak+3T/MTxVZjQg8rrh+Og7+bBQ==' repository.url = 'git+https://github.com/ruvnet/midstream.git' 
+@claude-flow/aidefence version = '3.2.2' dist.integrity = 'sha512-oR2K0+sZhKzIgrodLi2dAw59oOFxN96n2i1zZb3yZ0nT0M5k4yNdHLqkkb2bPGngxORC/4PjMzDtqssk/kQRIg==' repository.url = 'git+https://github.com/ruvnet/ruflo.git' 
+aidefense version = '3.0.1' dist.integrity = 'sha512-4gtNkrpA8teLxvaTM9zKoDEqbUNKcjAP+/PRJ+xB2xPHqr5uHsNwCIH4F9hB3L14syc57SSuQt9pDHXVXP3N9A==' 
+@ruvector/ruqu version = '0.4.0' dist.integrity = 'sha512-1NcB6TTBZf/yiIgC8pmXhUF7i48rg1Ks/CmE2M6Y+Zms3HiiNo49dxORVunP8VQXD7hzR44xYFLODu5iNLh2iw==' repository.url = 'git+https://github.com/ruvnet/ruqu.git' 
+@ruvector/ruqu-wasm version = '2.2.0' dist.integrity = 'sha512-NlUh6ARekBruaEAqJVZqrv3tZjdRmC0bnblH6LwZ4NOEwmmMxW+4MNqMLPjXnsAk6s7jF7+NckTrWEtLePUq0g==' repository.url = 'git+https://github.com/ruvnet/ruqu.git' 
+qudag-mcp 
+lean-agentic version = '0.3.4' dist.integrity = 'sha512-36MH9dJ1DMA7Dm32uWayCldAkHyr8wt6/RVix3bEYMv3qlm2ojHbjVuKBnyfJD5H74EoQJz+kap6DKxNNGvIlQ==' repository.url = 'git+https://github.com/agenticsorg/lean-agentic.git' 

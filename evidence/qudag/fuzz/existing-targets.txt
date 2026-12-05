@@ -1,0 +1,9 @@
+cli_fuzz
+crypto_fuzz
+dag_consensus_fuzz
+input_validation_fuzz
+network_fuzz
+protocol_fuzz
+protocol_state_fuzz
+serialization_fuzz
+validator_fuzz

@@ -1,0 +1,3 @@
+rvm/examples/agent-workbench: 1 codeql results: js/missing-rate-limiting=1
+midstream/AIMDS: 2 codeql results: js/loop-bound-injection=2
+ruflo/v3/@claude-flow/aidefence: 2 codeql results: js/polynomial-redos=2

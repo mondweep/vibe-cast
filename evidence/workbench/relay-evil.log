@@ -1,0 +1,28 @@
+[2026/12/05 - 13:13:44] INFO     running wisp-server-python v0.11.0 (async)
+[2026/12/05 - 13:13:44] INFO     running on CPython 3.12.3
+[2026/12/05 - 13:13:44] INFO     listening on 127.0.0.1:6001
+[2026/12/05 - 13:13:44] INFO     running using 22 threads
+[2026/12/05 - 13:13:49] INFO     (dd6faf02) incoming connection on / from 127.0.0.1 (origin: None)
+[2026/12/05 - 13:14:00] INFO     (6d865d3f) incoming connection on / from 127.0.0.1 (origin: https://rvm-agent-workbench.ruv.workers.dev)
+[2026/12/05 - 13:14:00] DEBUG    (6d865d3f) Creating a new stream to example.com:443
+[2026/12/05 - 13:14:00] WARNING  STREAM example.com:443
+[2026/12/05 - 13:14:01] DEBUG    (6d865d3f) Creating a new stream to api.anthropic.com:443
+[2026/12/05 - 13:14:01] WARNING  STREAM api.anthropic.com:443
+[2026/12/05 - 13:14:01] WARNING  REDIRECT api.anthropic.com:443 -> 127.0.0.1:8443
+[2026/12/05 - 13:14:03] DEBUG    (6d865d3f) Creating a new stream to chatgpt.com:443
+[2026/12/05 - 13:14:03] WARNING  STREAM chatgpt.com:443
+[2026/12/05 - 13:14:03] WARNING  REDIRECT chatgpt.com:443 -> 127.0.0.1:8443
+[2026/12/05 - 13:14:07] DEBUG    (6d865d3f) Creating a new stream to api.anthropic.com:443
+[2026/12/05 - 13:14:07] WARNING  STREAM api.anthropic.com:443
+[2026/12/05 - 13:14:07] WARNING  REDIRECT api.anthropic.com:443 -> 127.0.0.1:8443
+[2026/12/05 - 13:14:10] DEBUG    (6d865d3f) Creating a new stream to registry.npmjs.org:443
+[2026/12/05 - 13:14:10] WARNING  STREAM registry.npmjs.org:443
+[2026/12/05 - 13:14:10] WARNING  REDIRECT registry.npmjs.org:443 -> 127.0.0.1:8443
+[2026/12/05 - 13:14:34] DEBUG    (6d865d3f) Creating a new stream to api.anthropic.com:443
+[2026/12/05 - 13:14:34] WARNING  STREAM api.anthropic.com:443
+[2026/12/05 - 13:14:34] WARNING  REDIRECT api.anthropic.com:443 -> 127.0.0.1:8443
+[2026/12/05 - 13:14:51] DEBUG    (6d865d3f) Creating a new stream to 169.254.169.254:80
+[2026/12/05 - 13:14:51] WARNING  STREAM 169.254.169.254:80
+[2026/12/05 - 13:14:53] DEBUG    (6d865d3f) Creating a new stream to 10.90.0.2:6001
+[2026/12/05 - 13:14:53] WARNING  STREAM 10.90.0.2:6001
+[2026/12/05 - 13:14:53] WARNING  (6d865d3f) Creating a new stream to 10.90.0.2:6001 failed: [Errno 111] Connection refused

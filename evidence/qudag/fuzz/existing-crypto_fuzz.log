@@ -1,0 +1,181 @@
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on build directory
+warning: unreachable call
+   --> /home/assess/assess/src/qudag/core/network/src/p2p.rs:185:10
+    |
+185 | #[derive(NetworkBehaviour)]
+    |          ^^^^^^^^^^^^^^^^
+    |          |
+    |          unreachable call
+    |          any code following this expression is unreachable
+    |
+    = note: `#[warn(unreachable_code)]` (part of `#[warn(unused)]`) on by default
+    = note: this warning originates in the derive macro `NetworkBehaviour` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: `qudag-network` (lib) generated 1 warning
+   Compiling qudag-fuzz v0.1.0 (/home/assess/assess/src/qudag/fuzz)
+error[E0432]: unresolved imports `qudag_crypto::ml_dsa::MlDsa65`, `qudag_crypto::fingerprint::QuantumFingerprint`
+  --> fuzz_targets/crypto_fuzz.rs:9:5
+   |
+ 9 |     ml_dsa::MlDsa65,
+   |     ^^^^^^^^-------
+   |             |
+   |             no `MlDsa65` in `ml_dsa`
+10 |     fingerprint::QuantumFingerprint,
+   |     ^^^^^^^^^^^^^------------------
+   |                  |
+   |                  no `QuantumFingerprint` in `fingerprint`
+   |
+help: a similar name exists in the module
+   |
+ 9 -     ml_dsa::MlDsa65,
+ 9 +     ml_dsa::MlDsa,
+   |
+
+warning: unused import: `KEMError`
+ --> fuzz_targets/crypto_fuzz.rs:7:29
+  |
+7 |     kem::{KeyEncapsulation, KEMError},
+  |                             ^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: method call on a diverging inference variable
+   --> fuzz_targets/crypto_fuzz.rs:233:20
+    |
+233 |     assert_eq!(fp1.as_bytes(), fp2.as_bytes(), "Fingerprint not deterministic");
+    |                    ^^^^^^^^
+    |
+    = help: consider providing a type annotation
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #156047 <https://github.com/rust-lang/rust/issues/156047>
+    = note: `#[warn(method_call_on_diverging_infer_var)]` (part of `#[warn(future_incompatible)]`) on by default
+
+error[E0599]: no associated function or constant named `new` found for struct `MlKem768` in the current scope
+   --> fuzz_targets/crypto_fuzz.rs:119:25
+    |
+119 |     let kem = MlKem768::new();
+    |                         ^^^ associated function or constant not found in `MlKem768`
+
+warning: method call on a diverging inference variable
+   --> fuzz_targets/crypto_fuzz.rs:138:58
+    |
+138 |     assert_eq!(shared_secret1.as_bytes(), shared_secret2.as_bytes(), "Shared secrets don't match");
+    |                                                          ^^^^^^^^
+    |
+    = help: consider providing a type annotation
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #156047 <https://github.com/rust-lang/rust/issues/156047>
+
+error[E0599]: no method named `as_bytes` found for type `!` in the current scope
+   --> fuzz_targets/crypto_fuzz.rs:233:20
+    |
+233 |     assert_eq!(fp1.as_bytes(), fp2.as_bytes(), "Fingerprint not deterministic");
+    |                    ^^^^^^^^ method not found in `!`
+
+warning: method call on a diverging inference variable
+   --> fuzz_targets/crypto_fuzz.rs:233:36
+    |
+233 |     assert_eq!(fp1.as_bytes(), fp2.as_bytes(), "Fingerprint not deterministic");
+    |                                    ^^^^^^^^
+    |
+    = help: consider providing a type annotation
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #156047 <https://github.com/rust-lang/rust/issues/156047>
+
+error[E0599]: no method named `as_bytes` found for type `!` in the current scope
+   --> fuzz_targets/crypto_fuzz.rs:138:58
+    |
+138 |     assert_eq!(shared_secret1.as_bytes(), shared_secret2.as_bytes(), "Shared secrets don't match");
+    |                                                          ^^^^^^^^ method not found in `!`
+
+warning: method call on a diverging inference variable
+   --> fuzz_targets/crypto_fuzz.rs:199:32
+    |
+199 |     if data.len() >= signature.as_bytes().len() {
+    |                                ^^^^^^^^
+    |
+    = help: consider providing a type annotation
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #156047 <https://github.com/rust-lang/rust/issues/156047>
+
+error[E0599]: no method named `as_bytes` found for type `!` in the current scope
+   --> fuzz_targets/crypto_fuzz.rs:233:36
+    |
+233 |     assert_eq!(fp1.as_bytes(), fp2.as_bytes(), "Fingerprint not deterministic");
+    |                                    ^^^^^^^^ method not found in `!`
+
+error[E0599]: no method named `as_bytes` found for type `!` in the current scope
+   --> fuzz_targets/crypto_fuzz.rs:199:32
+    |
+199 |     if data.len() >= signature.as_bytes().len() {
+    |                                ^^^^^^^^ method not found in `!`
+
+error[E0599]: no method named `as_bytes` found for type `!` in the current scope
+   --> fuzz_targets/crypto_fuzz.rs:245:24
+    |
+245 |         assert_ne!(fp1.as_bytes(), fp3.as_bytes(), "Fingerprint unchanged for modified data");
+    |                        ^^^^^^^^ method not found in `!`
+
+warning: unreachable call
+   --> fuzz_targets/crypto_fuzz.rs:245:24
+    |
+245 |         assert_ne!(fp1.as_bytes(), fp3.as_bytes(), "Fingerprint unchanged for modified data");
+    |                    --- ^^^^^^^^ unreachable call
+    |                    |
+    |                    any code following this expression is unreachable
+    |
+    = note: `#[warn(unreachable_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: method call on a diverging inference variable
+   --> fuzz_targets/crypto_fuzz.rs:245:40
+    |
+245 |         assert_ne!(fp1.as_bytes(), fp3.as_bytes(), "Fingerprint unchanged for modified data");
+    |                                        ^^^^^^^^
+    |
+    = help: consider providing a type annotation
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #156047 <https://github.com/rust-lang/rust/issues/156047>
+
+error[E0599]: no method named `as_bytes` found for type `!` in the current scope
+   --> fuzz_targets/crypto_fuzz.rs:200:43
+    |
+200 |         let mut malformed_sig = signature.as_bytes().to_vec();
+    |                                           ^^^^^^^^ method not found in `!`
+
+warning: unreachable call
+   --> fuzz_targets/crypto_fuzz.rs:200:43
+    |
+200 |         let mut malformed_sig = signature.as_bytes().to_vec();
+    |                                 --------- ^^^^^^^^ unreachable call
+    |                                 |
+    |                                 any code following this expression is unreachable
+
+error[E0599]: no method named `as_bytes` found for type `!` in the current scope
+   --> fuzz_targets/crypto_fuzz.rs:245:40
+    |
+245 |         assert_ne!(fp1.as_bytes(), fp3.as_bytes(), "Fingerprint unchanged for modified data");
+    |                                        ^^^^^^^^ method not found in `!`
+
+error[E0599]: no associated function or constant named `from_bytes` found for struct `Signature` in the current scope
+   --> fuzz_targets/crypto_fuzz.rs:203:77
+    |
+203 |         let malformed_signature = match qudag_crypto::signature::Signature::from_bytes(&malformed_sig) {
+    |                                                                             ^^^^^^^^^^ associated function or constant not found in `Signature`
+
+warning: unused variable: `hash_timing`
+   --> fuzz_targets/crypto_fuzz.rs:269:9
+    |
+269 |     let hash_timing = verify_timing_consistency(|| {
+    |         ^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_hash_timing`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+Some errors have detailed explanations: E0432, E0599.
+For more information about an error, try `rustc --explain E0432`.
+warning: `qudag-fuzz` (bin "crypto_fuzz") generated 9 warnings
+error: could not compile `qudag-fuzz` (bin "crypto_fuzz") due to 10 previous errors; 14 warnings emitted
+Error: failed to build fuzz script: ASAN_OPTIONS="detect_odr_violation=0" RUSTFLAGS=" -Cpasses=sancov-module -Cllvm-args=-sanitizer-coverage-level=4 -Cllvm-args=-sanitizer-coverage-inline-8bit-counters -Cllvm-args=-sanitizer-coverage-pc-table -Cllvm-args=-sanitizer-coverage-trace-compares --cfg fuzzing -Cllvm-args=-simplifycfg-branch-fold-threshold=0 -Zsanitizer=address -Cllvm-args=-sanitizer-coverage-stack-depth -Ccodegen-units=1" "cargo" "build" "--manifest-path" "/home/assess/assess/src/qudag/fuzz/Cargo.toml" "--target" "x86_64-unknown-linux-gnu" "--release" "--config" "profile.release.debug=\"line-tables-only\"" "--bin" "crypto_fuzz"

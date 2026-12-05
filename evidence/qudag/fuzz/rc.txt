@@ -1,0 +1,7 @@
+validator_fuzz rc=1
+input_validation_fuzz rc=1
+network_fuzz rc=1
+protocol_state_fuzz rc=1
+crypto_fuzz rc=1
+cli_fuzz rc=1
+dag_consensus_fuzz rc=1

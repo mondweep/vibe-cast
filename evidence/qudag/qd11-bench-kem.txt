@@ -1,0 +1,40 @@
+Benchmarking ml_kem_keygen_optimized/keygen_baseline
+ml_kem_keygen_optimized/keygen_baseline
+                        time:   [55.537 µs 58.430 µs 61.661 µs]
+Benchmarking ml_kem_keygen_optimized/keygen_cached
+ml_kem_keygen_optimized/keygen_cached
+                        time:   [2.0371 µs 2.0555 µs 2.0799 µs]
+                        time:   [54.138 µs 54.274 µs 54.530 µs]
+                        time:   [542.18 µs 542.47 µs 542.87 µs]
+                        time:   [2.7257 ms 2.7441 ms 2.7689 ms]
+                        time:   [5.4257 ms 5.4292 ms 5.4349 ms]
+                        time:   [114.67 µs 116.16 µs 117.58 µs]
+                        time:   [179.28 µs 180.29 µs 181.39 µs]
+                        time:   [237.72 µs 238.42 µs 239.09 µs]
+                        time:   [349.91 µs 351.16 µs 352.45 µs]
+Benchmarking ml_kem_encapsulate_optimized/encapsulate_baseline
+ml_kem_encapsulate_optimized/encapsulate_baseline
+                        time:   [51.443 µs 51.528 µs 51.638 µs]
+                        time:   [51.793 µs 52.264 µs 52.899 µs]
+                        time:   [516.80 µs 517.11 µs 517.38 µs]
+                        time:   [2.5899 ms 2.5918 ms 2.5944 ms]
+                        time:   [5.1675 ms 5.1819 ms 5.2064 ms]
+Benchmarking ml_kem_encapsulate_optimized/encapsulate_memory_efficient
+ml_kem_encapsulate_optimized/encapsulate_memory_efficient
+                        time:   [51.004 µs 51.032 µs 51.061 µs]
+Benchmarking ml_kem_decapsulate_optimized/decapsulate_baseline
+ml_kem_decapsulate_optimized/decapsulate_baseline
+                        time:   [64.676 µs 64.816 µs 65.046 µs]
+Benchmarking ml_kem_decapsulate_optimized/decapsulate_constant_time
+Benchmarking ml_kem_decapsulate_optimized/decapsulate_constant_time: Warming up for 1.0000 s
+Benchmarking ml_kem_decapsulate_optimized/decapsulate_constant_time: Collecting 100 samples in estimated 10.216 s (157k iterations)
+Benchmarking ml_kem_decapsulate_optimized/decapsulate_constant_time: Analyzing
+ml_kem_decapsulate_optimized/decapsulate_constant_time
+                        time:   [65.046 µs 65.250 µs 65.587 µs]
+                        time:   [64.690 µs 64.732 µs 64.803 µs]
+                        time:   [651.68 µs 652.30 µs 652.81 µs]
+                        time:   [3.2666 ms 3.2688 ms 3.2708 ms]
+                        time:   [6.4801 ms 6.4818 ms 6.4841 ms]
+                        time:   [180.21 µs 180.29 µs 180.38 µs]
+                        time:   [1.8055 ms 1.8070 ms 1.8083 ms]
+                        time:   [18.067 ms 18.076 ms 18.086 ms]

@@ -1,0 +1,110 @@
++ for c in curve25519-dalek libz-sys pqcrypto-mldsa pqcrypto-mlkem quinn-udp snow url
++ echo '=== curve25519-dalek'
+=== curve25519-dalek
++ cargo tree -i curve25519-dalek -e normal --workspace
++ head -14
+warning: profiles for the non root package will be ignored, specify profiles at the workspace root:
+package:   /home/assess/assess/src/qudag/qudag-wasm/Cargo.toml
+workspace: /home/assess/assess/src/qudag/Cargo.toml
+error: specification `curve25519-dalek` is ambiguous
+help: re-run this command with one of the following specifications
+  curve25519-dalek@4.1.3
+  curve25519-dalek@5.0.0
++ for c in curve25519-dalek libz-sys pqcrypto-mldsa pqcrypto-mlkem quinn-udp snow url
++ echo '=== libz-sys'
+=== libz-sys
++ head -14
++ cargo tree -i libz-sys -e normal --workspace
+warning: profiles for the non root package will be ignored, specify profiles at the workspace root:
+package:   /home/assess/assess/src/qudag/qudag-wasm/Cargo.toml
+workspace: /home/assess/assess/src/qudag/Cargo.toml
+error: package ID specification `libz-sys` did not match any packages
+
+help: a package with a similar name exists: `dirs-sys`
++ for c in curve25519-dalek libz-sys pqcrypto-mldsa pqcrypto-mlkem quinn-udp snow url
++ echo '=== pqcrypto-mldsa'
+=== pqcrypto-mldsa
++ cargo tree -i pqcrypto-mldsa -e normal --workspace
++ head -14
+warning: profiles for the non root package will be ignored, specify profiles at the workspace root:
+package:   /home/assess/assess/src/qudag/qudag-wasm/Cargo.toml
+workspace: /home/assess/assess/src/qudag/Cargo.toml
+pqcrypto-mldsa v0.1.2
+└── qudag-crypto v0.6.0 (/home/assess/assess/src/qudag/core/crypto)
+    ├── qudag v2.0.0 (/home/assess/assess/src/qudag/qudag)
+    ├── qudag-cli v0.6.0 (/home/assess/assess/src/qudag/tools/cli)
+    ├── qudag-dag v0.6.0 (/home/assess/assess/src/qudag/core/dag)
+    │   ├── qudag v2.0.0 (/home/assess/assess/src/qudag/qudag)
+    │   ├── qudag-cli v0.6.0 (/home/assess/assess/src/qudag/tools/cli)
+    │   ├── qudag-exchange v0.6.0 (/home/assess/assess/src/qudag/qudag-exchange)
+    │   ├── qudag-exchange-core v0.6.0 (/home/assess/assess/src/qudag/qudag-exchange/core)
+    │   │   ├── qudag v2.0.0 (/home/assess/assess/src/qudag/qudag)
+    │   │   ├── qudag-cli v0.6.0 (/home/assess/assess/src/qudag/tools/cli)
++ for c in curve25519-dalek libz-sys pqcrypto-mldsa pqcrypto-mlkem quinn-udp snow url
++ echo '=== pqcrypto-mlkem'
+=== pqcrypto-mlkem
++ cargo tree -i pqcrypto-mlkem -e normal --workspace
++ head -14
+warning: profiles for the non root package will be ignored, specify profiles at the workspace root:
+package:   /home/assess/assess/src/qudag/qudag-wasm/Cargo.toml
+workspace: /home/assess/assess/src/qudag/Cargo.toml
+warning: nothing to print.
+
+To find dependencies that require specific target platforms, try to use option `--target all` first, and then narrow your search scope accordingly.
++ for c in curve25519-dalek libz-sys pqcrypto-mldsa pqcrypto-mlkem quinn-udp snow url
++ echo '=== quinn-udp'
+=== quinn-udp
++ cargo tree -i quinn-udp -e normal --workspace
++ head -14
+warning: profiles for the non root package will be ignored, specify profiles at the workspace root:
+package:   /home/assess/assess/src/qudag/qudag-wasm/Cargo.toml
+workspace: /home/assess/assess/src/qudag/Cargo.toml
+quinn-udp v0.5.15
+└── quinn v0.11.11
+    ├── libp2p-quic v0.14.0
+    │   └── libp2p v0.57.1
+    │       ├── qudag-cli v0.6.0 (/home/assess/assess/src/qudag/tools/cli)
+    │       ├── qudag-network v0.6.0 (/home/assess/assess/src/qudag/core/network)
+    │       │   ├── qudag v2.0.0 (/home/assess/assess/src/qudag/qudag)
+    │       │   ├── qudag-cli v0.6.0 (/home/assess/assess/src/qudag/tools/cli)
+    │       │   ├── qudag-mcp v0.6.0 (/home/assess/assess/src/qudag/qudag-mcp)
+    │       │   │   └── qudag-cli v0.6.0 (/home/assess/assess/src/qudag/tools/cli)
+    │       │   └── qudag-protocol v0.6.0 (/home/assess/assess/src/qudag/core/protocol)
++ for c in curve25519-dalek libz-sys pqcrypto-mldsa pqcrypto-mlkem quinn-udp snow url
++ echo '=== snow'
+=== snow
++ cargo tree -i snow -e normal --workspace
++ head -14
+warning: profiles for the non root package will be ignored, specify profiles at the workspace root:
+package:   /home/assess/assess/src/qudag/qudag-wasm/Cargo.toml
+workspace: /home/assess/assess/src/qudag/Cargo.toml
+snow v0.10.0
+└── libp2p-noise v0.47.0
+    └── libp2p v0.57.1
+        ├── qudag-cli v0.6.0 (/home/assess/assess/src/qudag/tools/cli)
+        ├── qudag-network v0.6.0 (/home/assess/assess/src/qudag/core/network)
+        │   ├── qudag v2.0.0 (/home/assess/assess/src/qudag/qudag)
+        │   ├── qudag-cli v0.6.0 (/home/assess/assess/src/qudag/tools/cli)
+        │   ├── qudag-mcp v0.6.0 (/home/assess/assess/src/qudag/qudag-mcp)
+        │   │   └── qudag-cli v0.6.0 (/home/assess/assess/src/qudag/tools/cli)
+        │   └── qudag-protocol v0.6.0 (/home/assess/assess/src/qudag/core/protocol)
+        │       ├── qudag v2.0.0 (/home/assess/assess/src/qudag/qudag)
++ for c in curve25519-dalek libz-sys pqcrypto-mldsa pqcrypto-mlkem quinn-udp snow url
++ echo '=== url'
+=== url
++ cargo tree -i url -e normal --workspace
++ head -14
+warning: profiles for the non root package will be ignored, specify profiles at the workspace root:
+package:   /home/assess/assess/src/qudag/qudag-wasm/Cargo.toml
+workspace: /home/assess/assess/src/qudag/Cargo.toml
+url v2.5.8
+├── hickory-net v0.26.3
+│   └── hickory-resolver v0.26.3
+│       └── libp2p-dns v0.45.0
+│           └── libp2p v0.57.1
+│               ├── qudag-cli v0.6.0 (/home/assess/assess/src/qudag/tools/cli)
+│               ├── qudag-network v0.6.0 (/home/assess/assess/src/qudag/core/network)
+│               │   ├── qudag v2.0.0 (/home/assess/assess/src/qudag/qudag)
+│               │   ├── qudag-cli v0.6.0 (/home/assess/assess/src/qudag/tools/cli)
+│               │   ├── qudag-mcp v0.6.0 (/home/assess/assess/src/qudag/qudag-mcp)
+│               │   │   └── qudag-cli v0.6.0 (/home/assess/assess/src/qudag/tools/cli)

@@ -1,0 +1,4 @@
+run: security
+  scanner      codex     gpt-6.1-sol              start
+  analyzer     claude    claude-opus-5-5          after scanner
+  fixer        codex     gpt-6.1-sol              after analyzer

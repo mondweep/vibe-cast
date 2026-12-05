@@ -1,0 +1,93 @@
+[2m2026-12-05T12:25:16.808535Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m707:[0m Starting QuDAG node in foreground on port 4001
+[2m2026-12-05T12:25:16.808578Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1682:[0m Starting QuDAG node on port 4001
+QuDAG node starting:
+  P2P Port: 4001
+  Data directory: "/data"
+  Initial peers: ["/ip4/172.30.0.11/tcp/4001"]
+  Max peers: 50
+Creating P2P network configuration...
+Initializing P2P node...
+[2m2026-12-05T12:25:16.808986Z[0m [32m INFO[0m ThreadId(01) [2mcore/network/src/p2p.rs[0m[2m:[0m[2m441:[0m Local peer ID: 12D3KooWJ6gPSf1fQMCxVC1V47PjGukc9HRuDoDM6QkapHTwWx2m
+[2m2026-12-05T12:25:16.809782Z[0m [32m INFO[0m ThreadId(01) [2m/home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libp2p-swarm-0.48.0/src/lib.rs[0m[2m:[0m[2m356:[0m [3mlocal_peer_id[0m[2m=[0m12D3KooWJ6gPSf1fQMCxVC1V47PjGukc9HRuDoDM6QkapHTwWx2m
+Starting P2P networking...
+[2m2026-12-05T12:25:16.809975Z[0m [33m WARN[0m ThreadId(01) [2mcore/network/src/p2p.rs[0m[2m:[0m[2m586:[0m Kademlia bootstrap failed: No known peers.
+[2m2026-12-05T12:25:16.809981Z[0m [32m INFO[0m ThreadId(01) [2mcore/network/src/p2p.rs[0m[2m:[0m[2m589:[0m P2P node started
+✓ QuDAG node started successfully
+  P2P networking: Active
+  DAG consensus: Active
+  Dark resolver: Active
+
+Node is processing DAG messages and accepting P2P connections...
+Press Ctrl+C to stop the node
+✓ Node is running - listening for P2P connections and processing events...
+[2m2026-12-05T12:25:16.810216Z[0m [32m INFO[0m ThreadId(22) [2m/home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libp2p-mdns-0.49.0/src/behaviour/iface.rs[0m[2m:[0m[2m125:[0m creating instance on iface address [3maddress[0m[2m=[0m172.30.0.12
+[2m2026-12-05T12:25:16.810313Z[0m [32m INFO[0m ThreadId(22) [2mcore/network/src/p2p.rs[0m[2m:[0m[2m622:[0m Listening on /ip4/127.0.0.1/tcp/4001
+[2m2026-12-05T12:25:16.810328Z[0m [32m INFO[0m ThreadId(22) [2mcore/network/src/p2p.rs[0m[2m:[0m[2m622:[0m Listening on /ip4/172.30.0.12/tcp/4001
+[2m2026-12-05T12:25:16.811637Z[0m [32m INFO[0m ThreadId(02) [2m/home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libp2p-mdns-0.49.0/src/behaviour.rs[0m[2m:[0m[2m335:[0m discovered peer on address [3mpeer[0m[2m=[0m12D3KooWCQgwB1c2xz8sxnGiHPbhXvsbag7RhhdRrkiHdNwgw3T2 [3maddress[0m[2m=[0m/ip4/172.30.0.11/tcp/4001/p2p/12D3KooWCQgwB1c2xz8sxnGiHPbhXvsbag7RhhdRrkiHdNwgw3T2
+[2m2026-12-05T12:25:16.811691Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: PeerDiscovered(PeerId("12D3KooWCQgwB1c2xz8sxnGiHPbhXvsbag7RhhdRrkiHdNwgw3T2"))
+[2m2026-12-05T12:25:16.811706Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1817:[0m Other P2P event received
+[2m2026-12-05T12:25:16.811713Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: RoutingTableUpdated
+[2m2026-12-05T12:25:16.811715Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1817:[0m Other P2P event received
+[2m2026-12-05T12:25:18.976867Z[0m [32m INFO[0m ThreadId(22) [2m/home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libp2p-mdns-0.49.0/src/behaviour.rs[0m[2m:[0m[2m335:[0m discovered peer on address [3mpeer[0m[2m=[0m12D3KooWHjC3Y9nT7StVtQDc6zom1H8DdQiUkuJkerUQAZostr5o [3maddress[0m[2m=[0m/ip4/172.30.0.13/tcp/4001/p2p/12D3KooWHjC3Y9nT7StVtQDc6zom1H8DdQiUkuJkerUQAZostr5o
+[2m2026-12-05T12:25:18.976952Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: PeerDiscovered(PeerId("12D3KooWHjC3Y9nT7StVtQDc6zom1H8DdQiUkuJkerUQAZostr5o"))
+[2m2026-12-05T12:25:18.976973Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1817:[0m Other P2P event received
+[2m2026-12-05T12:25:18.976978Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: RoutingTableUpdated
+[2m2026-12-05T12:25:18.976981Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1817:[0m Other P2P event received
+[2m2026-12-05T12:25:19.478982Z[0m [32m INFO[0m ThreadId(22) [2mcore/network/src/p2p.rs[0m[2m:[0m[2m630:[0m Connection established with 12D3KooWHjC3Y9nT7StVtQDc6zom1H8DdQiUkuJkerUQAZostr5o at /ip4/172.30.0.13/tcp/4001 (1 total connections)
+[2m2026-12-05T12:25:19.479028Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: PeerConnected(PeerId("12D3KooWHjC3Y9nT7StVtQDc6zom1H8DdQiUkuJkerUQAZostr5o"))
+[2m2026-12-05T12:25:19.479046Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1811:[0m Peer connected: 12D3KooWHjC3Y9nT7StVtQDc6zom1H8DdQiUkuJkerUQAZostr5o
+[2m2026-12-05T12:25:19.479232Z[0m [32m INFO[0m ThreadId(19) [2mcore/network/src/p2p.rs[0m[2m:[0m[2m630:[0m Connection established with 12D3KooWCQgwB1c2xz8sxnGiHPbhXvsbag7RhhdRrkiHdNwgw3T2 at /ip4/172.30.0.11/tcp/4001 (1 total connections)
+[2m2026-12-05T12:25:19.479261Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: PeerConnected(PeerId("12D3KooWCQgwB1c2xz8sxnGiHPbhXvsbag7RhhdRrkiHdNwgw3T2"))
+[2m2026-12-05T12:25:19.479268Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1811:[0m Peer connected: 12D3KooWCQgwB1c2xz8sxnGiHPbhXvsbag7RhhdRrkiHdNwgw3T2
+[2m2026-12-05T12:25:19.479527Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: RoutingTableUpdated
+[2m2026-12-05T12:25:19.479532Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1817:[0m Other P2P event received
+[2m2026-12-05T12:25:19.479691Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: RoutingTableUpdated
+[2m2026-12-05T12:25:19.479697Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1817:[0m Other P2P event received
+[2m2026-12-05T12:25:21.143409Z[0m [32m INFO[0m ThreadId(23) [2m/home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libp2p-mdns-0.49.0/src/behaviour.rs[0m[2m:[0m[2m335:[0m discovered peer on address [3mpeer[0m[2m=[0m12D3KooWQdFrMdJWZbg2rRTpSA6w3C7hGaFyDCaL4S7ZaP7MwFRS [3maddress[0m[2m=[0m/ip4/172.30.0.14/tcp/4001/p2p/12D3KooWQdFrMdJWZbg2rRTpSA6w3C7hGaFyDCaL4S7ZaP7MwFRS
+[2m2026-12-05T12:25:21.143478Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: PeerDiscovered(PeerId("12D3KooWQdFrMdJWZbg2rRTpSA6w3C7hGaFyDCaL4S7ZaP7MwFRS"))
+[2m2026-12-05T12:25:21.143499Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1817:[0m Other P2P event received
+[2m2026-12-05T12:25:21.143504Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: RoutingTableUpdated
+[2m2026-12-05T12:25:21.143506Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1817:[0m Other P2P event received
+[2m2026-12-05T12:25:21.647233Z[0m [32m INFO[0m ThreadId(22) [2mcore/network/src/p2p.rs[0m[2m:[0m[2m630:[0m Connection established with 12D3KooWQdFrMdJWZbg2rRTpSA6w3C7hGaFyDCaL4S7ZaP7MwFRS at /ip4/172.30.0.14/tcp/4001 (1 total connections)
+[2m2026-12-05T12:25:21.647265Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: PeerConnected(PeerId("12D3KooWQdFrMdJWZbg2rRTpSA6w3C7hGaFyDCaL4S7ZaP7MwFRS"))
+[2m2026-12-05T12:25:21.647279Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1811:[0m Peer connected: 12D3KooWQdFrMdJWZbg2rRTpSA6w3C7hGaFyDCaL4S7ZaP7MwFRS
+[2m2026-12-05T12:25:21.647774Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: RoutingTableUpdated
+[2m2026-12-05T12:25:21.647784Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1817:[0m Other P2P event received
+[2m2026-12-05T12:25:23.308283Z[0m [32m INFO[0m ThreadId(23) [2m/home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libp2p-mdns-0.49.0/src/behaviour.rs[0m[2m:[0m[2m335:[0m discovered peer on address [3mpeer[0m[2m=[0m12D3KooWBnYD4Zm3z8H9HyXRRZ1FeBUcvTRvug5YthXpPSHCu32S [3maddress[0m[2m=[0m/ip4/172.30.0.15/tcp/4001/p2p/12D3KooWBnYD4Zm3z8H9HyXRRZ1FeBUcvTRvug5YthXpPSHCu32S
+[2m2026-12-05T12:25:23.308358Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: PeerDiscovered(PeerId("12D3KooWBnYD4Zm3z8H9HyXRRZ1FeBUcvTRvug5YthXpPSHCu32S"))
+[2m2026-12-05T12:25:23.308387Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1817:[0m Other P2P event received
+[2m2026-12-05T12:25:23.308399Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: RoutingTableUpdated
+[2m2026-12-05T12:25:23.308402Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1817:[0m Other P2P event received
+[2m2026-12-05T12:25:23.810271Z[0m [32m INFO[0m ThreadId(21) [2mcore/network/src/p2p.rs[0m[2m:[0m[2m630:[0m Connection established with 12D3KooWBnYD4Zm3z8H9HyXRRZ1FeBUcvTRvug5YthXpPSHCu32S at /ip4/172.30.0.15/tcp/4001/p2p/12D3KooWBnYD4Zm3z8H9HyXRRZ1FeBUcvTRvug5YthXpPSHCu32S (1 total connections)
+[2m2026-12-05T12:25:23.810317Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: PeerConnected(PeerId("12D3KooWBnYD4Zm3z8H9HyXRRZ1FeBUcvTRvug5YthXpPSHCu32S"))
+[2m2026-12-05T12:25:23.810338Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1811:[0m Peer connected: 12D3KooWBnYD4Zm3z8H9HyXRRZ1FeBUcvTRvug5YthXpPSHCu32S
+[2m2026-12-05T12:25:23.810363Z[0m [32m INFO[0m ThreadId(21) [2mcore/network/src/p2p.rs[0m[2m:[0m[2m630:[0m Connection established with 12D3KooWBnYD4Zm3z8H9HyXRRZ1FeBUcvTRvug5YthXpPSHCu32S at /ip4/172.30.0.15/tcp/39340 (2 total connections)
+[2m2026-12-05T12:25:23.810405Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: PeerConnected(PeerId("12D3KooWBnYD4Zm3z8H9HyXRRZ1FeBUcvTRvug5YthXpPSHCu32S"))
+[2m2026-12-05T12:25:23.810422Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1811:[0m Peer connected: 12D3KooWBnYD4Zm3z8H9HyXRRZ1FeBUcvTRvug5YthXpPSHCu32S
+[2m2026-12-05T12:25:23.810968Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: RoutingTableUpdated
+[2m2026-12-05T12:25:23.810978Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1817:[0m Other P2P event received
+[2m2026-12-05T12:25:45.380112Z[0m [32m INFO[0m ThreadId(22) [2m/home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libp2p-mdns-0.49.0/src/behaviour.rs[0m[2m:[0m[2m335:[0m discovered peer on address [3mpeer[0m[2m=[0m12D3KooWLR23K2bF57JC5wrxyk77Phh8vRSQBw3qEhmfobrnTptZ [3maddress[0m[2m=[0m/ip4/172.30.0.1/tcp/4999/p2p/12D3KooWLR23K2bF57JC5wrxyk77Phh8vRSQBw3qEhmfobrnTptZ
+[2m2026-12-05T12:25:45.380222Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: PeerDiscovered(PeerId("12D3KooWLR23K2bF57JC5wrxyk77Phh8vRSQBw3qEhmfobrnTptZ"))
+[2m2026-12-05T12:25:45.380234Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1817:[0m Other P2P event received
+[2m2026-12-05T12:25:45.380239Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: RoutingTableUpdated
+[2m2026-12-05T12:25:45.380241Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1817:[0m Other P2P event received
+[2m2026-12-05T12:25:45.882188Z[0m [32m INFO[0m ThreadId(18) [2mcore/network/src/p2p.rs[0m[2m:[0m[2m630:[0m Connection established with 12D3KooWLR23K2bF57JC5wrxyk77Phh8vRSQBw3qEhmfobrnTptZ at /ip4/172.30.0.1/tcp/4999/p2p/12D3KooWLR23K2bF57JC5wrxyk77Phh8vRSQBw3qEhmfobrnTptZ (1 total connections)
+[2m2026-12-05T12:25:45.882288Z[0m [32m INFO[0m ThreadId(18) [2mcore/network/src/p2p.rs[0m[2m:[0m[2m630:[0m Connection established with 12D3KooWLR23K2bF57JC5wrxyk77Phh8vRSQBw3qEhmfobrnTptZ at /ip4/172.30.0.1/tcp/49218 (2 total connections)
+[2m2026-12-05T12:25:45.882411Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: PeerConnected(PeerId("12D3KooWLR23K2bF57JC5wrxyk77Phh8vRSQBw3qEhmfobrnTptZ"))
+[2m2026-12-05T12:25:45.882429Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1811:[0m Peer connected: 12D3KooWLR23K2bF57JC5wrxyk77Phh8vRSQBw3qEhmfobrnTptZ
+[2m2026-12-05T12:25:45.882437Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: PeerConnected(PeerId("12D3KooWLR23K2bF57JC5wrxyk77Phh8vRSQBw3qEhmfobrnTptZ"))
+[2m2026-12-05T12:25:45.882443Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1811:[0m Peer connected: 12D3KooWLR23K2bF57JC5wrxyk77Phh8vRSQBw3qEhmfobrnTptZ
+[2m2026-12-05T12:25:45.882876Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: RoutingTableUpdated
+[2m2026-12-05T12:25:45.882887Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1817:[0m Other P2P event received
+[2m2026-12-05T12:25:45.882892Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: RoutingTableUpdated
+[2m2026-12-05T12:25:45.882895Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1817:[0m Other P2P event received
+[2m2026-12-05T12:25:45.882898Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: RoutingTableUpdated
+[2m2026-12-05T12:25:45.882900Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1817:[0m Other P2P event received
+💓 Node heartbeat - DAG: 0 vertices, waiting for peer connections...
+[2m2026-12-05T12:25:46.893533Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1839:[0m Node heartbeat - DAG: 0 vertices
+[2m2026-12-05T12:26:09.432448Z[0m [32m INFO[0m ThreadId(19) [2mcore/network/src/p2p.rs[0m[2m:[0m[2m658:[0m Connection closed with 12D3KooWLR23K2bF57JC5wrxyk77Phh8vRSQBw3qEhmfobrnTptZ (1 remaining connections)
+[2m2026-12-05T12:26:09.432484Z[0m [32m INFO[0m ThreadId(19) [2mcore/network/src/p2p.rs[0m[2m:[0m[2m658:[0m Connection closed with 12D3KooWLR23K2bF57JC5wrxyk77Phh8vRSQBw3qEhmfobrnTptZ (0 remaining connections)
+[2m2026-12-05T12:26:09.432527Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1782:[0m Processing P2P event: PeerDisconnected(PeerId("12D3KooWLR23K2bF57JC5wrxyk77Phh8vRSQBw3qEhmfobrnTptZ"))
+[2m2026-12-05T12:26:09.432546Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1814:[0m Peer disconnected: 12D3KooWLR23K2bF57JC5wrxyk77Phh8vRSQBw3qEhmfobrnTptZ
+💓 Node heartbeat - DAG: 0 vertices, waiting for peer connections...
+[2m2026-12-05T12:26:16.914507Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1839:[0m Node heartbeat - DAG: 0 vertices

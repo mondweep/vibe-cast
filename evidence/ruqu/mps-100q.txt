@@ -1,0 +1,12 @@
++ for d in 4 8 12 20
++ timeout 900 /home/assess/assess/probes/ruqu-probe/target/release/ruqu-probe mps 100 7 4
+MPS n=100 depth=4 gates=698 time=0.00s max_bond_dim=4 truncation_error=2.763820e1 VmHWM:	    2988 kB
++ for d in 4 8 12 20
++ timeout 900 /home/assess/assess/probes/ruqu-probe/target/release/ruqu-probe mps 100 7 8
+MPS n=100 depth=8 gates=1296 time=0.00s max_bond_dim=16 truncation_error=6.385887e1 VmHWM:	    3708 kB
++ for d in 4 8 12 20
++ timeout 900 /home/assess/assess/probes/ruqu-probe/target/release/ruqu-probe mps 100 7 12
+MPS n=100 depth=12 gates=1894 time=0.09s max_bond_dim=64 truncation_error=1.178102e2 VmHWM:	   13180 kB
++ for d in 4 8 12 20
++ timeout 900 /home/assess/assess/probes/ruqu-probe/target/release/ruqu-probe mps 100 7 20
+MPS n=100 depth=20 gates=3090 time=34.17s max_bond_dim=256 truncation_error=9.133235e2 VmHWM:	  214992 kB

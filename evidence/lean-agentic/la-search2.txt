@@ -1,0 +1,33 @@
+size 1: cumulative 6 tried, 0 accepted
+size 2: cumulative 6 tried, 0 accepted
+size 3: cumulative 114 tried, 0 accepted
+size 4: cumulative 114 tried, 0 accepted
+size 5: cumulative 4002 tried, 0 accepted
+size 6: cumulative 4002 tried, 0 accepted
+ACCEPTED as proof of Π(A:Sort0).A : ((λ:Sort1. (λ:#0. #0)) Sort0)
+size 7: cumulative 178962 tried, 1 accepted
+size 8: cumulative 178962 tried, 1 accepted
+size 9: cumulative 8996946 tried, 1 accepted
+ACCEPTED as proof of Π(A:Sort0).A : (λ:Sort0. (((λ:Sort1. (λ:#0. #0)) Sort0) #0))
+size 11 split (1,9): cumulative 167720658 tried, 2 accepted
+size 11 split (3,7): cumulative 224407698 tried, 2 accepted
+ACCEPTED as proof of Π(A:Sort0).A : ((λ:Sort1. (λ:#0. #0)) ((λ:Sort1. Sort0) Sort0))
+ACCEPTED as proof of Π(A:Sort0).A : ((λ:Sort1. (λ:#0. #0)) ((λ:Sort1. #0) Sort0))
+ACCEPTED as proof of Π(A:Sort0).A : ((λ:Sort1. (λ:#0. #0)) ((λ:Sort2. Sort0) Sort1))
+size 11 split (5,5): cumulative 269757330 tried, 5 accepted
+size 11 split (7,3): cumulative 326444370 tried, 5 accepted
+ACCEPTED as proof of Π(A:Sort0).A : ((λ:((λ:Sort2. Sort1) Sort1). (λ:#0. #0)) Sort0)
+ACCEPTED as proof of Π(A:Sort0).A : (((λ:Sort2. (λ:Sort1. (λ:#0. #0))) Sort1) Sort0)
+ACCEPTED as proof of Π(A:Sort0).A : ((λ:((λ:Sort2. #0) Sort1). (λ:#0. #0)) Sort0)
+ACCEPTED as proof of Π(A:Sort0).A : (((λ:Sort2. (λ:#0. (λ:Sort0. #1))) Sort1) Sort0)
+ACCEPTED as proof of Π(A:Sort0).A : (((λ:Sort1. (λ:Sort1. (λ:#0. #0))) Sort0) Sort0)
+ACCEPTED as proof of Π(A:Sort0).A : ((λ:Sort2. ((λ:Sort1. (λ:#0. #0)) Sort0)) Sort1)
+ACCEPTED as proof of Π(A:Sort0).A : ((λ:((λ:Sort1. Sort1) Sort0). (λ:#0. #0)) Sort0)
+ACCEPTED as proof of Π(A:Sort0).A : ((λ:Sort1. ((λ:Sort1. (λ:#0. #0)) Sort0)) Sort0)
+ACCEPTED as proof of Π(A:Sort0).A : ((λ:Sort1. ((λ:Sort1. (λ:#0. #0)) #0)) Sort0)
+ACCEPTED as proof of Π(A:Sort0).A : ((λ:Sort1. (λ:((λ:Sort1. #0) #0). #0)) Sort0)
+size 11 split (9,1): cumulative 485168082 tried, 15 accepted
+
+real	3m23.674s
+user	35m23.374s
+sys	0m1.137s

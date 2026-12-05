@@ -1,0 +1,37 @@
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on build directory
+warning: unreachable call
+   --> /home/assess/assess/src/qudag/core/network/src/p2p.rs:185:10
+    |
+185 | #[derive(NetworkBehaviour)]
+    |          ^^^^^^^^^^^^^^^^
+    |          |
+    |          unreachable call
+    |          any code following this expression is unreachable
+    |
+    = note: `#[warn(unreachable_code)]` (part of `#[warn(unused)]`) on by default
+    = note: this warning originates in the derive macro `NetworkBehaviour` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: `qudag-network` (lib) generated 1 warning
+   Compiling qudag-fuzz v0.1.0 (/home/assess/assess/src/qudag/fuzz)
+error[E0255]: the name `PeerId` is defined multiple times
+  --> fuzz_targets/network_fuzz.rs:27:1
+   |
+ 8 |     NetworkAddress, NetworkMessage, PeerId, RoutingStrategy,
+   |                                     ------ previous import of the type `PeerId` here
+...
+27 | pub struct PeerId(Vec<u8>);
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^ `PeerId` redefined here
+   |
+   = note: `PeerId` must be defined only once in the type namespace of this module
+help: you can use `as` to change the binding name of the import
+   |
+ 8 |     NetworkAddress, NetworkMessage, PeerId as OtherPeerId, RoutingStrategy,
+   |                                            ++++++++++++++
+
+For more information about this error, try `rustc --explain E0255`.
+error: could not compile `qudag-fuzz` (bin "network_fuzz") due to 1 previous error
+Error: failed to build fuzz script: ASAN_OPTIONS="detect_odr_violation=0" RUSTFLAGS=" -Cpasses=sancov-module -Cllvm-args=-sanitizer-coverage-level=4 -Cllvm-args=-sanitizer-coverage-inline-8bit-counters -Cllvm-args=-sanitizer-coverage-pc-table -Cllvm-args=-sanitizer-coverage-trace-compares --cfg fuzzing -Cllvm-args=-simplifycfg-branch-fold-threshold=0 -Zsanitizer=address -Cllvm-args=-sanitizer-coverage-stack-depth -Ccodegen-units=1" "cargo" "build" "--manifest-path" "/home/assess/assess/src/qudag/fuzz/Cargo.toml" "--target" "x86_64-unknown-linux-gnu" "--release" "--config" "profile.release.debug=\"line-tables-only\"" "--bin" "network_fuzz"

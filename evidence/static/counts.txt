@@ -1,0 +1,2 @@
+qudag unsafe blocks: 75, unwrap/expect: 1583
+lean-agentic unsafe blocks: 8, unwrap/expect: 202

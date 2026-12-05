@@ -1,0 +1,40 @@
+Usage: aqe [options] [command]
+
+Agentic QE - Domain-Driven Quality Engineering
+
+Options:
+  -V, --version   output the version number
+  -h, --help      display help for command
+
+Commands:
+  init            Initialize the AQE v3 system
+  status          Show system status
+  health          Check system health
+  task            Manage QE tasks
+  agent           Manage QE agents
+  domain          Domain operations
+  protocol        Execute coordination protocols
+  brain           Export, import, and inspect QE brain state
+  hypergraph|hg   Query the code knowledge hypergraph
+  heartbeat       Manage the token-free heartbeat scheduler
+  routing         View routing performance, economics, and accuracy
+  workflow        Manage QE workflows and pipelines (ADR-041)
+  test            Test generation, execution, scheduling, and load testing
+  coverage        Coverage analysis shortcut
+  quality         Quality assessment shortcut
+  quality-gate    Two-gate, three-valued quality verdict against a pinned
+                  checklist (ADR-119)
+  security        Security scanning and URL validation
+  arena           Competitive test-strategy tournaments (ADR-104)
+  code            Code intelligence analysis
+  completions     Generate shell completions for aqe
+  upgrade         Detect optional native bindings and recommend install / flag
+                  changes
+  fleet           Fleet operations with multi-agent progress tracking
+  validate        Validation commands for skills and agents
+  skill           Skill validation and reporting (ADR-056)
+  eval            Run skill evaluation suites in parallel
+  ci              CI/CD pipeline orchestration
+  token-usage     View and analyze token consumption metrics (ADR-042)
+  llm             LLM Router management (ADR-043)
+  sync            Sync local learning data to cloud PostgreSQL

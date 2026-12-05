@@ -1,0 +1,6 @@
+n=30 depth=12 gates=564 time=1909.59s norm=1.000000000001 VmHWM:	16780184 kB 
+aer time 167.4s
+same bit order: max|amp diff| (global-phase aligned) = 1.915e-19; max|prob diff| = 4.301e-23; sampled 20000 amplitudes
+reversed bit order: max|amp diff| (global-phase aligned) = 2.973e-04; max|prob diff| = 8.873e-08; sampled 20000 amplitudes
+	Command being timed: "python3 -I /home/assess/assess/probes/ruqu_compare.py /home/assess/assess/probes/ruqu-probe/target/release/ruqu-probe 30 7 12 ."
+	Maximum resident set size (kbytes): 16873164

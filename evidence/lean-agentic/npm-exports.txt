@@ -1,0 +1,1 @@
+[ 'init', 'LeanDemo', 'createDemo', 'quickStart', 'setDebug', 'wasm' ]

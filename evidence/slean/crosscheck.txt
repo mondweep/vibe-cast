@@ -1,0 +1,3 @@
+84 claims, 129528 random lattice checks, 0 counterexamples
+rule30 density changes on [0,0,0,1]: True
+rule184 flux J = [0, 0, 0, 0, 0, 0, -1, -1]

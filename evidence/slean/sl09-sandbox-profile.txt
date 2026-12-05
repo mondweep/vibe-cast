@@ -1,0 +1,10 @@
+slean/codex_agent.py:329:        backend = "sandbox-exec" if sys.platform == "darwin" else "bwrap" if sys.platform.startswith("linux") else None
+slean/codex_agent.py:331:            raise RuntimeError("Codex profile requires sandbox-exec or bwrap; refusing unisolated execution")
+slean/isolation.py:11:  (``sandbox-exec`` on macOS, ``bwrap`` on Linux): reading or writing the engine
+slean/isolation.py:141:    if sys.platform == "darwin" and shutil.which("sandbox-exec"):
+slean/isolation.py:158:        return ["sandbox-exec", "-p", "\n".join(rules), *cmd], {**info, "mode": "sandbox-exec"}
+slean/isolation.py:159:    if sys.platform.startswith("linux") and shutil.which("bwrap"):
+slean/isolation.py:160:        args = ["bwrap", "--dev-bind", "/", "/"]
+slean/isolation.py:168:            args += ["--bind", _real(p), _real(p)]
+slean/isolation.py:172:            args += ["--ro-bind", _real(p), _real(p)]
+slean/isolation.py:173:        return [*args, "--", *cmd], {**info, "mode": "bwrap"}

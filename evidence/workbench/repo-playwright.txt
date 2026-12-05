@@ -1,0 +1,7 @@
+
+Running 3 tests using 1 worker
+
+[1/3] tests/guest-assets.spec.js:3:1 › Guest packages use verified bytes and a system PATH during root installation
+[2/3] tests/headless.spec.js:7:1 › downloaded headless runner verifies Debian and executes a local workflow
+[3/3] tests/network-page.spec.js:3:1 › Network page validates the relay and reads the offline guest kernel tables
+  3 passed (15.4s)

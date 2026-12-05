@@ -1,0 +1,11 @@
+spawn /home/assess/assess/src/qudag/target/release/qudag vault init --force
+[2m2026-12-05T12:59:59.717065Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/commands.rs[0m[2m:[0m[2m1123:[0m Executing vault init command
+Initializing new password vault...
+Enter master password: 
+Confirm password: 
+[2m2026-12-05T12:59:59.717556Z[0m [32m INFO[0m ThreadId(01) [2mcore/vault/src/vault.rs[0m[2m:[0m[2m84:[0m Creating new vault at: /home/assess/.qudag/vault.qdag
+[2m2026-12-05T12:59:59.863073Z[0m [32m INFO[0m ThreadId(01) [2mcore/vault/src/dag_storage.rs[0m[2m:[0m[2m63:[0m Created new vault DAG with root ID: VertexId([24, 238, 93, 10, 57, 126, 103, 1, 117, 56, 85, 168, 79, 200, 22, 61])
+[2m2026-12-05T12:59:59.863364Z[0m [32m INFO[0m ThreadId(01) [2mcore/vault/src/vault.rs[0m[2m:[0m[2m128:[0m Vault created successfully
+✓ Vault initialized at "/home/assess/.qudag/vault.qdag"
+  Use 'qudag vault add' to add password entries
+init rc=0

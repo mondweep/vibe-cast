@@ -1,0 +1,11 @@
+[2m2026-12-05T12:25:45.371032Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m803:[0m Getting node status
+[2m2026-12-05T12:25:45.371059Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/commands.rs[0m[2m:[0m[2m1807:[0m Fetching node status...
+Node Status:
+============
+Status: Not running
+Port: 8000 (configured)
+Data Directory: "/root/.qudag/data"
+Log File: "/root/.qudag/qudag.log"
+
+Use 'qudag start' to start the node
+status rc=0

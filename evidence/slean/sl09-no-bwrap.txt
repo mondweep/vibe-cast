@@ -1,0 +1,2 @@
+bwrap visible: None
+['CLIENT', 'ENDPOINT', 'Path', 'SHARED_TMP', 'agent_env', 'annotations', 'client_script', 'contextlib', 'io', 'json', 'os', 'sandbox', 'serve', 'shutil', 'socket', 'sys', 'tempfile', 'threading']

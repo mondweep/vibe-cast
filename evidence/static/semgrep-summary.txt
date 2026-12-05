@@ -1,0 +1,6 @@
+qudag: 50 findings; by rule: args=7, current-exe=5, unsafe-usage=38
+lean-agentic: 0 findings; by rule: 
+rvm/examples/agent-workbench: 0 findings; by rule: 
+midstream: 1 findings; by rule: unsafe-usage=1
+ruqu: 14 findings; by rule: args=7, unsafe-usage=7
+ruflo/v3/@claude-flow/aidefence: 0 findings; by rule: 

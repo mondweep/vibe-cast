@@ -1,0 +1,468 @@
+{
+  "overall": "warn",
+  "rows": [
+    {
+      "subsystem": "models",
+      "level": "info",
+      "message": "no local model inventory yet; run `ak models refresh` explicitly",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "versions",
+      "level": "ok",
+      "message": "ruflo 3.82.1 (latest known; live; observed 2026-12-05T12:09:15.009Z)",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "versions",
+      "level": "info",
+      "message": "Ruflo support window not yet known: run ak sync to record Ruflo's release dates",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "versions",
+      "level": "ok",
+      "message": "agentic-qe 3.15.25 (latest known; live; observed 2026-12-05T12:09:15.301Z)",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "versions",
+      "level": "ok",
+      "message": "@anthropic-ai/claude-code 2.1.337 (latest known; live; observed 2026-12-05T12:09:15.579Z)",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "ruvnet-brain",
+      "level": "warn",
+      "message": "RuvNet Brain not installed",
+      "fix": "setup installs it (or `ak sync`)",
+      "repair": "sync"
+    },
+    {
+      "subsystem": "ruvnet-brain-plugin",
+      "level": "info",
+      "message": "Claude user plugin registry has no Brain registration; KB and MCP health are separate",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "ruflo-components",
+      "level": "info",
+      "message": "ruflo components: 6 of 7 active (ruflo 3.82.1)",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "ruflo-components",
+      "level": "ok",
+      "message": "Typesafe agent picker — active: Applied and confirmed by ruflo's own evidence.",
+      "fix": null,
+      "repair": null,
+      "state": "active"
+    },
+    {
+      "subsystem": "ruflo-components",
+      "level": "ok",
+      "message": "MiniLM agent picker — active: Applied and confirmed by ruflo's own evidence.",
+      "fix": null,
+      "repair": null,
+      "state": "active"
+    },
+    {
+      "subsystem": "ruflo-components",
+      "level": "info",
+      "message": "MCP tool governance — unknown: No current evidence, so ak does not claim this component is on. No ruflo MCP tool calls have been audited in the last 24 hours, so enforcement has not been observed yet. Run ak status --refresh to collect evidence.",
+      "fix": null,
+      "repair": null,
+      "state": "unknown"
+    },
+    {
+      "subsystem": "ruflo-components",
+      "level": "ok",
+      "message": "Learning profile — active: Applied and confirmed by ruflo's own evidence.",
+      "fix": null,
+      "repair": null,
+      "state": "active"
+    },
+    {
+      "subsystem": "ruflo-components",
+      "level": "ok",
+      "message": "MetaHarness turn-credit — active: Applied and confirmed by ruflo's own evidence.",
+      "fix": null,
+      "repair": null,
+      "state": "active"
+    },
+    {
+      "subsystem": "ruflo-components",
+      "level": "ok",
+      "message": "Memory durability fix (#2887) — active: Applied and confirmed by ruflo's own evidence.",
+      "fix": null,
+      "repair": null,
+      "state": "active"
+    },
+    {
+      "subsystem": "ruflo-components",
+      "level": "ok",
+      "message": "Ruflo funnel (promotions) — active: Applied and confirmed by ruflo's own evidence.",
+      "fix": null,
+      "repair": null,
+      "state": "active"
+    },
+    {
+      "subsystem": "ruflo-components",
+      "level": "info",
+      "message": "Encryption at rest — not yet managed: ak does not manage this yet; it is waiting on ADR-0059, so nothing here needs ak sync.",
+      "fix": null,
+      "repair": null,
+      "state": "not-managed-yet"
+    },
+    {
+      "subsystem": "self",
+      "level": "ok",
+      "message": "kit 4.0.0-alpha.61 (latest)",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "natives",
+      "level": "ok",
+      "message": "native better-sqlite3 in 1 agentdb location(s)",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "natives",
+      "level": "ok",
+      "message": "ruflo memory runtime native (memory, cli)",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "memory",
+      "level": "info",
+      "message": "no project here: this folder is the home folder, so Claude Code's and Codex's Ruflo launcher (`ak x ruflo-mcp`) uses the user-level store /home/assess/.claude-flow/memory instead of creating .swarm here",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "memory",
+      "level": "info",
+      "message": "1 stray Ruflo store outside any project: ~/.swarm (442.4 KB with WAL). Ruflo ran with those folders as its working directory; ak's launcher now uses ~/.claude-flow/memory there instead. ak reports it only and leaves it in place",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "npx",
+      "level": "ok",
+      "message": "npx cache holds no stale ruflo-family envs",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "security",
+      "level": "ok",
+      "message": "@claude-flow/security + aidefence present (defend functional)",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "learning",
+      "level": "info",
+      "message": "no learning state in this project (plain `ak setup` here configures the machine only; run `ak setup --project` to activate this folder)",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "aqe-embedding",
+      "level": "warn",
+      "message": "endpoint; backend configured-unverified; last live check failed just now (ak status --refresh=live): endpoint-unreachable; corpus compatibility unverified",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "aqe",
+      "level": "info",
+      "message": "agentic-qe not initialized in this project",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "agent-browser",
+      "level": "ok",
+      "message": "agent-browser 0.27.3 ready for Ruflo (Kit-managed; agent-browser-cache)",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "mcp",
+      "level": "warn",
+      "message": "ruflo MCP not registered",
+      "fix": "setup/sync registers claude-flow at user scope",
+      "repair": "sync"
+    },
+    {
+      "subsystem": "deja-vu",
+      "level": "info",
+      "message": "deja-vu disabled — package, host wiring, and history remain unprobed",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "hosts",
+      "level": "ok",
+      "message": "claude 2.1.337 (npm)",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "hosts",
+      "level": "ok",
+      "message": "claude auth: oauth (subscription, $0) · login (keychain — inferred)",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "providers",
+      "level": "info",
+      "message": "claude: Managed by ak (default host)",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "providers",
+      "level": "info",
+      "message": "codex: Not installed",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "providers",
+      "level": "info",
+      "message": "opencode: Not installed",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "daemons",
+      "level": "ok",
+      "message": "none running",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "blocks",
+      "level": "warn",
+      "message": "4 CLAUDE.md block(s) drifted: ruflo-preamble→upserted, ruflo-reference→upserted, ruflo-aqe-reference→upserted, ruvnet-brain-reference→upserted",
+      "fix": "sync reconciles blocks",
+      "repair": "sync"
+    },
+    {
+      "subsystem": "statusline",
+      "level": "info",
+      "message": "no project statusline here (created by setup)",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "context",
+      "level": "info",
+      "message": "Host context controls not inspected; live session window and usage unverified",
+      "fix": null,
+      "repair": null,
+      "contextReport": {
+        "schemaVersion": 1,
+        "observedAt": "2026-12-05T12:09:17.787Z",
+        "hosts": [
+          {
+            "host": "claude",
+            "label": "Claude",
+            "enabled": true,
+            "managed": false,
+            "state": "not-inspected",
+            "source": "integration-configuration",
+            "observedAt": "2026-12-05T12:09:17.787Z",
+            "cacheFetchedAt": null,
+            "runtimeVerified": false,
+            "modelCapacity": null,
+            "configuredRequest": null,
+            "effectiveWindow": null,
+            "usage": null,
+            "compaction": {
+              "configuredThreshold": null,
+              "scope": "unverified",
+              "runtimeThreshold": null,
+              "control": "not-inspected"
+            },
+            "models": [],
+            "modelsOmitted": 0,
+            "nativeControls": "Native model selection, autoCompactWindow and /autocompact; settings not inspected here.",
+            "inventoryCapturedAt": null,
+            "inventoryScopeId": null,
+            "limitations": [
+              "Context and compaction configuration not inspected; agentic-kit does not manage these controls.",
+              "Live session window and usage unverified; historical input observations remain in Usage → Context."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "subsystem": "live-checks",
+      "level": "ok",
+      "message": "providers: last live check passed just now (ak status --refresh=live)",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "live-checks",
+      "level": "ok",
+      "message": "security: last live check passed just now (ak status --refresh=live)",
+      "fix": null,
+      "repair": null
+    },
+    {
+      "subsystem": "live-checks",
+      "level": "ok",
+      "message": "memory: last live check passed just now (ak status --refresh=live)",
+      "fix": null,
+      "repair": null
+    }
+  ],
+  "refresh": {
+    "strength": "live",
+    "ok": true,
+    "stages": [
+      {
+        "id": "maintenance",
+        "label": "Refreshing Maintenance evidence",
+        "state": "done",
+        "detail": "checked 6 of 6 providers",
+        "elapsedMs": 550
+      },
+      {
+        "id": "inventory",
+        "label": "Rebuilding the inventory",
+        "state": "done",
+        "detail": null,
+        "elapsedMs": 86
+      },
+      {
+        "id": "live",
+        "label": "Running live checks",
+        "state": "done",
+        "detail": "1 failed, 3 passed",
+        "elapsedMs": 4734
+      },
+      {
+        "id": "local",
+        "label": "Re-checking local evidence and versions",
+        "state": "done",
+        "detail": null,
+        "elapsedMs": 3152
+      }
+    ]
+  },
+  "live": [
+    {
+      "id": "aqe-embedding",
+      "status": "failed",
+      "reason": "endpoint-unreachable",
+      "elapsedMs": 78,
+      "entries": [
+        {
+          "level": "fail",
+          "text": "live embedding request: failed; reason=endpoint-unreachable; dimension=unknown"
+        }
+      ],
+      "applies": true
+    },
+    {
+      "id": "providers",
+      "status": "passed",
+      "reason": null,
+      "elapsedMs": 378,
+      "entries": [
+        {
+          "level": "heading",
+          "text": "providers — kit config matches installed CLIs; ruflo/aqe see the wiring"
+        },
+        {
+          "level": "ok",
+          "text": "host 'claude' enabled and installed (v2.1.337)"
+        },
+        {
+          "level": "ok",
+          "text": "ruflo providers list ok"
+        },
+        {
+          "level": "info",
+          "text": "project checks skipped: not inside a repository (AQE billing, fallback chain and external providers are per project)"
+        }
+      ],
+      "applies": true
+    },
+    {
+      "id": "security",
+      "status": "passed",
+      "reason": null,
+      "elapsedMs": 752,
+      "entries": [
+        {
+          "level": "heading",
+          "text": "security — packages load, defend flags injection / passes clean"
+        },
+        {
+          "level": "ok",
+          "text": "@claude-flow/security present"
+        },
+        {
+          "level": "ok",
+          "text": "@claude-flow/aidefence present"
+        },
+        {
+          "level": "ok",
+          "text": "defend: flags injection (2 threats), passes clean"
+        },
+        {
+          "level": "info",
+          "text": "secrets scan skipped: not inside a repository"
+        }
+      ],
+      "applies": true
+    },
+    {
+      "id": "memory",
+      "status": "passed",
+      "reason": null,
+      "elapsedMs": 4723,
+      "entries": [
+        {
+          "level": "heading",
+          "text": "memory — store, retrieve, locate the on-disk row, purge, and observe CLI/MCP routing in an isolated dir"
+        },
+        {
+          "level": "ok",
+          "text": "CLI store → retrieve returned the exact value"
+        },
+        {
+          "level": "ok",
+          "text": "on-disk row confirmed in memory.db (sqljs)"
+        },
+        {
+          "level": "warn",
+          "text": "default purge left the proof row in agentdb-memory.db while reporting success; clearing it with --path"
+        },
+        {
+          "level": "ok",
+          "text": "isolated proof namespace purged"
+        }
+      ],
+      "applies": true
+    }
+  ]
+}

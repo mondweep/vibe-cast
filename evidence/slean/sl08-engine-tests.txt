@@ -1,0 +1,50 @@
+..............................................E.E..F.E.E...................
+======================================================================
+ERROR: test_confined_agent_cannot_read_a_sibling_lab (test_isolation.Isolation.test_confined_agent_cannot_read_a_sibling_lab)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/assess/assess/src/slean/engine/tests/test_isolation.py", line 93, in test_confined_agent_cannot_read_a_sibling_lab
+    self.assertEqual((codes["lab"], codes["own"]), ("0", "0"), out.stdout + out.stderr)
+                      ~~~~~^^^^^^^
+KeyError: 'lab'
+
+======================================================================
+ERROR: test_hidden_directories_except_own_paths (test_isolation.Isolation.test_hidden_directories_except_own_paths)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/assess/assess/src/slean/engine/tests/test_isolation.py", line 175, in test_hidden_directories_except_own_paths
+    self.assertNotEqual(codes["other"], "0")
+                        ~~~~~^^^^^^^^^
+KeyError: 'other'
+
+======================================================================
+ERROR: test_sandboxed_agent_cannot_reach_answers_engine_or_state (test_isolation.Isolation.test_sandboxed_agent_cannot_reach_answers_engine_or_state)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/assess/assess/src/slean/engine/tests/test_isolation.py", line 70, in test_sandboxed_agent_cannot_reach_answers_engine_or_state
+    self.assertEqual(codes["lab"], "0", out.stdout + out.stderr)
+                     ~~~~~^^^^^^^
+KeyError: 'lab'
+
+======================================================================
+ERROR: test_shared_tmp_is_hidden_except_the_lab_own_paths (test_isolation.Isolation.test_shared_tmp_is_hidden_except_the_lab_own_paths)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/assess/assess/src/slean/engine/tests/test_isolation.py", line 135, in test_shared_tmp_is_hidden_except_the_lab_own_paths
+    self.assertNotEqual(codes["other"], "0", out.stdout)
+                        ~~~~~^^^^^^^^^
+KeyError: 'other'
+
+======================================================================
+FAIL: test_owned_paths_can_canonicalize_without_reading_hidden_parent (test_isolation.Isolation.test_owned_paths_can_canonicalize_without_reading_hidden_parent)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/assess/assess/src/slean/engine/tests/test_isolation.py", line 190, in test_owned_paths_can_canonicalize_without_reading_hidden_parent
+    self.assertEqual(out.returncode, 0, out.stdout + out.stderr)
+AssertionError: 1 != 0 : bwrap: setting up uid map: Permission denied
+
+
+----------------------------------------------------------------------
+Ran 75 tests in 139.877s
+
+FAILED (failures=1, errors=4)

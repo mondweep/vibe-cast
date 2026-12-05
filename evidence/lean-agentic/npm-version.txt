@@ -1,0 +1,2 @@
+version = '0.3.4'
+dist.integrity = 'sha512-36MH9dJ1DMA7Dm32uWayCldAkHyr8wt6/RVix3bEYMv3qlm2ojHbjVuKBnyfJD5H74EoQJz+kap6DKxNNGvIlQ=='

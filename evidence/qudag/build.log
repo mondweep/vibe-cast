@@ -1,0 +1,1960 @@
+warning: profiles for the non root package will be ignored, specify profiles at the workspace root:
+package:   /home/assess/assess/src/qudag/qudag-wasm/Cargo.toml
+workspace: /home/assess/assess/src/qudag/Cargo.toml
+    Updating crates.io index
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+ Downloading crates ...
+  Downloaded anes v0.1.6
+  Downloaded aead v0.5.2
+  Downloaded ahash v0.8.12
+  Downloaded aes v0.8.4
+  Downloaded aes-gcm v0.10.3
+  Downloaded http-range-header v0.4.2
+  Downloaded httpdate v1.0.3
+  Downloaded iana-time-zone v0.1.65
+  Downloaded hyper-rustls v0.27.9
+  Downloaded dirs-sys v0.4.1
+  Downloaded http v0.2.12
+  Downloaded der-parser v10.0.0
+  Downloaded find-msvc-tools v0.1.12
+  Downloaded ed25519 v2.2.3
+  Downloaded fixedbitset v0.4.2
+  Downloaded argon2 v0.5.3
+  Downloaded futures v0.3.34
+  Downloaded der v0.8.2
+  Downloaded fragile v2.1.0
+  Downloaded asn1-rs-impl v0.2.0
+  Downloaded ed25519-dalek v2.2.0
+  Downloaded ghash v0.5.1
+  Downloaded ciborium-io v0.2.2
+  Downloaded dashmap v5.5.3
+  Downloaded dtoa v1.0.11
+  Downloaded bumpalo v3.20.3
+  Downloaded dirs v5.0.1
+  Downloaded ed25519 v3.0.0
+  Downloaded float-cmp v0.10.0
+  Downloaded asn1-rs v0.7.2
+  Downloaded ed25519-dalek v3.0.0
+  Downloaded env_logger v0.11.11
+  Downloaded base-x v0.2.11
+  Downloaded ciborium-ll v0.2.2
+  Downloaded fxhash v0.2.1
+  Downloaded quick-error v1.2.3
+  Downloaded assert-json-diff v2.0.2
+  Downloaded criterion-plot v0.5.0
+  Downloaded downcast v0.11.0
+  Downloaded event-listener-strategy v0.5.4
+  Downloaded async-trait v0.1.92
+  Downloaded bs58 v0.5.1
+  Downloaded event-listener v5.4.2
+  Downloaded base45 v3.2.0
+  Downloaded cbor4ii v1.2.4
+  Downloaded clap v4.6.6
+  Downloaded data-encoding-macro v0.1.21
+  Downloaded difflib v0.4.0
+  Downloaded fastbloom v0.17.0
+  Downloaded fs2 v0.4.3
+  Downloaded parking v2.2.1
+  Downloaded igd-next v0.17.1
+  Downloaded is-terminal v0.4.17
+  Downloaded bit-set v0.8.0
+  Downloaded normalize-line-endings v0.3.0
+  Downloaded instant v0.1.13
+  Downloaded generic-array v0.14.7
+  Downloaded libp2p-identify v0.48.0
+  Downloaded libm v0.2.16
+  Downloaded cipher v0.4.4
+  Downloaded hex_fmt v0.3.0
+  Downloaded libp2p-ping v0.48.0
+  Downloaded libp2p-quic v0.14.0
+  Downloaded metrics-macros v0.7.1
+  Downloaded mockito v1.7.2
+  Downloaded netlink-sys v0.8.8
+  Downloaded opaque-debug v0.3.1
+  Downloaded asynchronous-codec v0.7.0
+  Downloaded cast v0.3.0
+  Downloaded data-encoding-macro-internal v0.1.19
+  Downloaded env_filter v2.0.0
+  Downloaded libp2p-allow-block-list v0.7.0
+  Downloaded libp2p-tcp v0.45.0
+  Downloaded lru v0.18.4
+  Downloaded oid-registry v0.8.1
+  Downloaded option-ext v0.2.0
+  Downloaded parking_lot_core v0.8.6
+  Downloaded polyval v0.6.2
+  Downloaded predicates-tree v1.0.13
+  Downloaded prost-derive v0.14.4
+  Downloaded bit-vec v0.8.0
+  Downloaded const-str v0.4.3
+  Downloaded constant_time_eq v0.3.1
+  Downloaded futures-bounded v0.3.1
+  Downloaded gloo-timers v0.2.6
+  Downloaded critical-section v1.2.0
+  Downloaded crunchy v0.2.4
+  Downloaded curve25519-dalek-derive v0.1.1
+  Downloaded futures-executor v0.3.34
+  Downloaded inout v0.1.4
+  Downloaded ml-kem v0.3.2
+  Downloaded multibase v0.9.3
+  Downloaded nohash-hasher v0.2.0
+  Downloaded predicates v3.1.4
+  Downloaded predicates-core v1.0.10
+  Downloaded asn1-rs-derive v0.6.0
+  Downloaded assert_cmd v2.2.2
+  Downloaded bincode v1.3.3
+  Downloaded chacha20 v0.9.1
+  Downloaded hashlink v0.12.2
+  Downloaded futures-macro v0.3.34
+  Downloaded ciborium v0.2.2
+  Downloaded concurrent-queue v2.5.0
+  Downloaded crc32fast v1.5.1
+  Downloaded ctutils v0.4.8
+  Downloaded data-encoding v2.11.1
+  Downloaded futures-rustls v0.26.0
+  Downloaded half v2.7.1
+  Downloaded libp2p-yamux v0.48.0
+  Downloaded plotters-svg v0.3.7
+  Downloaded pqcrypto-traits v0.3.5
+  Downloaded crypto-common v0.1.7
+  Downloaded futures-timer v3.0.3
+  Downloaded gethostname v0.4.3
+  Downloaded clap_derive v4.6.4
+  Downloaded async-channel v2.5.0
+  Downloaded attohttpc v0.30.1
+  Downloaded chacha20poly1305 v0.10.1
+  Downloaded cmov v0.5.4
+  Downloaded toml v0.8.23
+  Downloaded base64 v0.21.7
+  Downloaded rand v0.8.8
+  Downloaded axum v0.7.9
+  Downloaded axum-core v0.4.5
+  Downloaded cc v1.4.5
+  Downloaded chrono v0.4.45
+  Downloaded clap_builder v4.6.6
+  Downloaded criterion v0.5.1
+  Downloaded ctr v0.9.2
+  Downloaded hickory-net v0.26.3
+  Downloaded hickory-resolver v0.26.3
+  Downloaded hkdf v0.13.0
+  Downloaded hmac v0.13.0
+  Downloaded if-watch v3.2.2
+  Downloaded module-lattice v0.2.3
+  Downloaded prometheus-client-derive-encode v0.5.1
+  Downloaded rcgen v0.13.2
+  Downloaded rtoolbox v0.0.6
+  Downloaded tinytemplate v1.2.1
+  Downloaded base256emoji v1.0.2
+  Downloaded blake2 v0.10.6
+  Downloaded console_error_panic_hook v0.1.7
+  Downloaded curve25519-dalek v4.1.3
+  Downloaded curve25519-dalek v5.0.0
+  Downloaded quinn v0.11.11
+  Downloaded zstd v0.13.4
+  Downloaded hickory-proto v0.26.3
+  Downloaded kem v0.3.0
+  Downloaded quinn-proto v0.11.19
+  Downloaded xmltree v0.10.3
+  Downloaded thiserror-impl v2.0.20
+  Downloaded wasm-bindgen-futures v0.4.58
+  Downloaded tokio-stream v0.1.19
+  Downloaded tower-http v0.5.2
+  Downloaded keccak v0.1.6
+  Downloaded libp2p-tls v0.7.0
+  Downloaded match-lookup v0.1.3
+  Downloaded mime_guess v2.0.5
+  Downloaded num-integer v0.1.47
+  Downloaded poly1305 v0.8.0
+  Downloaded rand v0.10.2
+  Downloaded unicase v2.9.0
+  Downloaded wait-timeout v0.2.1
+  Downloaded lru-slab v0.1.2
+  Downloaded wasm-bindgen-test v0.3.58
+  Downloaded x25519-dalek v2.0.1
+  Downloaded plotters-backend v0.3.7
+  Downloaded prost-codec v0.4.0
+  Downloaded tungstenite v0.20.1
+  Downloaded rtnetlink v0.20.0
+  Downloaded libp2p-swarm-derive v0.36.0
+  Downloaded serde_spanned v0.6.9
+  Downloaded serde_urlencoded v0.7.1
+  Downloaded wasm-bindgen-macro v0.2.108
+  Downloaded thiserror-impl v1.0.69
+  Downloaded zerocopy v0.8.57
+  Downloaded termtree v0.5.1
+  Downloaded thiserror v2.0.20
+  Downloaded pin-project-internal v1.1.13
+  Downloaded wasm-bindgen v0.2.108
+  Downloaded zstd-safe v7.4.0
+  Downloaded libp2p-dcutr v0.15.0
+  Downloaded multihash v0.19.5
+  Downloaded paste v1.0.15
+  Downloaded webpki-roots v0.26.11
+  Downloaded netlink-packet-core v0.8.2
+  Downloaded pem v3.0.6
+  Downloaded rand_chacha v0.3.1
+  Downloaded resolv-conf v0.7.6
+  Downloaded rw-stream-sink v0.5.0
+  Downloaded send_wrapper v0.4.0
+  Downloaded tokio-macros v2.7.2
+  Downloaded unarray v0.1.4
+  Downloaded universal-hash v0.5.1
+  Downloaded unsigned-varint v0.8.0
+  Downloaded utf-8 v0.7.6
+  Downloaded void v1.0.2
+  Downloaded wasm-bindgen-test-macro v0.3.58
+  Downloaded tagptr v0.2.0
+  Downloaded zerofrom-derive v0.1.7
+  Downloaded signal-hook-registry v1.4.8
+  Downloaded tokio-test v0.4.5
+  Downloaded xml-rs v0.8.29
+  Downloaded libp2p-connection-limits v0.7.0
+  Downloaded libp2p-dns v0.45.0
+  Downloaded mockall v0.13.1
+  Downloaded multistream-select v0.14.0
+  Downloaded rusty-fork v0.3.1
+  Downloaded similar v2.7.0
+  Downloaded siphasher v1.0.3
+  Downloaded tokio-tungstenite v0.20.1
+  Downloaded uuid v1.26.1
+  Downloaded yasna v0.6.0
+  Downloaded quickcheck v1.1.0
+  Downloaded rand_xorshift v0.4.0
+  Downloaded ryu v1.0.23
+  Downloaded matchit v0.7.3
+  Downloaded multiaddr v0.19.1
+  Downloaded oorandom v11.1.5
+  Downloaded sha2 v0.11.1
+  Downloaded tinyvec_macros v0.1.1
+  Downloaded wasm-bindgen-macro-support v0.2.108
+  Downloaded signature v3.0.0
+  Downloaded keccak v0.2.2
+  Downloaded libp2p-metrics v0.18.0
+  Downloaded libp2p-noise v0.47.0
+  Downloaded libp2p-upnp v0.7.0
+  Downloaded libp2p-websocket v0.46.0
+  Downloaded pqcrypto-internals v0.2.11
+  Downloaded rpassword v7.5.4
+  Downloaded rusticata-macros v4.1.0
+  Downloaded serde_path_to_error v0.1.20
+  Downloaded tinyvec v1.13.2
+  Downloaded toml_write v0.1.2
+  Downloaded wasm-bindgen-shared v0.2.108
+  Downloaded netlink-proto v0.12.2
+  Downloaded serde-wasm-bindgen v0.6.5
+  Downloaded toml_datetime v0.6.11
+  Downloaded wasm-bindgen-test-shared v0.2.108
+  Downloaded zerocopy-derive v0.8.57
+  Downloaded zeroize_derive v1.5.0
+  Downloaded parking_lot v0.11.2
+  Downloaded password-hash v0.5.0
+  Downloaded pkcs8 v0.11.0
+  Downloaded prost v0.14.4
+  Downloaded reqwest v0.12.28
+  Downloaded whoami v1.6.1
+  Downloaded yamux v0.14.1
+  Downloaded libp2p-autonat v0.16.0
+  Downloaded libp2p-identity v0.3.1
+  Downloaded libp2p-mdns v0.49.0
+  Downloaded libp2p-relay v0.22.0
+  Downloaded libp2p-request-response v0.30.0
+  Downloaded metrics v0.21.1
+  Downloaded mockall_derive v0.13.1
+  Downloaded smallvec v1.16.0
+  Downloaded spki v0.8.0
+  Downloaded sys-info v0.9.1
+  Downloaded thiserror v1.0.69
+  Downloaded uint v0.10.1
+  Downloaded yasna v0.5.2
+  Downloaded pin-project v1.1.13
+  Downloaded web-time v1.1.0
+  Downloaded js-sys v0.3.85
+  Downloaded libp2p-core v0.44.0
+  Downloaded libp2p-swarm v0.48.0
+  Downloaded soketto v0.8.1
+  Downloaded libp2p v0.57.1
+  Downloaded prefix-trie v0.8.4
+  Downloaded toml_edit v0.22.27
+  Downloaded webpki-roots v1.0.11
+  Downloaded prometheus-client v0.25.2
+  Downloaded itertools v0.10.5
+  Downloaded num-bigint v0.4.8
+  Downloaded x25519-dalek v3.0.0
+  Downloaded x509-parser v0.18.1
+  Downloaded libp2p-gossipsub v0.50.1
+  Downloaded libp2p-kad v0.49.0
+  Downloaded plotters v0.3.7
+  Downloaded syn v3.0.5
+  Downloaded tower v0.4.13
+  Downloaded netlink-packet-route v0.28.0
+  Downloaded sha3 v0.11.0
+  Downloaded proptest v1.11.0
+  Downloaded moka v0.12.16
+  Downloaded rustix v1.1.6
+  Downloaded web-sys v0.3.85
+  Downloaded sled v0.34.7
+  Downloaded sha3 v0.10.9
+  Downloaded petgraph v0.6.5
+  Downloaded zstd-sys v2.1.2+zstd.1.5.7
+  Downloaded snow v0.10.0
+  Downloaded pqcrypto-mldsa v0.1.2
+  Downloaded pqcrypto-mlkem v0.1.1
+  Downloaded pqcrypto-hqc v0.2.2
+    Blocking waiting for file lock on package cache
+warning: output filename collision at /home/assess/assess/src/qudag/target/release/examples/basic_usage
+  |
+  = note: the example target `basic_usage` in package `qudag-vault-core v0.6.0 (/home/assess/assess/src/qudag/core/vault)` has the same output filename as the example target `basic_usage` in package `qudag-dag v0.6.0 (/home/assess/assess/src/qudag/core/dag)`
+  = note: this may become a hard error in the future; see <https://github.com/rust-lang/cargo/issues/6313>
+  = help: consider changing their names to be unique or compiling them separately
+warning: output filename collision at /home/assess/assess/src/qudag/target/release/examples/basic_usage.dwp
+  |
+  = note: the example target `basic_usage` in package `qudag-vault-core v0.6.0 (/home/assess/assess/src/qudag/core/vault)` has the same output filename as the example target `basic_usage` in package `qudag-dag v0.6.0 (/home/assess/assess/src/qudag/core/dag)`
+  = note: this may become a hard error in the future; see <https://github.com/rust-lang/cargo/issues/6313>
+  = help: consider changing their names to be unique or compiling them separately
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.24
+   Compiling quote v1.0.47
+   Compiling cfg-if v1.0.4
+   Compiling libc v0.2.189
+   Compiling memchr v2.8.3
+   Compiling pin-project-lite v0.2.17
+   Compiling portable-atomic v1.15.0
+   Compiling typenum v1.20.1
+   Compiling critical-section v1.2.0
+   Compiling smallvec v1.16.0
+   Compiling log v0.4.34
+   Compiling serde_core v1.0.229
+   Compiling futures-core v0.3.34
+   Compiling bytes v1.12.1
+   Compiling serde v1.0.229
+   Compiling subtle v2.6.1
+   Compiling slab v0.4.12
+   Compiling futures-io v0.3.34
+   Compiling futures-sink v0.3.34
+   Compiling scopeguard v1.2.0
+   Compiling parking_lot_core v0.9.12
+   Compiling futures-task v0.3.34
+   Compiling shlex v2.0.1
+   Compiling lock_api v0.4.14
+   Compiling futures-channel v0.3.34
+   Compiling find-msvc-tools v0.1.12
+   Compiling rand_core v0.10.1
+   Compiling getrandom v0.4.3
+   Compiling version_check v0.9.5
+   Compiling cmov v0.5.4
+   Compiling semver v1.0.28
+   Compiling cpufeatures v0.3.1
+   Compiling const-oid v0.10.2
+   Compiling libm v0.2.16
+   Compiling itoa v1.0.18
+   Compiling autocfg v1.5.1
+   Compiling dunce v1.0.5
+   Compiling either v1.18.0
+   Compiling rustc_version v0.4.1
+   Compiling fnv v1.0.7
+   Compiling ctutils v0.4.8
+   Compiling zerocopy v0.8.57
+   Compiling cpufeatures v0.2.17
+   Compiling getrandom v0.3.4
+   Compiling zmij v1.0.23
+   Compiling serde_json v1.0.151
+   Compiling crossbeam-utils v0.8.23
+   Compiling generic-array v0.14.7
+   Compiling paste v1.0.15
+   Compiling thiserror v1.0.69
+   Compiling heck v0.5.0
+   Compiling glob v0.3.4
+   Compiling num-traits v0.2.19
+   Compiling regex-syntax v0.8.11
+   Compiling aho-corasick v1.1.5
+   Compiling anyhow v1.0.104
+   Compiling lazy_static v1.5.0
+   Compiling crossbeam-epoch v0.9.21
+   Compiling opaque-debug v0.3.1
+   Compiling curve25519-dalek v4.1.3
+   Compiling hex v0.4.3
+   Compiling pqcrypto-traits v0.3.5
+   Compiling foldhash v0.2.0
+   Compiling bitflags v2.13.2
+   Compiling keccak v0.2.2
+   Compiling base64ct v1.8.3
+   Compiling equivalent v1.0.2
+   Compiling syn v2.0.119
+   Compiling syn v3.0.5
+   Compiling signature v2.2.0
+   Compiling arrayvec v0.7.8
+   Compiling keccak v0.1.6
+   Compiling once_cell v1.21.4
+   Compiling ed25519 v2.2.3
+   Compiling constant_time_eq v0.4.2
+   Compiling crossbeam-deque v0.8.8
+   Compiling allocator-api2 v0.2.21
+   Compiling rayon-core v1.13.0
+   Compiling tracing-core v0.1.36
+   Compiling anstyle v1.0.14
+   Compiling utf8parse v0.2.2
+   Compiling thiserror v2.0.20
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling anstyle-query v1.1.5
+   Compiling colorchoice v1.0.5
+   Compiling clap_lex v1.1.0
+   Compiling strsim v0.11.1
+   Compiling rustix v1.1.6
+   Compiling anstyle-parse v1.0.0
+   Compiling linux-raw-sys v0.12.1
+   Compiling fastrand v2.5.0
+   Compiling jobserver v0.1.35
+   Compiling hashbrown v0.17.1
+   Compiling anstream v1.0.0
+   Compiling quick-error v1.2.3
+   Compiling bit-vec v0.8.0
+   Compiling cc v1.4.5
+   Compiling unarray v0.1.4
+   Compiling byteorder v1.5.0
+   Compiling block-buffer v0.10.4
+   Compiling inout v0.1.4
+   Compiling cast v0.3.0
+   Compiling clap_builder v4.6.6
+   Compiling stable_deref_trait v1.2.1
+   Compiling oorandom v11.1.5
+   Compiling ciborium-io v0.2.2
+   Compiling bit-set v0.8.0
+   Compiling plotters-backend v0.3.7
+   Compiling itertools v0.10.5
+   Compiling same-file v1.0.6
+   Compiling rayon v1.12.0
+   Compiling walkdir v2.5.0
+   Compiling getrandom v0.2.17
+   Compiling parking_lot v0.12.5
+   Compiling errno v0.3.14
+   Compiling socket2 v0.6.5
+   Compiling signal-hook-registry v1.4.8
+   Compiling mio v1.2.3
+   Compiling rand_core v0.6.4
+   Compiling crypto-common v0.1.7
+   Compiling regex-automata v0.4.18
+   Compiling password-hash v0.5.0
+   Compiling rand_core v0.9.5
+   Compiling wait-timeout v0.2.1
+   Compiling digest v0.10.7
+   Compiling universal-hash v0.5.1
+   Compiling aead v0.5.2
+   Compiling sha2 v0.10.9
+   Compiling blake2 v0.10.6
+   Compiling polyval v0.6.2
+   Compiling poly1305 v0.8.0
+   Compiling hmac v0.12.1
+   Compiling ghash v0.5.1
+   Compiling hkdf v0.12.4
+   Compiling argon2 v0.5.3
+   Compiling sha3 v0.10.9
+   Compiling tempfile v3.27.0
+   Compiling rand_xorshift v0.4.0
+   Compiling indexmap v2.14.2
+   Compiling uuid v1.26.1
+   Compiling pqcrypto-internals v0.2.11
+   Compiling pqcrypto-hqc v0.2.2
+   Compiling pqcrypto-mldsa v0.1.2
+   Compiling blake3 v1.8.7
+   Compiling rusty-fork v0.3.1
+   Compiling plotters-svg v0.3.7
+   Compiling criterion-plot v0.5.0
+   Compiling is-terminal v0.4.17
+   Compiling percent-encoding v2.3.2
+   Compiling anes v0.1.6
+   Compiling ahash v0.8.12
+   Compiling plotters v0.3.7
+   Compiling chacha20 v0.10.2
+   Compiling writeable v0.6.4
+   Compiling litemap v0.8.3
+   Compiling icu_normalizer_data v2.3.0
+   Compiling utf8_iter v1.0.4
+   Compiling hashbrown v0.14.5
+   Compiling rand v0.10.2
+   Compiling icu_properties_data v2.3.0
+   Compiling form_urlencoded v1.2.2
+   Compiling lru v0.18.4
+   Compiling fixedbitset v0.4.2
+   Compiling data-encoding v2.11.1
+   Compiling curve25519-dalek v5.0.0
+   Compiling synstructure v0.13.2
+   Compiling petgraph v0.6.5
+   Compiling itertools v0.14.0
+   Compiling unsigned-varint v0.8.0
+   Compiling static_assertions v1.1.0
+   Compiling signature v3.0.0
+   Compiling const-str v0.4.3
+   Compiling pkg-config v0.3.34
+   Compiling ed25519 v3.0.0
+   Compiling multihash v0.19.5
+   Compiling bs58 v0.5.1
+   Compiling base45 v3.2.0
+   Compiling base-x v0.2.11
+   Compiling dashmap v5.5.3
+   Compiling futures-timer v3.0.3
+   Compiling web-time v1.1.0
+   Compiling base64 v0.22.1
+   Compiling ring v0.17.14
+   Compiling cmake v0.1.58
+   Compiling fs_extra v1.3.0
+   Compiling untrusted v0.9.0
+   Compiling aws-lc-rs v1.18.1
+   Compiling num-integer v0.1.47
+   Compiling cfg_aliases v0.2.2
+   Compiling hashlink v0.12.2
+   Compiling httparse v1.10.1
+   Compiling rustls v0.23.46
+   Compiling http v1.5.0
+   Compiling time-core v0.1.9
+   Compiling num-conv v0.2.2
+   Compiling aws-lc-sys v0.45.0
+   Compiling powerfmt v0.2.0
+   Compiling tinyvec_macros v0.1.1
+   Compiling time-macros v0.2.32
+   Compiling deranged v0.5.8
+   Compiling tower-service v0.3.3
+   Compiling tinyvec v1.13.2
+   Compiling hashbrown v0.15.5
+   Compiling minimal-lexical v0.2.1
+   Compiling nix v0.30.1
+   Compiling serde_derive v1.0.229
+   Compiling futures-macro v0.3.34
+   Compiling tokio-macros v2.7.2
+   Compiling thiserror-impl v2.0.20
+   Compiling clap_derive v4.6.4
+   Compiling displaydoc v0.2.7
+   Compiling zerovec-derive v0.11.6
+   Compiling data-encoding-macro-internal v0.1.19
+   Compiling async-trait v0.1.92
+   Compiling zeroize_derive v1.5.0
+   Compiling futures-util v0.3.34
+   Compiling tracing-attributes v0.1.31
+   Compiling tokio v1.54.1
+   Compiling curve25519-dalek-derive v0.1.1
+   Compiling zeroize v1.9.0
+   Compiling zerocopy-derive v0.8.57
+   Compiling hybrid-array v0.4.15
+   Compiling thiserror-impl v1.0.69
+   Compiling cipher v0.4.4
+   Compiling regex v1.13.1
+   Compiling aes v0.8.4
+   Compiling ctr v0.9.2
+   Compiling chacha20 v0.9.1
+   Compiling zerofrom-derive v0.1.7
+   Compiling yoke-derive v0.8.2
+   Compiling chacha20poly1305 v0.10.1
+   Compiling metrics-macros v0.7.1
+   Compiling pin-project-internal v1.1.13
+   Compiling prost-derive v0.14.4
+   Compiling tracing v0.1.44
+   Compiling aes-gcm v0.10.3
+   Compiling match-lookup v0.1.3
+   Compiling x25519-dalek v2.0.1
+   Compiling ed25519-dalek v2.2.0
+   Compiling clap v4.6.6
+   Compiling data-encoding-macro v0.1.21
+   Compiling rustls-pki-types v1.15.1
+   Compiling base256emoji v1.0.2
+   Compiling libp2p-swarm-derive v0.36.0
+   Compiling crypto-common v0.2.2
+   Compiling block-buffer v0.12.1
+   Compiling module-lattice v0.2.3
+   Compiling multibase v0.9.3
+   Compiling http-body v1.1.0
+   Compiling zerofrom v0.1.8
+   Compiling time v0.3.55
+   Compiling nom v7.1.3
+   Compiling pin-project v1.1.13
+   Compiling netlink-packet-core v0.8.2
+   Compiling asn1-rs-impl v0.2.0
+   Compiling yoke v0.8.3
+   Compiling asn1-rs-derive v0.6.0
+   Compiling tower-layer v0.3.3
+   Compiling httpdate v1.0.3
+   Compiling zerovec v0.11.8
+   Compiling zerotrie v0.2.5
+   Compiling try-lock v0.2.5
+   Compiling atomic-waker v1.1.2
+   Compiling want v0.3.1
+   Compiling netlink-packet-route v0.28.0
+   Compiling oid-registry v0.8.1
+   Compiling tinytemplate v1.2.1
+   Compiling bincode v1.3.3
+   Compiling prost v0.14.4
+   Compiling ipnet v2.12.2
+   Compiling num-bigint v0.4.8
+   Compiling futures-executor v0.3.34
+   Compiling digest v0.11.3
+   Compiling kem v0.3.0
+   Compiling asynchronous-codec v0.7.0
+   Compiling sha3 v0.11.0
+   Compiling futures v0.3.34
+   Compiling tinystr v0.8.4
+   Compiling potential_utf v0.1.6
+   Compiling icu_collections v2.3.0
+   Compiling icu_locale_core v2.3.0
+   Compiling sha2 v0.11.1
+   Compiling hmac v0.13.0
+   Compiling hkdf v0.13.0
+   Compiling ml-kem v0.3.2
+   Compiling rw-stream-sink v0.5.0
+   Compiling multistream-select v0.14.0
+   Compiling prost-codec v0.4.0
+   Compiling futures-bounded v0.3.1
+   Compiling rusticata-macros v4.1.0
+   Compiling prefix-trie v0.8.4
+   Compiling crunchy v0.2.4
+   Compiling parking v2.2.1
+   Compiling openssl-probe v0.2.1
+   Compiling event-listener v5.4.2
+   Compiling rustls-native-certs v0.8.4
+   Compiling icu_provider v2.3.1
+   Compiling http-body-util v0.1.5
+   Compiling webpki-roots v1.0.11
+   Compiling zstd-sys v2.1.2+zstd.1.5.7
+   Compiling quinn-udp v0.5.15
+   Compiling sha1 v0.10.7
+   Compiling icu_properties v2.3.0
+   Compiling icu_normalizer v2.3.0
+   Compiling ed25519-dalek v3.0.0
+   Compiling sync_wrapper v1.0.2
+   Compiling siphasher v1.0.3
+   Compiling libp2p-identity v0.3.1
+   Compiling asn1-rs v0.7.2
+   Compiling prometheus-client v0.25.2
+   Compiling fastbloom v0.17.0
+   Compiling yasna v0.5.2
+   Compiling tokio-util v0.7.19
+   Compiling netlink-sys v0.8.8
+   Compiling netlink-proto v0.12.2
+   Compiling idna_adapter v1.2.2
+   Compiling idna v1.1.0
+   Compiling event-listener-strategy v0.5.4
+   Compiling prometheus-client-derive-encode v0.5.1
+   Compiling pem v3.0.6
+   Compiling ppv-lite86 v0.2.21
+   Compiling half v2.7.1
+   Compiling url v2.5.8
+   Compiling h2 v0.4.19
+   Compiling metrics v0.21.1
+   Compiling rand_chacha v0.3.1
+   Compiling rand_chacha v0.9.0
+   Compiling rand v0.8.8
+   Compiling rand v0.9.5
+   Compiling ciborium-ll v0.2.2
+   Compiling ciborium v0.2.2
+   Compiling multiaddr v0.19.1
+   Compiling hickory-proto v0.26.3
+   Compiling der-parser v10.0.0
+   Compiling criterion v0.5.1
+   Compiling libp2p-core v0.44.0
+   Compiling proptest v1.11.0
+   Compiling rtnetlink v0.20.0
+   Compiling quinn v0.11.11
+   Compiling concurrent-queue v2.5.0
+   Compiling crossbeam-channel v0.5.17
+   Compiling snow v0.10.0
+   Compiling rand_pcg v0.10.2
+   Compiling rustc-hash v2.1.3
+   Compiling ryu v1.0.23
+   Compiling base64 v0.21.7
+   Compiling dtoa v1.0.11
+   Compiling libp2p-swarm v0.48.0
+   Compiling tagptr v0.2.0
+   Compiling lru-slab v0.1.2
+   Compiling hickory-net v0.26.3
+   Compiling moka v0.12.16
+   Compiling serde_urlencoded v0.7.1
+   Compiling async-channel v2.5.0
+   Compiling x509-parser v0.18.1
+   Compiling uint v0.10.1
+   Compiling tower v0.5.3
+   Compiling cbor4ii v1.2.4
+   Compiling yasna v0.6.0
+   Compiling nohash-hasher v0.2.0
+   Compiling resolv-conf v0.7.6
+   Compiling base64 v0.23.1
+   Compiling zstd-safe v7.4.0
+   Compiling hex_fmt v0.3.0
+   Compiling hickory-resolver v0.26.3
+   Compiling libp2p-gossipsub v0.50.1
+   Compiling libp2p-request-response v0.30.0
+   Compiling yamux v0.14.1
+   Compiling hyper v1.11.1
+   Compiling libp2p-dcutr v0.15.0
+   Compiling rcgen v0.13.2
+   Compiling libp2p-relay v0.22.0
+   Compiling hyper-util v0.1.20
+   Compiling libp2p-kad v0.49.0
+   Compiling libp2p-ping v0.48.0
+   Compiling libp2p-identify v0.48.0
+   Compiling soketto v0.8.1
+   Compiling x25519-dalek v3.0.0
+   Compiling libp2p-noise v0.47.0
+   Compiling libp2p-dns v0.45.0
+   Compiling libp2p-yamux v0.48.0
+   Compiling libp2p-metrics v0.18.0
+   Compiling libp2p-autonat v0.16.0
+   Compiling tower-http v0.6.11
+   Compiling libp2p-connection-limits v0.7.0
+   Compiling libp2p-allow-block-list v0.7.0
+   Compiling webpki-roots v0.26.11
+   Compiling void v1.0.2
+   Compiling tokio-stream v0.1.19
+   Compiling nu-ansi-term v0.50.3
+   Compiling matchers v0.2.0
+   Compiling tracing-log v0.2.0
+   Compiling sharded-slab v0.1.7
+   Compiling thread_local v1.1.10
+   Compiling parking_lot_core v0.8.6
+   Compiling instant v0.1.13
+   Compiling crc32fast v1.5.1
+   Compiling fs2 v0.4.3
+   Compiling tracing-subscriber v0.3.23
+   Compiling fxhash v0.2.1
+   Compiling iana-time-zone v0.1.65
+   Compiling rustversion v1.0.23
+   Compiling tokio-test v0.4.5
+   Compiling parking_lot v0.11.2
+   Compiling chrono v0.4.45
+   Compiling sled v0.34.7
+   Compiling serde_spanned v0.6.9
+   Compiling toml_datetime v0.6.11
+   Compiling toml_write v0.1.2
+   Compiling winnow v0.7.15
+   Compiling dashmap v6.2.1
+   Compiling assert-json-diff v2.0.2
+   Compiling pqcrypto-mlkem v0.1.1
+   Compiling similar v2.7.0
+   Compiling colored v3.1.1
+   Compiling mime v0.3.17
+   Compiling mockito v1.7.2
+   Compiling unicase v2.9.0
+   Compiling mime_guess v2.0.5
+   Compiling sys-info v0.9.1
+   Compiling http v0.2.12
+   Compiling utf-8 v0.7.6
+   Compiling axum-core v0.4.5
+   Compiling serde_path_to_error v0.1.20
+   Compiling matchit v0.7.3
+   Compiling toml_edit v0.22.27
+   Compiling tungstenite v0.20.1
+   Compiling http-range-header v0.4.2
+   Compiling tower-http v0.5.2
+   Compiling if-watch v3.2.2
+   Compiling tokio-tungstenite v0.20.1
+   Compiling libp2p-tcp v0.45.0
+   Compiling libp2p-mdns v0.49.0
+   Compiling tower v0.4.13
+   Compiling gethostname v0.4.3
+   Compiling constant_time_eq v0.3.1
+   Compiling predicates-core v1.0.10
+   Compiling axum v0.7.9
+   Compiling float-cmp v0.10.0
+   Compiling difflib v0.4.0
+   Compiling mockall_derive v0.13.1
+   Compiling termtree v0.5.1
+   Compiling normalize-line-endings v0.3.0
+   Compiling wasm-bindgen-shared v0.2.108
+   Compiling predicates-tree v1.0.13
+   Compiling fragile v2.1.0
+   Compiling downcast v0.11.0
+   Compiling predicates v3.1.4
+   Compiling toml v0.8.23
+   Compiling option-ext v0.2.0
+   Compiling dirs-sys v0.4.1
+   Compiling rtoolbox v0.0.6
+   Compiling bumpalo v3.20.3
+   Compiling rpassword v7.5.4
+   Compiling wasm-bindgen-macro-support v0.2.108
+   Compiling dirs v5.0.1
+   Compiling wasm-bindgen v0.2.108
+   Compiling whoami v1.6.1
+   Compiling assert_cmd v2.2.2
+   Compiling bstr v1.13.1
+   Compiling env_filter v2.0.0
+   Compiling wasm-bindgen-test-macro v0.3.58
+   Compiling env_logger v0.11.11
+   Compiling quickcheck v1.1.0
+   Compiling wasm-bindgen-test-shared v0.2.108
+   Compiling mockall v0.13.1
+   Compiling wasm-bindgen-macro v0.2.108
+   Compiling js-sys v0.3.85
+   Compiling console_error_panic_hook v0.1.7
+   Compiling qudag-crypto v0.6.0 (/home/assess/assess/src/qudag/core/crypto)
+   Compiling wasm-bindgen-futures v0.4.58
+   Compiling web-sys v0.3.85
+   Compiling serde-wasm-bindgen v0.6.5
+   Compiling wasm-bindgen-test v0.3.58
+   Compiling qudag-dag v0.6.0 (/home/assess/assess/src/qudag/core/dag)
+   Compiling qudag-vault-core v0.6.0 (/home/assess/assess/src/qudag/core/vault)
+warning: unused doc comment
+   --> core/dag/src/invariant_tests.rs:192:5
+    |
+192 |     /// Property-based test for DAG invariants
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ rustdoc does not generate documentation for macro invocations
+    |
+    = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+    = note: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `payload`
+   --> core/dag/src/invariant_tests.rs:300:22
+    |
+300 |             for (op, payload) in operations {
+    |                      ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_payload`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `message`
+   --> core/dag/src/invariant_tests.rs:445:21
+    |
+445 |             for (i, message) in message_sequence.iter().enumerate() {
+    |                     ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_message`
+
+warning: unused variable: `message`
+   --> core/dag/src/invariant_tests.rs:494:21
+    |
+494 |             for (i, message) in honest_messages.iter().enumerate() {
+    |                     ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_message`
+
+warning: unexpected `cfg` condition value: `proptest`
+   --> core/dag/tests/qr_avalanche_tests.rs:253:7
+    |
+253 | #[cfg(feature = "proptest")]
+    |       ^^^^^^^^^^^^^^^^^^^^
+    |
+    = note: expected values for `feature` are: `default`, `full-optimizations`, `optimizations`, `traversal-index`, and `validation-cache`
+    = help: consider adding `proptest` as a feature in `Cargo.toml`
+    = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+    = note: `#[warn(unexpected_cfgs)]` on by default
+
+warning: unused imports: `ConsensusError` and `DagMessage`
+ --> core/dag/tests/qr_avalanche_tests.rs:3:17
+  |
+3 | use qudag_dag::{ConsensusError, ConsensusStatus, DagMessage, QRAvalanche, Vertex, VertexId};
+  |                 ^^^^^^^^^^^^^^                   ^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `HashMap`
+ --> core/dag/tests/qr_avalanche_tests.rs:4:24
+  |
+4 | use std::collections::{HashMap, HashSet};
+  |                        ^^^^^^^
+
+warning: unused import: `tokio::time::sleep`
+ --> core/dag/tests/qr_avalanche_tests.rs:6:5
+  |
+6 | use tokio::time::sleep;
+  |     ^^^^^^^^^^^^^^^^^^
+
+   Compiling qudag-exchange-core v0.6.0 (/home/assess/assess/src/qudag/qudag-exchange/core)
+warning: `qudag-dag` (test "qr_avalanche_tests") generated 4 warnings (run `cargo fix --test "qr_avalanche_tests" -p qudag-dag` to apply 3 suggestions)
+warning: unused variable: `ss`
+   --> core/crypto/benches/ml_kem_benchmarks.rs:415:26
+    |
+415 |                 let (ct, ss) = MlKem768::encapsulate(&pk).unwrap();
+    |                          ^^ help: if this is intentional, prefix it with an underscore: `_ss`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `optimized`
+   --> core/crypto/benches/ml_kem_benchmarks.rs:346:9
+    |
+346 |     let optimized = OptimizedMlKem768::new();
+    |         ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_optimized`
+
+warning: field `operation_cache` is never read
+  --> core/crypto/benches/ml_kem_benchmarks.rs:17:5
+   |
+15 | struct OptimizedMlKem768 {
+   |        ----------------- field in this struct
+16 |     key_cache: Arc<Mutex<HashMap<Vec<u8>, (Vec<u8>, Vec<u8>)>>>,
+17 |     operation_cache: Arc<Mutex<HashMap<Vec<u8>, Vec<u8>>>>,
+   |     ^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: methods `get_metrics` and `clear_caches` are never used
+  --> core/crypto/benches/ml_kem_benchmarks.rs:80:8
+   |
+32 | impl OptimizedMlKem768 {
+   | ---------------------- methods in this implementation
+...
+80 |     fn get_metrics(&self) -> PerformanceMetrics {
+   |        ^^^^^^^^^^^
+...
+88 |     fn clear_caches(&self) {
+   |        ^^^^^^^^^^^^
+
+   Compiling qudag-exchange v0.6.0 (/home/assess/assess/src/qudag/qudag-exchange)
+warning: unused `Result` that must be used
+  --> core/vault/benches/vault_benchmarks.rs:13:13
+   |
+13 |             black_box(vault);
+   |             ^^^^^^^^^^^^^^^^
+   |
+   = note: this `Result` may be an `Err` variant, which should be handled
+   = note: `#[warn(unused_must_use)]` (part of `#[warn(unused)]`) on by default
+help: use `let _ = ...` to ignore the resulting value
+   |
+13 |             let _ = black_box(vault);
+   |             +++++++
+
+   Compiling zstd v0.13.4
+   Compiling qudag-wasm v0.6.0 (/home/assess/assess/src/qudag/qudag-wasm)
+warning: unused doc comment
+   --> core/crypto/tests/ml_dsa_comprehensive_tests.rs:273:1
+    |
+273 | /// Property-based test for ML-DSA correctness
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ rustdoc does not generate documentation for macro invocations
+    |
+    = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+    = note: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused doc comment
+   --> core/crypto/tests/ml_dsa_comprehensive_tests.rs:299:1
+    |
+299 | /// Property-based test for ML-DSA signature uniqueness
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ rustdoc does not generate documentation for macro invocations
+    |
+    = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+
+warning: unused doc comment
+   --> core/crypto/tests/ml_dsa_comprehensive_tests.rs:327:1
+    |
+327 | /// Property-based test for ML-DSA verification failure with wrong message
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ rustdoc does not generate documentation for macro invocations
+    |
+    = help: to document an item produced by a macro, the macro must produce the documentation as part of its expansion
+
+warning: unused variable: `secret_key_ptr`
+   --> core/crypto/tests/ml_dsa_comprehensive_tests.rs:226:9
+    |
+226 |     let secret_key_ptr = keypair.secret_key().as_ptr();
+    |         ^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_secret_key_ptr`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: constant `PUBLIC_KEY_SIZE` is never used
+  --> core/crypto/tests/ml_dsa_comprehensive_tests.rs:16:15
+   |
+16 |     pub const PUBLIC_KEY_SIZE: usize = 1312;
+   |               ^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: constant `SECRET_KEY_SIZE` is never used
+  --> core/crypto/tests/ml_dsa_comprehensive_tests.rs:17:15
+   |
+17 |     pub const SECRET_KEY_SIZE: usize = 2560;
+   |               ^^^^^^^^^^^^^^^
+
+warning: constant `SIGNATURE_SIZE` is never used
+  --> core/crypto/tests/ml_dsa_comprehensive_tests.rs:18:15
+   |
+18 |     pub const SIGNATURE_SIZE: usize = 2420;
+   |               ^^^^^^^^^^^^^^
+
+warning: constant `SEED_SIZE` is never used
+  --> core/crypto/tests/ml_dsa_comprehensive_tests.rs:19:15
+   |
+19 |     pub const SEED_SIZE: usize = 32;
+   |               ^^^^^^^^^
+
+warning: constant `SEED_SIZE` is never used
+  --> core/crypto/tests/ml_dsa_comprehensive_tests.rs:26:15
+   |
+26 |     pub const SEED_SIZE: usize = 32;
+   |               ^^^^^^^^^
+
+warning: constant `PUBLIC_KEY_SIZE` is never used
+  --> core/crypto/tests/ml_dsa_comprehensive_tests.rs:30:15
+   |
+30 |     pub const PUBLIC_KEY_SIZE: usize = 2592;
+   |               ^^^^^^^^^^^^^^^
+
+warning: constant `SECRET_KEY_SIZE` is never used
+  --> core/crypto/tests/ml_dsa_comprehensive_tests.rs:31:15
+   |
+31 |     pub const SECRET_KEY_SIZE: usize = 4896;
+   |               ^^^^^^^^^^^^^^^
+
+warning: constant `SIGNATURE_SIZE` is never used
+  --> core/crypto/tests/ml_dsa_comprehensive_tests.rs:32:15
+   |
+32 |     pub const SIGNATURE_SIZE: usize = 4627;
+   |               ^^^^^^^^^^^^^^
+
+warning: constant `SEED_SIZE` is never used
+  --> core/crypto/tests/ml_dsa_comprehensive_tests.rs:33:15
+   |
+33 |     pub const SEED_SIZE: usize = 32;
+   |               ^^^^^^^^^
+
+warning: unused variable: `pk`
+   --> core/crypto/benches/mldsa_benchmarks.rs:187:17
+    |
+187 |             let pk = sk.to_public_key().expect("Public key extraction failed");
+    |                 ^^ help: if this is intentional, prefix it with an underscore: `_pk`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `FingerprintError`
+ --> core/crypto/tests/fingerprint_tests.rs:1:46
+  |
+1 | use qudag_crypto::fingerprint::{Fingerprint, FingerprintError};
+  |                                              ^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `fingerprint_ptr`
+  --> core/crypto/tests/fingerprint_tests.rs:79:9
+   |
+79 |     let fingerprint_ptr = fingerprint.data().as_ptr();
+   |         ^^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_fingerprint_ptr`
+   |
+   = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `events`
+   --> qudag-exchange/core/src/consensus.rs:504:17
+    |
+504 |             let events = adapter.simulate_consensus_round();
+    |                 ^^^^^^ help: if this is intentional, prefix it with an underscore: `_events`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `qudag-crypto` (test "fingerprint_tests") generated 2 warnings (run `cargo fix --test "fingerprint_tests" -p qudag-crypto` to apply 2 suggestions)
+warning: unused import: `Throughput`
+ --> core/crypto/benches/crypto_optimized.rs:1:85
+  |
+1 | use criterion::{black_box, criterion_group, criterion_main, BenchmarkId, Criterion, Throughput};
+  |                                                                                     ^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused imports: `AtomicU64` and `Ordering`
+ --> core/crypto/benches/crypto_optimized.rs:3:25
+  |
+3 | use std::sync::atomic::{AtomicU64, Ordering};
+  |                         ^^^^^^^^^  ^^^^^^^^
+
+warning: unused import: `std::hint::black_box as compiler_fence`
+  --> core/crypto/benches/crypto_optimized.rs:15:5
+   |
+15 | use std::hint::black_box as compiler_fence;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused variable: `pk_a`
+   --> core/crypto/benches/crypto_optimized.rs:387:18
+    |
+387 |             let (pk_a, sk_a) = mlkem.keygen();
+    |                  ^^^^ help: if this is intentional, prefix it with an underscore: `_pk_a`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `sk_a`
+   --> core/crypto/benches/crypto_optimized.rs:387:24
+    |
+387 |             let (pk_a, sk_a) = mlkem.keygen();
+    |                        ^^^^ help: if this is intentional, prefix it with an underscore: `_sk_a`
+
+warning: variable does not need to be mutable
+   --> core/crypto/benches/crypto_optimized.rs:600:17
+    |
+600 |             let mut buffer = [0u8; 1024];
+    |                 ----^^^^^^
+    |                 |
+    |                 help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `mlkem`
+   --> core/crypto/benches/crypto_optimized.rs:595:9
+    |
+595 |     let mlkem = MlKem768Optimized::new();
+    |         ^^^^^ help: if this is intentional, prefix it with an underscore: `_mlkem`
+
+warning: unused variable: `ct_bytes`
+  --> core/crypto/tests/hqc_tests.rs:62:9
+   |
+62 |         ct_bytes in prop::collection::vec(0u8..255, Hqc256::CIPHERTEXT_SIZE)
+   |         ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_ct_bytes`
+   |
+   = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `qudag-dag` (lib test) generated 4 warnings (run `cargo fix --lib -p qudag-dag --tests` to apply 3 suggestions)
+warning: unused imports: `CryptoRng` and `RngCore`
+ --> core/crypto/benches/hqc_benchmarks.rs:3:12
+  |
+3 | use rand::{CryptoRng, RngCore, SeedableRng};
+  |            ^^^^^^^^^  ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `MlDsa`
+  --> core/crypto/benches/ml_dsa_performance.rs:11:28
+   |
+11 | use qudag_crypto::ml_dsa::{MlDsa, MlDsaKeyPair, MlDsaPublicKey};
+   |                            ^^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `super::*`
+   --> core/crypto/benches/ml_dsa_performance.rs:687:9
+    |
+687 |     use super::*;
+    |         ^^^^^^^^
+    |
+help: if this is a test module, consider adding a `#[cfg(test)]` to the containing module
+   --> core/crypto/benches/ml_dsa_performance.rs:686:1
+    |
+686 | mod tests {
+    | ^^^^^^^^^
+
+warning: unused variable: `duration`
+   --> core/crypto/benches/ml_dsa_performance.rs:664:13
+    |
+664 |         let duration = b.iter(|| {
+    |             ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_duration`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `duration`
+   --> core/crypto/benches/ml_dsa_performance.rs:649:13
+    |
+649 |         let duration = b.iter(|| {
+    |             ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_duration`
+
+warning: unused variable: `duration`
+   --> core/crypto/benches/ml_dsa_performance.rs:635:13
+    |
+635 |         let duration = b.iter(|| {
+    |             ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_duration`
+
+warning: unused variable: `target_keygen_time`
+   --> core/crypto/benches/ml_dsa_performance.rs:630:9
+    |
+630 |     let target_keygen_time = Duration::from_millis(100);
+    |         ^^^^^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_target_keygen_time`
+
+warning: unused variable: `target_sign_time`
+   --> core/crypto/benches/ml_dsa_performance.rs:631:9
+    |
+631 |     let target_sign_time = Duration::from_millis(50);
+    |         ^^^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_target_sign_time`
+
+warning: unused variable: `target_verify_time`
+   --> core/crypto/benches/ml_dsa_performance.rs:632:9
+    |
+632 |     let target_verify_time = Duration::from_millis(50);
+    |         ^^^^^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_target_verify_time`
+
+warning: fields `signature_cache` and `batch_size` are never read
+  --> core/crypto/benches/ml_dsa_performance.rs:28:5
+   |
+26 | struct OptimizedMlDsa {
+   |        -------------- fields in this struct
+27 |     keypair_cache: Arc<Mutex<HashMap<Vec<u8>, Arc<MlDsaKeyPair>>>>,
+28 |     signature_cache: Arc<Mutex<HashMap<Vec<u8>, Vec<u8>>>>,
+   |     ^^^^^^^^^^^^^^^
+29 |     batch_size: usize,
+   |     ^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: method `clear_caches` is never used
+   --> core/crypto/benches/ml_dsa_performance.rs:169:8
+    |
+ 33 | impl OptimizedMlDsa {
+    | ------------------- method in this implementation
+...
+169 |     fn clear_caches(&self) {
+    |        ^^^^^^^^^^^^
+
+warning: function `measure_timing_variance` is never used
+   --> core/crypto/benches/ml_dsa_performance.rs:543:4
+    |
+543 | fn measure_timing_variance() {
+    |    ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `qudag-crypto` (test "ml_dsa_comprehensive_tests") generated 13 warnings (run `cargo fix --test "ml_dsa_comprehensive_tests" -p qudag-crypto` to apply 1 suggestion)
+warning: `qudag-crypto` (test "hqc_tests") generated 1 warning (run `cargo fix --test "hqc_tests" -p qudag-crypto` to apply 1 suggestion)
+warning: unused import: `FeeModelParams`
+ --> qudag-exchange/core/tests/immutable_deployment_test.rs:2:23
+  |
+2 |     types::Timestamp, FeeModelParams, ImmutableDeployment, LockableConfig, Result,
+  |                       ^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+   --> qudag-exchange/src/error.rs:129:13
+    |
+129 |         let mut error = SecureError::new("sensitive data".to_string());
+    |             ----^^^^^
+    |             |
+    |             help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: `qudag-exchange` (lib test) generated 1 warning (run `cargo fix --lib -p qudag-exchange --tests` to apply 1 suggestion)
+warning: unused variable: `tx`
+  --> qudag-exchange/benches/exchange_benchmarks.rs:88:33
+   |
+88 | fn verify_transaction_signature(tx: &Transaction) -> bool {
+   |                                 ^^ help: if this is intentional, prefix it with an underscore: `_tx`
+   |
+   = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: type alias `TxId` is never used
+  --> qudag-exchange/benches/exchange_benchmarks.rs:10:6
+   |
+10 | type TxId = [u8; 32];
+   |      ^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: fields `from`, `to`, `amount`, `nonce`, and `signature` are never read
+  --> qudag-exchange/benches/exchange_benchmarks.rs:15:5
+   |
+14 | struct MockTransaction {
+   |        --------------- fields in this struct
+15 |     from: AccountId,
+   |     ^^^^
+16 |     to: AccountId,
+   |     ^^
+17 |     amount: Balance,
+   |     ^^^^^^
+18 |     nonce: u64,
+   |     ^^^^^
+19 |     signature: [u8; 64],
+   |     ^^^^^^^^^
+   |
+   = note: `MockTransaction` has a derived impl for the trait `Clone`, but this is intentionally ignored during dead code analysis
+
+warning: `qudag-exchange-core` (test "immutable_deployment_test") generated 1 warning (run `cargo fix --test "immutable_deployment_test" -p qudag-exchange-core` to apply 1 suggestion)
+warning: unused import: `std::sync::Arc`
+ --> qudag-exchange/tests/performance_tests.rs:6:5
+  |
+6 | use std::sync::Arc;
+  |     ^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused imports: `Layout`, `alloc`, and `dealloc`
+  --> qudag-exchange/tests/performance_tests.rs:92:22
+   |
+92 |     use std::alloc::{alloc, dealloc, Layout};
+   |                      ^^^^^  ^^^^^^^  ^^^^^^
+
+warning: unused variable: `account_id`
+  --> qudag-exchange/tests/performance_tests.rs:31:13
+   |
+31 |         let account_id = generate_random_account_id();
+   |             ^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_account_id`
+   |
+   = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `tx`
+  --> qudag-exchange/tests/performance_tests.rs:65:15
+   |
+65 |         .map(|tx| {
+   |               ^^ help: if this is intentional, prefix it with an underscore: `_tx`
+
+warning: unused variable: `thread_id`
+   --> qudag-exchange/tests/performance_tests.rs:119:15
+    |
+119 |         .map(|thread_id| {
+    |               ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_thread_id`
+
+warning: constant `MAX_WASM_SIZE_KB` is never used
+  --> qudag-exchange/tests/performance_tests.rs:13:7
+   |
+13 | const MAX_WASM_SIZE_KB: usize = 500;
+   |       ^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: constant `ACCOUNT_COUNT` is never used
+  --> qudag-exchange/tests/performance_tests.rs:22:11
+   |
+22 |     const ACCOUNT_COUNT: usize = 1_000_000;
+   |           ^^^^^^^^^^^^^
+
+warning: fields `from`, `to`, `amount`, and `nonce` are never read
+   --> qudag-exchange/tests/performance_tests.rs:215:5
+    |
+214 | struct MockTransaction {
+    |        --------------- fields in this struct
+215 |     from: [u8; 32],
+    |     ^^^^
+216 |     to: [u8; 32],
+    |     ^^
+217 |     amount: u64,
+    |     ^^^^^^
+218 |     nonce: u64,
+    |     ^^^^^
+
+warning: unused import: `ConsensusError`
+ --> core/dag/tests/network_conditions_tests.rs:3:17
+  |
+3 | use qudag_dag::{ConsensusError, ConsensusStatus, QRAvalanche, QRAvalancheConfig, VertexId};
+  |                 ^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `std::collections::HashSet`
+ --> core/dag/tests/network_conditions_tests.rs:4:5
+  |
+4 | use std::collections::HashSet;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused imports: `Confidence` and `ConsensusMetrics`
+ --> core/dag/tests/integration_qr_avalanche.rs:4:5
+  |
+4 |     Confidence, ConsensusMetrics, ConsensusStatus, QRAvalanche, QRAvalancheConfig, VertexId,
+  |     ^^^^^^^^^^  ^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `qudag-crypto` (bench "ml_kem_benchmarks") generated 4 warnings (run `cargo fix --bench "ml_kem_benchmarks" -p qudag-crypto` to apply 2 suggestions)
+warning: unused variable: `status`
+   --> core/dag/tests/integration_qr_avalanche.rs:338:13
+    |
+338 |         let status = consensus
+    |             ^^^^^^ help: if this is intentional, prefix it with an underscore: `_status`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `qudag-vault-core` (bench "vault_benchmarks") generated 1 warning
+warning: `qudag-exchange` (test "performance_tests") generated 8 warnings (run `cargo fix --test "performance_tests" -p qudag-exchange` to apply 5 suggestions)
+warning: `qudag-dag` (test "network_conditions_tests") generated 2 warnings (run `cargo fix --test "network_conditions_tests" -p qudag-dag` to apply 2 suggestions)
+warning: `qudag-crypto` (bench "mldsa_benchmarks") generated 1 warning (run `cargo fix --bench "mldsa_benchmarks" -p qudag-crypto` to apply 1 suggestion)
+warning: `qudag-dag` (test "integration_qr_avalanche") generated 2 warnings (run `cargo fix --test "integration_qr_avalanche" -p qudag-dag` to apply 2 suggestions)
+warning: `qudag-crypto` (bench "hqc_benchmarks") generated 1 warning (run `cargo fix --bench "hqc_benchmarks" -p qudag-crypto` to apply 1 suggestion)
+warning: `qudag-crypto` (bench "crypto_optimized") generated 7 warnings (run `cargo fix --bench "crypto_optimized" -p qudag-crypto` to apply 7 suggestions)
+warning: `qudag-exchange-core` (lib test) generated 1 warning (run `cargo fix --lib -p qudag-exchange-core --tests` to apply 1 suggestion)
+warning: `qudag-exchange` (bench "exchange_benchmarks") generated 3 warnings (run `cargo fix --bench "exchange_benchmarks" -p qudag-exchange` to apply 1 suggestion)
+warning: `qudag-crypto` (bench "ml_dsa_performance") generated 11 warnings (run `cargo fix --bench "ml_dsa_performance" -p qudag-crypto` to apply 8 suggestions)
+   Compiling rustls-webpki v0.103.16
+   Compiling futures-rustls v0.26.0
+   Compiling rustls-platform-verifier v0.7.0
+   Compiling tokio-rustls v0.26.5
+   Compiling quinn-proto v0.11.19
+   Compiling libp2p-tls v0.7.0
+   Compiling libp2p-websocket v0.46.0
+   Compiling hyper-rustls v0.27.9
+   Compiling reqwest v0.12.28
+   Compiling libp2p-quic v0.14.0
+   Compiling libp2p v0.57.1
+   Compiling qudag-network v0.6.0 (/home/assess/assess/src/qudag/core/network)
+warning: unused import: `std::convert::TryInto`
+   --> core/network/src/shadow_address.rs:845:9
+    |
+845 |     use std::convert::TryInto;
+    |         ^^^^^^^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unreachable call
+   --> core/network/src/p2p.rs:185:10
+    |
+185 | #[derive(NetworkBehaviour)]
+    |          ^^^^^^^^^^^^^^^^
+    |          |
+    |          unreachable call
+    |          any code following this expression is unreachable
+    |
+    = note: `#[warn(unreachable_code)]` (part of `#[warn(unused)]`) on by default
+    = note: this warning originates in the derive macro `NetworkBehaviour` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+   Compiling qudag-mcp v0.6.0 (/home/assess/assess/src/qudag/qudag-mcp)
+   Compiling qudag-protocol v0.6.0 (/home/assess/assess/src/qudag/core/protocol)
+   Compiling qudag-cli v0.6.0 (/home/assess/assess/src/qudag/tools/cli)
+   Compiling qudag v2.0.0 (/home/assess/assess/src/qudag/qudag)
+warning: `qudag-network` (lib) generated 1 warning
+warning: unused variable: `transport`
+  --> core/network/tests/transport_send_sync_test.rs:18:9
+   |
+18 |     let transport = Arc::new(SecureTransport::new());
+   |         ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_transport`
+   |
+   = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `onion_router`
+  --> core/network/tests/onion_integration_test.rs:25:9
+   |
+25 |     let onion_router = Arc::new(Mutex::new(MLKEMOnionRouter::new().await.unwrap()));
+   |         ^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_onion_router`
+   |
+   = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `qudag-network` (test "transport_send_sync_test") generated 1 warning (run `cargo fix --test "transport_send_sync_test" -p qudag-network` to apply 1 suggestion)
+warning: unused import: `qudag_crypto::kem::KeyEncapsulation`
+ --> core/network/tests/onion_routing_tests.rs:3:5
+  |
+3 | use qudag_crypto::kem::KeyEncapsulation;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `qudag_crypto::ml_kem::MlKem768`
+ --> core/network/tests/onion_routing_tests.rs:4:5
+  |
+4 | use qudag_crypto::ml_kem::MlKem768;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `tokio::time::timeout`
+ --> core/network/tests/onion_routing_tests.rs:9:5
+  |
+9 | use tokio::time::timeout;
+  |     ^^^^^^^^^^^^^^^^^^^^
+
+warning: unused variable: `i`
+   --> core/network/tests/onion_routing_tests.rs:211:9
+    |
+211 |     for i in 0..10 {
+    |         ^ help: if this is intentional, prefix it with an underscore: `_i`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `original_size`
+   --> core/network/tests/onion_routing_tests.rs:257:9
+    |
+257 |     let original_size = layer.total_size();
+    |         ^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_original_size`
+
+warning: `qudag-network` (test "onion_routing_tests") generated 5 warnings (run `cargo fix --test "onion_routing_tests" -p qudag-network` to apply 5 suggestions)
+warning: unused variable: `count_before`
+   --> core/network/tests/concurrent_tests.rs:869:21
+    |
+869 |                 let count_before = manager_clone.connection_count();
+    |                     ^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_count_before`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `metrics_before`
+   --> core/network/tests/concurrent_tests.rs:870:21
+    |
+870 |                 let metrics_before = manager_clone.get_metrics();
+    |                     ^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_metrics_before`
+
+warning: comparison is useless due to type limits
+   --> core/network/tests/concurrent_tests.rs:596:9
+    |
+596 |         final_connections >= 0,
+    |         ^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(unused_comparisons)]` on by default
+
+warning: comparison is useless due to type limits
+   --> core/network/tests/concurrent_tests.rs:772:13
+    |
+772 |     assert!(connection_manager.connection_count() >= 0);
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: comparison is useless due to type limits
+   --> core/network/tests/concurrent_tests.rs:773:13
+    |
+773 |     assert!(final_peers >= 0);
+    |             ^^^^^^^^^^^^^^^^
+
+warning: comparison is useless due to type limits
+   --> core/network/tests/concurrent_tests.rs:774:13
+    |
+774 |     assert!(final_routes >= 0);
+    |             ^^^^^^^^^^^^^^^^^
+
+warning: unused import: `WalletInfo`
+ --> tools/cli/src/mocks.rs:9:30
+  |
+9 |     RpcRequest, RpcResponse, WalletInfo,
+  |                              ^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused imports: `NetworkAddress` and `PeerId`
+  --> tools/cli/src/mocks.rs:12:21
+   |
+12 | use qudag_network::{NetworkAddress, PeerId};
+   |                     ^^^^^^^^^^^^^^  ^^^^^^
+
+warning: unused imports: `NodeConfig`, `Node`, and `ProtocolState`
+  --> tools/cli/src/mocks.rs:13:22
+   |
+13 | use qudag_protocol::{Node, NodeConfig, ProtocolState};
+   |                      ^^^^  ^^^^^^^^^^  ^^^^^^^^^^^^^
+
+warning: unused imports: `Deserialize` and `Serialize`
+  --> tools/cli/src/mocks.rs:14:13
+   |
+14 | use serde::{Deserialize, Serialize};
+   |             ^^^^^^^^^^^  ^^^^^^^^^
+
+warning: `qudag-network` (test "onion_integration_test") generated 1 warning (run `cargo fix --test "onion_integration_test" -p qudag-network` to apply 1 suggestion)
+warning: variable does not need to be mutable
+   --> tools/cli/src/mocks.rs:722:13
+    |
+722 |         let mut scenario = TestScenario {
+    |             ----^^^^^^^^
+    |             |
+    |             help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `resources`
+   --> tools/cli/src/startup.rs:390:13
+    |
+390 |         let resources = optimizer.initialize().await.unwrap();
+    |             ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_resources`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: comparison is useless due to type limits
+   --> core/network/tests/resilience_tests.rs:427:13
+    |
+427 |     assert!(final_metrics.connections >= 0);
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(unused_comparisons)]` on by default
+
+warning: comparison is useless due to type limits
+   --> core/network/tests/error_handling_tests.rs:321:13
+    |
+321 |     assert!(metrics.connections >= 0);
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(unused_comparisons)]` on by default
+
+warning: comparison is useless due to type limits
+   --> core/network/tests/error_handling_tests.rs:434:13
+    |
+434 |     assert!(metrics.connections >= 0);
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused variable: `manager`
+  --> core/network/tests/shadow_address_integration_tests.rs:17:9
+   |
+17 |     let manager = ShadowAddressManager::new(network, seed).await;
+   |         ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_manager`
+   |
+   = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `std::time::Duration`
+ --> core/network/tests/simple_obfuscation_test.rs:5:9
+  |
+5 |     use std::time::Duration;
+  |         ^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `qudag-network` (test "resilience_tests") generated 1 warning
+warning: unused import: `TurnClient`
+ --> core/network/tests/nat_traversal_tests.rs:6:17
+  |
+6 |     StunServer, TurnClient, TurnServer,
+  |                 ^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `std::net::SocketAddr`
+ --> core/network/tests/nat_traversal_tests.rs:8:5
+  |
+8 | use std::net::SocketAddr;
+  |     ^^^^^^^^^^^^^^^^^^^^
+
+warning: function `create_test_nat_config` is never used
+   --> core/network/tests/nat_traversal_tests.rs:399:4
+    |
+399 | fn create_test_nat_config() -> NatTraversalConfig {
+    |    ^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `qudag-network` (test "simple_obfuscation_test") generated 1 warning (run `cargo fix --test "simple_obfuscation_test" -p qudag-network` to apply 1 suggestion)
+warning: unused import: `Mutex`
+ --> tools/cli/tests/peer_management_tests.rs:8:22
+  |
+8 | use std::sync::{Arc, Mutex};
+  |                      ^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `tempfile::TempDir`
+  --> tools/cli/tests/peer_management_tests.rs:10:5
+   |
+10 | use tempfile::TempDir;
+   |     ^^^^^^^^^^^^^^^^^
+
+warning: `qudag-network` (test "error_handling_tests") generated 2 warnings
+warning: unexpected `cfg` condition name: `disabled_until_green_phase`
+ --> tools/cli/tests/cli_command_tests.rs:6:7
+  |
+6 | #[cfg(disabled_until_green_phase)]
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = help: expected names are: `docsrs`, `feature`, and `test` and 34 more
+  = help: consider using a Cargo feature instead
+  = help: or consider adding in `Cargo.toml` the `check-cfg` lint config for the lint:
+           [lints.rust]
+           unexpected_cfgs = { level = "warn", check-cfg = ['cfg(disabled_until_green_phase)'] }
+  = help: or consider adding `println!("cargo::rustc-check-cfg=cfg(disabled_until_green_phase)");` to the top of the `build.rs`
+  = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+  = note: `#[warn(unexpected_cfgs)]` on by default
+
+warning: field `auto_disconnect` is never read
+  --> tools/cli/tests/peer_management_tests.rs:38:5
+   |
+35 | struct MockPeerManager {
+   |        --------------- field in this struct
+...
+38 |     auto_disconnect: bool,
+   |     ^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: method `get_peer` is never used
+   --> tools/cli/tests/peer_management_tests.rs:113:14
+    |
+ 41 | impl MockPeerManager {
+    | -------------------- method in this implementation
+...
+113 |     async fn get_peer(&self, peer_id: &str) -> Option<MockPeerInfo> {
+    |              ^^^^^^^^
+
+warning: `qudag-cli` (test "cli_command_tests") generated 1 warning
+warning: unused import: `std::path::PathBuf`
+ --> tools/cli/tests/peer_manager_tests.rs:2:5
+  |
+2 | use std::path::PathBuf;
+  |     ^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `qudag-network` (test "concurrent_tests") generated 6 warnings (run `cargo fix --test "concurrent_tests" -p qudag-network` to apply 2 suggestions)
+warning: unused import: `serde_json::json`
+ --> tools/cli/tests/node_status_tests.rs:8:5
+  |
+8 | use serde_json::json;
+  |     ^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `std::time::Duration`
+ --> tools/cli/tests/node_status_tests.rs:9:5
+  |
+9 | use std::time::Duration;
+  |     ^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `tokio::time::timeout`
+  --> tools/cli/tests/node_status_tests.rs:10:5
+   |
+10 | use tokio::time::timeout;
+   |     ^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `super::*`
+   --> tools/cli/tests/rpc_integration_tests.rs:172:9
+    |
+172 |     use super::*;
+    |         ^^^^^^^^
+    |
+    = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `args`
+   --> tools/cli/tests/node_status_tests.rs:414:13
+    |
+414 |         let args = StatusArgs {
+    |             ^^^^ help: if this is intentional, prefix it with an underscore: `_args`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `args`
+   --> tools/cli/tests/node_status_tests.rs:426:13
+    |
+426 |         let args = StatusArgs {
+    |             ^^^^ help: if this is intentional, prefix it with an underscore: `_args`
+
+warning: unused variable: `expected_format`
+   --> tools/cli/tests/node_status_tests.rs:444:26
+    |
+444 |         for (format_str, expected_format) in format_strings {
+    |                          ^^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_expected_format`
+
+warning: comparison is useless due to type limits
+  --> tools/cli/tests/node_status_tests.rs:81:38
+   |
+81 |             assert!(args.port > 0 && args.port <= 65535);
+   |                                      ^^^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(unused_comparisons)]` on by default
+
+warning: comparison is useless due to type limits
+   --> tools/cli/tests/node_status_tests.rs:597:21
+    |
+597 |             assert!(status.uptime_seconds >= 0);
+    |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `qudag-network` (test "shadow_address_integration_tests") generated 1 warning (run `cargo fix --test "shadow_address_integration_tests" -p qudag-network` to apply 1 suggestion)
+warning: `qudag-network` (lib test) generated 2 warnings (1 duplicate) (run `cargo fix --lib -p qudag-network --tests` to apply 1 suggestion)
+warning: `qudag-cli` (test "peer_management_tests") generated 4 warnings (run `cargo fix --test "peer_management_tests" -p qudag-cli` to apply 2 suggestions)
+warning: `qudag-network` (test "nat_traversal_tests") generated 3 warnings (run `cargo fix --test "nat_traversal_tests" -p qudag-network` to apply 2 suggestions)
+warning: `qudag-cli` (test "peer_manager_tests") generated 1 warning (run `cargo fix --test "peer_manager_tests" -p qudag-cli` to apply 1 suggestion)
+warning: `qudag-cli` (lib test) generated 6 warnings (run `cargo fix --lib -p qudag-cli --tests` to apply 6 suggestions)
+warning: `qudag-cli` (test "node_status_tests") generated 8 warnings (run `cargo fix --test "node_status_tests" -p qudag-cli` to apply 6 suggestions)
+warning: `qudag-cli` (test "rpc_integration_tests") generated 1 warning (run `cargo fix --test "rpc_integration_tests" -p qudag-cli` to apply 1 suggestion)
+warning: unused dependency `aes-gcm`
+  --> core/crypto/Cargo.toml:27:1
+   |
+27 | aes-gcm = "0.10"
+   | ^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `aes-gcm`
+warning: unused dependency `argon2`
+  --> core/crypto/Cargo.toml:32:1
+   |
+32 | argon2 = "0.5"
+   | ^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `argon2`
+warning: unused dependency `chacha20poly1305`
+  --> core/crypto/Cargo.toml:33:1
+   |
+33 | chacha20poly1305 = "0.10"
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `chacha20poly1305`
+warning: unused dependency `ed25519-dalek`
+  --> core/crypto/Cargo.toml:31:1
+   |
+31 | ed25519-dalek = "2.1"
+   | ^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `ed25519-dalek`
+warning: unused dependency `hex`
+  --> core/crypto/Cargo.toml:23:1
+   |
+23 | hex = "0.4"
+   | ^^^^^^^^^^^
+   |
+help: consider removing the dependency on `hex`
+warning: unused dependency `hkdf`
+  --> core/crypto/Cargo.toml:28:1
+   |
+28 | hkdf = "0.12"
+   | ^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `hkdf`
+warning: unused dependency `lazy_static`
+  --> core/crypto/Cargo.toml:40:1
+   |
+40 | lazy_static = "1.4"
+   | ^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `lazy_static`
+warning: unused dependency `serde`
+  --> core/crypto/Cargo.toml:19:1
+   |
+19 | serde.workspace = true
+   | ^^^^^
+   |
+help: consider removing the dependency on `serde`
+warning: unused dependency `tracing`
+  --> core/crypto/Cargo.toml:18:1
+   |
+18 | tracing.workspace = true
+   | ^^^^^^^
+   |
+help: consider removing the dependency on `tracing`
+warning: unused dependency `x25519-dalek`
+  --> core/crypto/Cargo.toml:29:1
+   |
+29 | x25519-dalek = "2.0"
+   | ^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `x25519-dalek`
+warning: `qudag-crypto` (manifest) generated 10 warnings
+warning: unused dependency `anyhow`
+  --> core/dag/Cargo.toml:30:1
+   |
+30 | anyhow.workspace = true
+   | ^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `anyhow`
+warning: unused dependency `bincode`
+  --> core/dag/Cargo.toml:26:1
+   |
+26 | bincode.workspace = true
+   | ^^^^^^^
+   |
+help: consider removing the dependency on `bincode`
+warning: unused dependency `futures`
+  --> core/dag/Cargo.toml:21:1
+   |
+21 | futures.workspace = true
+   | ^^^^^^^
+   |
+help: consider removing the dependency on `futures`
+warning: unused dependency `metrics`
+  --> core/dag/Cargo.toml:29:1
+   |
+29 | metrics.workspace = true
+   | ^^^^^^^
+   |
+help: consider removing the dependency on `metrics`
+warning: unused dependency `petgraph`
+  --> core/dag/Cargo.toml:37:1
+   |
+37 | petgraph = "0.6"
+   | ^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `petgraph`
+warning: unused dependency `serde_json`
+  --> core/dag/Cargo.toml:22:1
+   |
+22 | serde_json.workspace = true
+   | ^^^^^^^^^^
+   |
+help: consider removing the dependency on `serde_json`
+warning: unused dependency `uuid`
+  --> core/dag/Cargo.toml:25:1
+   |
+25 | uuid.workspace = true
+   | ^^^^
+   |
+help: consider removing the dependency on `uuid`
+warning: `qudag-dag` (manifest) generated 7 warnings
+warning: unused dependency `async-trait`
+  --> qudag-exchange/core/Cargo.toml:29:1
+   |
+29 | async-trait = "0.1"
+   | ^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `async-trait`
+warning: unused dependency `num-bigint`
+  --> qudag-exchange/core/Cargo.toml:40:1
+   |
+40 | num-bigint = { version = "0.4", features = ["serde"] }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `num-bigint`
+warning: unused dependency `qudag-vault-core`
+  --> qudag-exchange/core/Cargo.toml:18:1
+   |
+18 | qudag-vault-core = { version = "0.6.0", path = "../../core/vault" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `qudag-vault-core`
+warning: `qudag-exchange-core` (manifest) generated 3 warnings
+warning: unused dependency `axum`
+  --> qudag-mcp/Cargo.toml:30:1
+   |
+30 | axum = "0.7"
+   | ^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `axum`
+warning: unused dependency `clap`
+  --> qudag-mcp/Cargo.toml:27:1
+   |
+27 | clap = { version = "4.3", features = ["derive"] }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `clap`
+warning: unused dependency `tokio-stream`
+  --> qudag-mcp/Cargo.toml:29:1
+   |
+29 | tokio-stream = "0.1"
+   | ^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `tokio-stream`
+warning: unused dependency `tower`
+  --> qudag-mcp/Cargo.toml:31:1
+   |
+31 | tower = "0.4"
+   | ^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `tower`
+warning: unused dependency `tower-http`
+  --> qudag-mcp/Cargo.toml:32:1
+   |
+32 | tower-http = { version = "0.5", features = ["cors", "fs"] }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `tower-http`
+warning: `qudag-mcp` (manifest) generated 5 warnings
+warning: unused dependency `lru`
+  --> core/network/Cargo.toml:26:1
+   |
+26 | lru.workspace = true
+   | ^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `lru`
+warning: unused dependency `metrics`
+  --> core/network/Cargo.toml:25:1
+   |
+25 | metrics.workspace = true
+   | ^^^^^^^
+   |
+help: consider removing the dependency on `metrics`
+warning: unused dependency `zstd`
+  --> core/network/Cargo.toml:63:1
+   |
+63 | zstd = "0.13"
+   | ^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `zstd`
+warning: `qudag-network` (manifest) generated 3 warnings
+warning: unused dependency `base64`
+  --> qudag-wasm/Cargo.toml:45:1
+   |
+45 | base64 = "0.21"
+   | ^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `base64`
+warning: unused dependency `futures`
+  --> qudag-wasm/Cargo.toml:35:1
+   |
+35 | futures = "0.3"
+   | ^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `futures`
+warning: unused dependency `qudag-crypto`
+  --> qudag-wasm/Cargo.toml:83:1
+   |
+83 | qudag-crypto = { version = "0.6.0", path = "../core/crypto" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `qudag-crypto`
+warning: unused dependency `tokio`
+  --> qudag-wasm/Cargo.toml:86:1
+   |
+86 | tokio = { version = "1.0", features = ["sync", "macros", "rt-multi-thread"] }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `tokio`
+warning: unused dependency `uuid`
+  --> qudag-wasm/Cargo.toml:46:1
+   |
+46 | uuid = { version = "1.6", features = ["v4", "js"] }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `uuid`
+warning: unused dependency `wasm-bindgen-futures`
+  --> qudag-wasm/Cargo.toml:21:1
+   |
+21 | wasm-bindgen-futures = "0.4"
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `wasm-bindgen-futures`
+warning: `qudag-wasm` (manifest) generated 6 warnings
+    Finished `release` profile [optimized] target(s) in 2m 13s
+
+real	2m13.928s
+user	27m56.888s
+sys	1m25.348s

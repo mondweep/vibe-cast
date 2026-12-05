@@ -1,0 +1,4 @@
+n=20 depth=12 gates=374 time=1.09s norm=1.000000000000 VmHWM:	   19276 kB 
+aer time 1.1s
+same bit order: max|amp diff| (global-phase aligned) = 5.692e-18; max|prob diff| = 3.388e-20; sampled 19829 amplitudes
+reversed bit order: max|amp diff| (global-phase aligned) = 6.040e-03; max|prob diff| = 3.527e-05; sampled 19829 amplitudes

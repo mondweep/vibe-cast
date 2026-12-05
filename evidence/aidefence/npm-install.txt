@@ -1,0 +1,8 @@
+npm warn deprecated prom-client@15.1.3: prom-client has been replaced by @prometheus-io/client
+
+added 124 packages, and audited 125 packages in 2s
+
+38 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities

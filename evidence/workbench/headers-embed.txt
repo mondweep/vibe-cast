@@ -1,0 +1,16 @@
+HTTP/2 200 
+date: Sat, 05 Dec 2026 12:25:44 GMT
+content-type: text/html; charset=utf-8
+accept-ranges: bytes
+cache-control: public,max-age=0,must-revalidate
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-security-policy: frame-ancestors 'self' https://pro.cognitum.one https://cognitum.one https://www.cognitum.one
+cross-origin-embedder-policy: require-corp
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: cross-origin
+x-content-type-options: nosniff
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=xS5O8SWuNGGae2zffP8I8eIHyHWXR%2Bsm3mnZ5YCYAkqXGiRDG4HLV5K4GGcFZhcFgd%2Bih6%2B5hxtND6rcrCaucCqj2aPgyrKHf3%2FF7K8oEnu5FLjfzlc4wFZPTew8T6aD9O49IfHn6WTm9Pu%2FfENGyntb6sD3Pw%3D%3D"}]}
+server: cloudflare
+cf-ray: a65309037c27ef05-LHR
+alt-svc: h3=":443"; ma=86400
+

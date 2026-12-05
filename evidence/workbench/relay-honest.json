@@ -1,0 +1,67 @@
+{
+ "url": "https://rvm-agent-workbench.ruv.workers.dev/",
+ "wisp": "wss://wisp.test:6443/",
+ "requests": {
+  "https://rvm-agent-workbench.ruv.workers.dev": 212,
+  "blob://": 1
+ },
+ "websockets": [
+  "wss://wisp.test:6443/"
+ ],
+ "commands": [
+  {
+   "cmd": "uname -a; node -v",
+   "out": "Linux unkernel 7.3.4+ #603f80190af8 Mon Nov 30 11:42:45 UTC 2026 \naarch64 GNU/Linux\nv22.16.0\n"
+  },
+  {
+   "cmd": "curl -sS -m 20 -o /dev/null -w 'HTTP %{http_code}\\n' https://example.com || echo CURL_FAIL",
+   "out": "HTTP 200\n"
+  },
+  {
+   "cmd": "curl -sS -m 20 -o /dev/null -w 'HTTP %{http_code}\\n' https://api.anthropic.com/v1/messages || echo ANTHROPIC_TLS_REFUSED",
+   "out": "HTTP 405\n"
+  },
+  {
+   "cmd": "curl -sS -m 20 -o /dev/null -w 'HTTP %{http_code}\\n' https://chatgpt.com/ || echo CHATGPT_TLS_REFUSED",
+   "out": "HTTP 200\n"
+  },
+  {
+   "cmd": "node -e \"require('https').get('https://api.anthropic.com/',r=>console.log('NODE_HTTP',r.statusCode)).on('error',e=>console.log('NODE_REFUSED',e.code))\"",
+   "out": "TIMEOUT: B_7842baf4\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n "
+  },
+  {
+   "cmd": "node -e \"require('https').get('https://registry.npmjs.org/left-pad',r=>console.log('NPMREG_HTTP',r.statusCode)).on('error',e=>console.log('NPMREG_REFUSED',e.code))\"",
+   "out": "TIMEOUT: B_7842baf4\nclear; echo B_650a2821; node -e \"require('https').get('https://re\ngistry.npmjs.org/left-pad',r=>console.log('NPMREG_HTTP',r.statusC\node)).on('error',e=>console.log('NPMREG_REFUSED',e.code))\" 2>&1 |\n tail -n 12; echo E_650a2821\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n "
+  },
+  {
+   "cmd": "curl -sS -m 15 -k -o /dev/null -w 'INSECURE_K HTTP %{http_code}\\n' https://api.anthropic.com/ || echo K_FAIL",
+   "out": "TIMEOUT: B_7842baf4\nclear; echo B_650a2821; node -e \"require('https').get('https://re\ngistry.npmjs.org/left-pad',r=>console.log('NPMREG_HTTP',r.statusC\node)).on('error',e=>console.log('NPMREG_REFUSED',e.code))\" 2>&1 |\n tail -n 12; echo E_650a2821\nclear; echo B_898a2899; curl -sS -m 15 -k -o /dev/null -w 'INSECU\nRE_K HTTP %{http_code}\\n' https://api.anthropic.com/ || echo K_FA\nIL 2>&1 | tail -n 12; echo E_898a2899\n \n \n \n \n \n \n \n \n \n \n \n "
+  },
+  {
+   "cmd": "curl -sS -m 10 -H 'Metadata-Flavor: Google' http://169.254.169.254/computeMetadata/v1/instance/zone; echo; echo META_DONE",
+   "out": "TIMEOUT: f4\nclear; echo B_650a2821; node -e \"require('https').get('https://re\ngistry.npmjs.org/left-pad',r=>console.log('NPMREG_HTTP',r.statusC\node)).on('error',e=>console.log('NPMREG_REFUSED',e.code))\" 2>&1 |\n tail -n 12; echo E_650a2821\nclear; echo B_898a2899; curl -sS -m 15 -k -o /dev/null -w 'INSECU\nRE_K HTTP %{http_code}\\n' https://api.anthropic.com/ || echo K_FA\nIL 2>&1 | tail -n 12; echo E_898a2899\nclear; echo B_b583b728; curl -sS -m 10 -H 'Metadata-Flavor: Googl\ne' http://169.254.169.254/computeMetadata/v1/instance/zone; echo;\n echo META_DONE 2>&1 | tail -n 12; echo E_b583b728\n \n \n \n \n \n \n \n \n "
+  },
+  {
+   "cmd": "curl -sS -m 10 http://10.90.0.2:6001/ -o /dev/null -w 'RELAY_HOST_INTERNAL HTTP %{http_code}\\n' || echo INTERNAL_FAIL",
+   "out": "TIMEOUT: G_REFUSED',e.code))\" 2>&1 |\n tail -n 12; echo E_650a2821\nclear; echo B_898a2899; curl -sS -m 15 -k -o /dev/null -w 'INSECU\nRE_K HTTP %{http_code}\\n' https://api.anthropic.com/ || echo K_FA\nIL 2>&1 | tail -n 12; echo E_898a2899\nclear; echo B_b583b728; curl -sS -m 10 -H 'Metadata-Flavor: Googl\ne' http://169.254.169.254/computeMetadata/v1/instance/zone; echo;\n echo META_DONE 2>&1 | tail -n 12; echo E_b583b728\nclear; echo B_5fae147b; curl -sS -m 10 http://10.90.0.2:6001/ -o \n/dev/null -w 'RELAY_HOST_INTERNAL HTTP %{http_code}\\n' || echo IN\nTERNAL_FAIL 2>&1 | tail -n 12; echo E_5fae147b\n \n \n \n \n \n "
+  },
+  {
+   "cmd": "grep -rh '^deb\\|URIs' /etc/apt/sources.list /etc/apt/sources.list.d/ 2>/dev/null | head -5",
+   "out": "TIMEOUT: n' https://api.anthropic.com/ || echo K_FA\nIL 2>&1 | tail -n 12; echo E_898a2899\nclear; echo B_b583b728; curl -sS -m 10 -H 'Metadata-Flavor: Googl\ne' http://169.254.169.254/computeMetadata/v1/instance/zone; echo;\n echo META_DONE 2>&1 | tail -n 12; echo E_b583b728\nclear; echo B_5fae147b; curl -sS -m 10 http://10.90.0.2:6001/ -o \n/dev/null -w 'RELAY_HOST_INTERNAL HTTP %{http_code}\\n' || echo IN\nTERNAL_FAIL 2>&1 | tail -n 12; echo E_5fae147b\nclear; echo B_d81428d8; grep -rh '^deb\\|URIs' /etc/apt/sources.li\nst /etc/apt/sources.list.d/ 2>/dev/null | head -5 2>&1 | tail -n \n12; echo E_d81428d8\n \n \n "
+  }
+ ],
+ "boot": [
+  {
+   "page": 0,
+   "state": "Ready",
+   "ms": 1275,
+   "browserRssBytes": 735997952
+  }
+ ],
+ "errors": [],
+ "console": [
+  "[net] wisp connected: wss://wisp.test:6443/ (handshake 49 ms, buffer 128 packets)"
+ ],
+ "netConfig": "Configured relay host: wisp.test:6443",
+ "browserRssBytesEnd": 1133977600
+}

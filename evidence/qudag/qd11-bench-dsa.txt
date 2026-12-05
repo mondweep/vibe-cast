@@ -1,0 +1,40 @@
+Benchmarking ML-DSA Key Generation Optimized/keygen_baseline
+ML-DSA Key Generation Optimized/keygen_baseline
+                        time:   [48.114 µs 48.417 µs 48.813 µs]
+Benchmarking ML-DSA Key Generation Optimized/keygen_cached
+ML-DSA Key Generation Optimized/keygen_cached
+                        time:   [48.158 ns 48.214 ns 48.271 ns]
+                        time:   [48.410 µs 48.477 µs 48.565 µs]
+                        time:   [245.16 µs 247.89 µs 251.37 µs]
+                        time:   [481.38 µs 481.69 µs 482.06 µs]
+                        time:   [1.2031 ms 1.2042 ms 1.2057 ms]
+                        time:   [2.4118 ms 2.4137 ms 2.4159 ms]
+                        time:   [116.14 µs 117.83 µs 119.56 µs]
+                        time:   [189.51 µs 189.82 µs 190.17 µs]
+                        time:   [242.23 µs 242.70 µs 243.15 µs]
+                        time:   [390.10 µs 391.27 µs 392.50 µs]
+                        time:   [133.10 µs 133.69 µs 134.27 µs]
+                        time:   [133.13 µs 133.77 µs 134.45 µs]
+                        time:   [137.14 µs 138.41 µs 139.79 µs]
+                        time:   [150.88 µs 152.06 µs 153.37 µs]
+                        time:   [201.26 µs 202.03 µs 202.82 µs]
+                        time:   [184.52 µs 185.45 µs 186.47 µs]
+                        time:   [740.06 µs 750.37 µs 759.75 µs]
+                        time:   [1.0568 ms 1.0696 ms 1.0827 ms]
+                        time:   [2.1622 ms 2.1805 ms 2.1976 ms]
+                        time:   [3.7789 ms 3.8115 ms 3.8412 ms]
+Benchmarking ML-DSA Signing Optimized/sign_memory_efficient
+ML-DSA Signing Optimized/sign_memory_efficient
+                        time:   [137.33 µs 137.98 µs 138.61 µs]
+                        time:   [46.703 µs 46.765 µs 46.866 µs]
+                        time:   [48.664 µs 50.589 µs 52.830 µs]
+                        time:   [52.931 µs 53.130 µs 53.374 µs]
+                        time:   [70.492 µs 70.646 µs 70.852 µs]
+                        time:   [140.21 µs 140.79 µs 141.79 µs]
+                        time:   [53.128 µs 53.264 µs 53.411 µs]
+                        time:   [280.60 µs 281.14 µs 281.62 µs]
+                        time:   [394.80 µs 395.46 µs 396.11 µs]
+                        time:   [781.51 µs 787.28 µs 792.96 µs]
+                        time:   [1.3736 ms 1.3798 ms 1.3848 ms]
+Benchmarking ML-DSA Verification Optimized/verify_constant_time
+Benchmarking ML-DSA Verification Optimized/verify_constant_time: Warming up for 1.0000 s

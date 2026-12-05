@@ -1,0 +1,63 @@
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on build directory
+warning: unreachable call
+   --> /home/assess/assess/src/qudag/core/network/src/p2p.rs:185:10
+    |
+185 | #[derive(NetworkBehaviour)]
+    |          ^^^^^^^^^^^^^^^^
+    |          |
+    |          unreachable call
+    |          any code following this expression is unreachable
+    |
+    = note: `#[warn(unreachable_code)]` (part of `#[warn(unused)]`) on by default
+    = note: this warning originates in the derive macro `NetworkBehaviour` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: `qudag-network` (lib) generated 1 warning
+    Finished `release` profile [optimized + partial debuginfo] target(s) in 1.26s
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on build directory
+warning: unreachable call
+   --> /home/assess/assess/src/qudag/core/network/src/p2p.rs:185:10
+    |
+185 | #[derive(NetworkBehaviour)]
+    |          ^^^^^^^^^^^^^^^^
+    |          |
+    |          unreachable call
+    |          any code following this expression is unreachable
+    |
+    = note: `#[warn(unreachable_code)]` (part of `#[warn(unused)]`) on by default
+    = note: this warning originates in the derive macro `NetworkBehaviour` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: `qudag-network` (lib) generated 1 warning
+    Finished `release` profile [optimized + partial debuginfo] target(s) in 0.95s
+     Running `fuzz/target/x86_64-unknown-linux-gnu/release/transport_frame -artifact_prefix=/home/assess/assess/probes/qd-fuzz/fuzz/artifacts/transport_frame/ -max_total_time=7200 -max_len=65536 -rss_limit_mb=4096 /home/assess/assess/probes/qd-fuzz/fuzz/corpus/transport_frame`
+INFO: Running with entropic power schedule (0xFF, 100).
+INFO: Seed: 1342910182
+INFO: Loaded 1 modules   (531 inline 8-bit counters): 531 [0x64182ed6d7d0, 0x64182ed6d9e3), 
+INFO: Loaded 1 PC tables (531 PCs): 531 [0x64182ed6d9e8,0x64182ed6fb18), 
+INFO:        0 files found in /home/assess/assess/probes/qd-fuzz/fuzz/corpus/transport_frame
+INFO: A corpus is not provided, starting from an empty corpus
+#2	INITED cov: 22 ft: 22 corp: 1/1b exec/s: 0 rss: 82Mb
+#2836	NEW    cov: 26 ft: 26 corp: 2/30b lim: 29 exec/s: 0 rss: 82Mb L: 29/29 MS: 4 InsertByte-EraseBytes-InsertRepeatedBytes-CopyPart-
+#2840	NEW    cov: 34 ft: 34 corp: 3/59b lim: 29 exec/s: 0 rss: 82Mb L: 29/29 MS: 4 CopyPart-CopyPart-InsertRepeatedBytes-CopyPart-
+#2971	NEW    cov: 36 ft: 36 corp: 4/88b lim: 29 exec/s: 0 rss: 82Mb L: 29/29 MS: 1 ChangeBit-
+#3407	NEW    cov: 38 ft: 38 corp: 5/121b lim: 33 exec/s: 0 rss: 82Mb L: 33/33 MS: 1 InsertRepeatedBytes-
+#54834	REDUCE cov: 38 ft: 38 corp: 5/120b lim: 535 exec/s: 0 rss: 82Mb L: 32/32 MS: 2 ChangeBinInt-EraseBytes-
+#55090	REDUCE cov: 38 ft: 38 corp: 5/119b lim: 535 exec/s: 0 rss: 82Mb L: 31/31 MS: 1 EraseBytes-
+#55331	REDUCE cov: 38 ft: 38 corp: 5/118b lim: 535 exec/s: 0 rss: 82Mb L: 30/30 MS: 1 EraseBytes-
+#524288	pulse  cov: 38 ft: 38 corp: 5/118b lim: 5200 exec/s: 262144 rss: 114Mb
+#1048576	pulse  cov: 38 ft: 38 corp: 5/118b lim: 10423 exec/s: 262144 rss: 187Mb
+#2097152	pulse  cov: 38 ft: 38 corp: 5/118b lim: 20870 exec/s: 299593 rss: 332Mb
+#4194304	pulse  cov: 38 ft: 38 corp: 5/118b lim: 41770 exec/s: 299593 rss: 530Mb
+#8388608	pulse  cov: 38 ft: 38 corp: 5/118b lim: 65536 exec/s: 299593 rss: 531Mb
+#16777216	pulse  cov: 38 ft: 38 corp: 5/118b lim: 65536 exec/s: 254200 rss: 531Mb
+#33554432	pulse  cov: 38 ft: 38 corp: 5/118b lim: 65536 exec/s: 228261 rss: 531Mb
+#67108864	pulse  cov: 38 ft: 38 corp: 5/118b lim: 65536 exec/s: 252288 rss: 532Mb
+#134217728	pulse  cov: 38 ft: 38 corp: 5/118b lim: 65536 exec/s: 271146 rss: 532Mb
+#268435456	pulse  cov: 38 ft: 38 corp: 5/118b lim: 65536 exec/s: 278460 rss: 533Mb
+#536870912	pulse  cov: 38 ft: 38 corp: 5/118b lim: 65536 exec/s: 275036 rss: 534Mb

@@ -1,0 +1,1640 @@
+warning: unused workspace dependency `console_error_panic_hook`
+  --> Cargo.toml:51:1
+   |
+51 | console_error_panic_hook = "0.1"
+   | ^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+help: consider removing the workspace dependency `console_error_panic_hook`
+warning: unused workspace dependency `js-sys`
+  --> Cargo.toml:49:1
+   |
+49 | js-sys = "0.3"
+   | ^^^^^^
+   |
+help: consider removing the workspace dependency `js-sys`
+warning: unused workspace dependency `web-sys`
+  --> Cargo.toml:50:1
+   |
+50 | web-sys = "0.3"
+   | ^^^^^^^
+   |
+help: consider removing the workspace dependency `web-sys`
+warning: unused field `documentation` in `workspace.package`
+  --> Cargo.toml:23:1
+   |
+23 | documentation = "https://docs.rs/lean-agentic"
+   | ^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_workspace_package_fields` is set to `warn` by default
+help: consider removing the field `workspace.package.documentation`
+warning: workspace (manifest) generated 4 warnings
+    Blocking waiting for file lock on package cache
+    Updating crates.io index
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+ Downloading crates ...
+  Downloaded async-stream v0.3.6
+  Downloaded anstyle v1.0.13
+  Downloaded atomic v0.6.1
+  Downloaded autocfg v1.5.0
+  Downloaded async-stream-impl v0.3.6
+  Downloaded syn v2.0.108
+  Downloaded flume v0.11.1
+  Downloaded bitflags v2.10.0
+  Downloaded bytemuck v1.24.0
+  Downloaded base64ct v1.8.0
+  Downloaded futures-util v0.3.31
+  Downloaded thread_local v1.1.9
+  Downloaded futures v0.3.31
+  Downloaded mio v1.2.4
+  Downloaded clap_lex v0.7.6
+  Downloaded futures-sink v0.3.31
+  Downloaded rustversion v1.0.22
+  Downloaded log v0.4.28
+  Downloaded futures-core v0.3.31
+  Downloaded futures-io v0.3.31
+  Downloaded once_cell v1.21.3
+  Downloaded futures-macro v0.3.31
+  Downloaded itoa v1.0.15
+  Downloaded quanta v0.12.6
+  Downloaded futures-task v0.3.31
+  Downloaded tokio-test v0.4.4
+  Downloaded crossbeam v0.8.4
+  Downloaded futures-executor v0.3.31
+  Downloaded rustc-hash v2.1.1
+  Downloaded nanorand v0.7.0
+  Downloaded pin-utils v0.1.0
+  Downloaded either v1.15.0
+  Downloaded crossbeam-queue v0.3.12
+  Downloaded clap v4.5.50
+  Downloaded signal-hook-registry v1.4.6
+  Downloaded spin v0.9.9
+  Downloaded wasm-bindgen-macro v0.2.104
+  Downloaded quote v1.0.41
+  Downloaded wasm-bindgen-shared v0.2.104
+  Downloaded rand_core v0.9.3
+  Downloaded slab v0.4.11
+  Downloaded tempfile v3.23.0
+  Downloaded tokio-stream v0.1.17
+  Downloaded wasm-bindgen v0.2.104
+  Downloaded wasm-bindgen-backend v0.2.104
+  Downloaded wasm-bindgen-macro-support v0.2.104
+  Downloaded zeroize v1.8.2
+  Downloaded futures-channel v0.3.31
+  Downloaded getrandom v0.2.16
+  Downloaded js-sys v0.3.81
+  Downloaded ryu v1.0.20
+  Downloaded smallvec v1.15.1
+  Downloaded tracing-attributes v0.1.30
+  Downloaded crossbeam-channel v0.5.15
+  Downloaded proc-macro2 v1.0.103
+  Downloaded tracing-core v0.1.34
+  Downloaded typenum v1.19.0
+  Downloaded uuid v1.18.1
+  Downloaded memchr v2.7.6
+  Downloaded unicode-ident v1.0.20
+  Downloaded bumpalo v3.19.0
+  Downloaded zerocopy-derive v0.8.27
+  Downloaded regex v1.12.2
+  Downloaded clap_builder v4.5.50
+  Downloaded im v15.1.0
+  Downloaded raw-cpuid v11.6.0
+  Downloaded serde_json v1.0.145
+  Downloaded syn v3.0.9
+  Downloaded rayon v1.11.0
+  Downloaded proptest v1.8.0
+  Downloaded zerocopy v0.8.27
+  Downloaded regex-syntax v0.8.8
+  Downloaded regex-automata v0.4.13
+  Downloaded web-sys v0.3.81
+   Compiling unicode-ident v1.0.20
+   Compiling proc-macro2 v1.0.103
+   Compiling quote v1.0.41
+   Compiling libc v0.2.191
+   Compiling cfg-if v1.0.4
+   Compiling version_check v0.9.5
+   Compiling zerocopy v0.8.27
+   Compiling serde_core v1.0.228
+   Compiling crossbeam-utils v0.8.21
+   Compiling typenum v1.19.0
+   Compiling serde v1.0.228
+   Compiling getrandom v0.3.4
+   Compiling parking_lot_core v0.9.12
+   Compiling crossbeam-epoch v0.9.21
+   Compiling once_cell v1.21.3
+   Compiling serde_json v1.0.145
+   Compiling thiserror v1.0.69
+   Compiling autocfg v1.5.0
+   Compiling rayon-core v1.13.0
+   Compiling wasm-bindgen-shared v0.2.104
+   Compiling pin-project-lite v0.2.16
+   Compiling futures-core v0.3.31
+   Compiling scopeguard v1.2.0
+   Compiling lock_api v0.4.14
+   Compiling memchr v2.7.6
+   Compiling smallvec v1.15.1
+   Compiling semver v1.0.27
+   Compiling futures-sink v0.3.31
+   Compiling regex-syntax v0.8.8
+   Compiling rustversion v1.0.22
+   Compiling generic-array v0.14.9
+   Compiling ahash v0.8.12
+   Compiling bytes v1.12.1
+   Compiling log v0.4.28
+   Compiling bumpalo v3.19.0
+   Compiling rustc_version v0.4.1
+   Compiling futures-channel v0.3.31
+   Compiling futures-io v0.3.31
+   Compiling pin-utils v0.1.0
+   Compiling ryu v1.0.20
+   Compiling num-traits v0.2.19
+   Compiling futures-task v0.3.31
+   Compiling slab v0.4.11
+   Compiling itoa v1.0.15
+   Compiling either v1.15.0
+   Compiling rustix v1.1.2
+   Compiling curve25519-dalek v4.1.3
+   Compiling tracing-core v0.1.34
+   Compiling anstyle v1.0.13
+   Compiling clap_lex v0.7.6
+   Compiling ciborium-io v0.2.2
+   Compiling crossbeam-deque v0.8.6
+   Compiling plotters-backend v0.3.7
+   Compiling wasm-bindgen v0.2.104
+   Compiling syn v2.0.108
+   Compiling syn v3.0.9
+   Compiling itertools v0.10.5
+   Compiling plotters-svg v0.3.7
+   Compiling clap_builder v4.5.50
+   Compiling cast v0.3.0
+   Compiling same-file v1.0.6
+   Compiling walkdir v2.5.0
+   Compiling oorandom v11.1.5
+   Compiling anes v0.1.6
+   Compiling getrandom v0.2.16
+   Compiling signal-hook-registry v1.4.6
+   Compiling mio v1.2.4
+   Compiling socket2 v0.6.5
+   Compiling parking_lot v0.12.5
+   Compiling rand_core v0.6.4
+   Compiling rayon v1.11.0
+   Compiling regex-automata v0.4.13
+   Compiling plotters v0.3.7
+   Compiling crypto-common v0.1.6
+   Compiling block-buffer v0.10.4
+   Compiling is-terminal v0.4.17
+   Compiling im v15.1.0
+   Compiling cpufeatures v0.2.17
+   Compiling digest v0.10.7
+   Compiling anyhow v1.0.104
+   Compiling bitflags v2.10.0
+   Compiling criterion-plot v0.5.0
+   Compiling zeroize v1.8.2
+   Compiling signature v2.2.0
+   Compiling subtle v2.6.1
+   Compiling ed25519 v2.2.3
+   Compiling sha2 v0.10.9
+   Compiling allocator-api2 v0.2.21
+   Compiling rand_core v0.9.3
+   Compiling hex v0.4.3
+   Compiling lazy_static v1.5.0
+   Compiling linux-raw-sys v0.11.0
+   Compiling rustc-hash v2.1.1
+   Compiling fastrand v2.3.0
+   Compiling lean-agentic v0.3.0 (/home/assess/assess/src/lean-agentic/lean-agentic)
+warning: unused variable: `levels`
+   --> lean-agentic/src/typechecker.rs:204:9
+    |
+204 |         levels: &mut LevelArena,
+    |         ^^^^^^ help: if this is intentional, prefix it with an underscore: `_levels`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling bitmaps v2.1.0
+   Compiling sharded-slab v0.1.7
+   Compiling raw-cpuid v11.6.0
+   Compiling clap v4.5.50
+   Compiling tracing-log v0.2.0
+   Compiling rand_xoshiro v0.6.0
+   Compiling nanorand v0.7.0
+   Compiling sized-chunks v0.6.5
+   Compiling wait-timeout v0.2.1
+   Compiling crossbeam-channel v0.5.15
+   Compiling crossbeam-queue v0.3.12
+   Compiling spin v0.9.9
+   Compiling thread_local v1.1.9
+   Compiling bytemuck v1.24.0
+   Compiling bit-vec v0.8.0
+   Compiling fnv v1.0.7
+   Compiling nu-ansi-term v0.50.3
+   Compiling quick-error v1.2.3
+warning: `lean-agentic` (lib) generated 1 warning (run `cargo fix --lib -p lean-agentic` to apply 1 suggestion)
+   Compiling crossbeam v0.8.4
+   Compiling atomic v0.6.1
+   Compiling flume v0.11.1
+   Compiling rand v0.9.5
+   Compiling tempfile v3.23.0
+   Compiling bit-set v0.8.0
+   Compiling rand_xorshift v0.4.0
+   Compiling unarray v0.1.4
+   Compiling rusty-fork v0.3.1
+   Compiling wasm-bindgen-backend v0.2.104
+   Compiling regex v1.12.2
+   Compiling matchers v0.2.0
+   Compiling tokio-macros v2.7.2
+   Compiling quanta v0.12.6
+warning: `lean-agentic` (lib) generated 1 warning (1 duplicate)
+   Compiling tokio v1.54.1
+   Compiling leanr-rag-gateway v0.3.0 (/home/assess/assess/src/lean-agentic/leanr-rag-gateway)
+   Compiling leanr-syntax v0.3.0 (/home/assess/assess/src/lean-agentic/leanr-syntax)
+warning: unused variable: `question`
+   --> leanr-rag-gateway/src/audit.rs:113:55
+    |
+113 |                 AuditEvent::RequestSuccess { user_id, question, latency_ms, cost_usd, lane_used, timestamp } => {
+    |                                                       ^^^^^^^^ help: try ignoring the field: `question: _`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling wasm-bindgen-macro-support v0.2.104
+warning: fields `arena`, `env`, and `symbols` are never read
+  --> leanr-rag-gateway/src/lib.rs:90:5
+   |
+79 | pub struct RagGateway {
+   |            ---------- fields in this struct
+...
+90 |     arena: Arena,
+   |     ^^^^^
+91 |     env: Environment,
+   |     ^^^
+92 |     symbols: SymbolTable,
+   |     ^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `arrow_span`
+   --> leanr-syntax/src/parser.rs:326:17
+    |
+326 |             let arrow_span = self.advance().span;
+    |                 ^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_arrow_span`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling leanr-inductive v0.3.0 (/home/assess/assess/src/lean-agentic/leanr-inductive)
+warning: variable does not need to be mutable
+   --> leanr-syntax/src/parser.rs:499:13
+    |
+499 |         let mut func = self.parse_atomic_expr()?;
+    |             ----^^^^
+    |             |
+    |             help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling leanr-compat v0.3.0 (/home/assess/assess/src/lean-agentic/leanr-compat)
+warning: unused import: `crate::level::LevelId`
+   --> lean-agentic/src/arena.rs:190:9
+    |
+190 |     use crate::level::LevelId;
+    |         ^^^^^^^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `zero`
+   --> lean-agentic/src/level.rs:220:13
+    |
+220 |         let zero = arena.zero();
+    |             ^^^^ help: if this is intentional, prefix it with an underscore: `_zero`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `levels`
+   --> lean-agentic/src/typechecker.rs:204:9
+    |
+204 |         levels: &mut LevelArena,
+    |         ^^^^^^ help: if this is intentional, prefix it with an underscore: `_levels`
+
+warning: unused variable: `var1`
+   --> lean-agentic/src/unification.rs:339:13
+    |
+339 |         let var1 = arena.mk_var(1);
+    |             ^^^^ help: if this is intentional, prefix it with an underscore: `_var1`
+
+warning: unused variable: `symbols`
+  --> lean-agentic/src/lib.rs:81:13
+   |
+81 |         let symbols = SymbolTable::new();
+   |             ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_symbols`
+
+   Compiling leanr-elab v0.3.0 (/home/assess/assess/src/lean-agentic/leanr-elab)
+warning: unused imports: `BinderInfo`, `MetaVarId`, and `symbol::SymbolId`
+ --> leanr-elab/src/elaborate.rs:7:20
+  |
+7 |     term::{Binder, BinderInfo, MetaVarId},
+  |                    ^^^^^^^^^^  ^^^^^^^^^
+8 |     symbol::SymbolId,
+  |     ^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Ident`
+  --> leanr-elab/src/elaborate.rs:13:72
+   |
+13 | use leanr_syntax::{Expr, Decl, DefDecl, TheoremDecl, AxiomDecl, Param, Ident, UniverseKind};
+   |                                                                        ^^^^^
+
+warning: unused imports: `BinderInfo` and `MetaVarId`
+ --> leanr-elab/src/implicit.rs:5:42
+  |
+5 | use lean_agentic::{Arena, TermId, term::{BinderInfo, MetaVarId}};
+  |                                          ^^^^^^^^^^  ^^^^^^^^^
+
+warning: unused imports: `TermKind` and `Term`
+  --> leanr-elab/src/lib.rs:18:40
+   |
+18 | use lean_agentic::{Arena, Environment, Term, TermId, TermKind};
+   |                                        ^^^^          ^^^^^^^^
+
+error[E0599]: no method named `get_symbol` found for mutable reference `&'a mut Arena` in the current scope
+   --> leanr-elab/src/elaborate.rs:118:35
+    |
+118 |         let name_sym = self.arena.get_symbol(&def.name.name);
+    |                                   ^^^^^^^^^^ method not found in `&'a mut Arena`
+
+error[E0599]: no method named `add_constant` found for mutable reference `&'a mut Environment` in the current scope
+   --> leanr-elab/src/elaborate.rs:119:18
+    |
+119 |         self.env.add_constant(name_sym, full_type, Some(full_term), vec![])?;
+    |                  ^^^^^^^^^^^^ method not found in `&'a mut Environment`
+
+error[E0599]: no method named `get_symbol` found for mutable reference `&'a mut Arena` in the current scope
+   --> leanr-elab/src/elaborate.rs:135:35
+    |
+135 |         let name_sym = self.arena.get_symbol(&thm.name.name);
+    |                                   ^^^^^^^^^^ method not found in `&'a mut Arena`
+
+error[E0599]: no method named `add_constant` found for mutable reference `&'a mut Environment` in the current scope
+   --> leanr-elab/src/elaborate.rs:136:18
+    |
+136 |         self.env.add_constant(name_sym, full_type, Some(full_proof), vec![])?;
+    |                  ^^^^^^^^^^^^ method not found in `&'a mut Environment`
+
+error[E0599]: no method named `get_symbol` found for mutable reference `&'a mut Arena` in the current scope
+   --> leanr-elab/src/elaborate.rs:148:35
+    |
+148 |         let name_sym = self.arena.get_symbol(&ax.name.name);
+    |                                   ^^^^^^^^^^ method not found in `&'a mut Arena`
+
+error[E0599]: no method named `add_constant` found for mutable reference `&'a mut Environment` in the current scope
+   --> leanr-elab/src/elaborate.rs:149:18
+    |
+149 |         self.env.add_constant(name_sym, full_type, None, vec![])?;
+    |                  ^^^^^^^^^^^^ method not found in `&'a mut Environment`
+
+error[E0599]: no method named `get_symbol` found for mutable reference `&'a mut Arena` in the current scope
+   --> leanr-elab/src/elaborate.rs:166:42
+    |
+166 |                     let sym = self.arena.get_symbol(&ident.name);
+    |                                          ^^^^^^^^^^ method not found in `&'a mut Arena`
+
+error[E0599]: no method named `get_constant` found for mutable reference `&'a mut Environment` in the current scope
+   --> leanr-elab/src/elaborate.rs:167:50
+    |
+167 |                     if let Some(info) = self.env.get_constant(sym) {
+    |                                                  ^^^^^^^^^^^^ method not found in `&'a mut Environment`
+
+error[E0599]: no method named `mk_lit` found for mutable reference `&'a mut Arena` in the current scope
+   --> leanr-elab/src/elaborate.rs:186:43
+    |
+186 |                 let lit_term = self.arena.mk_lit(core_lit);
+    |                                           ^^^^^^
+    |
+help: there is a method `mk_let` with a similar name, but with different arguments
+   --> lean-agentic/src/arena.rs:150:5
+    |
+150 | /     pub fn mk_let(
+151 | |         &mut self,
+152 | |         binder: crate::term::Binder,
+153 | |         value: TermId,
+154 | |         body: TermId,
+155 | |     ) -> TermId {
+    | |_______________^
+
+error[E0599]: no method named `get_symbol` found for mutable reference `&'a mut Arena` in the current scope
+   --> leanr-elab/src/elaborate.rs:187:41
+    |
+187 |                 let ty_sym = self.arena.get_symbol(ty_name);
+    |                                         ^^^^^^^^^^ method not found in `&'a mut Arena`
+
+warning: `leanr-rag-gateway` (lib) generated 2 warnings (run `cargo fix --lib -p leanr-rag-gateway` to apply 1 suggestion)
+error[E0599]: no method named `get_constant` found for mutable reference `&'a mut Environment` in the current scope
+   --> leanr-elab/src/elaborate.rs:190:55
+    |
+190 |                 let ty = if let Some(info) = self.env.get_constant(ty_sym) {
+    |                                                       ^^^^^^^^^^^^ method not found in `&'a mut Environment`
+
+error[E0624]: associated function `new` is private
+   --> leanr-elab/src/elaborate.rs:194:61
+    |
+194 |                     let type0 = self.arena.mk_sort(LevelId::new(0));
+    |                                                             ^^^ private associated function
+    |
+   ::: lean-agentic/src/level.rs:14:5
+    |
+ 14 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0599]: no method named `get_symbol` found for mutable reference `&'a mut Arena` in the current scope
+   --> leanr-elab/src/elaborate.rs:233:48
+    |
+233 | ...                   self.arena.get_symbol("_"),
+    |                                  ^^^^^^^^^^ method not found in `&'a mut Arena`
+
+error[E0599]: no method named `get_symbol` found for mutable reference `&'a mut Arena` in the current scope
+   --> leanr-elab/src/elaborate.rs:275:51
+    |
+275 |                         let name_sym = self.arena.get_symbol(&name.name);
+    |                                                   ^^^^^^^^^^ method not found in `&'a mut Arena`
+
+error[E0599]: no method named `get_symbol` found for mutable reference `&'a mut Arena` in the current scope
+   --> leanr-elab/src/elaborate.rs:294:51
+    |
+294 |                         let name_sym = self.arena.get_symbol(&name.name);
+    |                                                   ^^^^^^^^^^ method not found in `&'a mut Arena`
+
+error[E0599]: no method named `get_symbol` found for mutable reference `&'a mut Arena` in the current scope
+   --> leanr-elab/src/elaborate.rs:304:51
+    |
+304 |                         let name_sym = self.arena.get_symbol(&name.name);
+    |                                                   ^^^^^^^^^^ method not found in `&'a mut Arena`
+
+error[E0599]: no method named `get_symbol` found for mutable reference `&'a mut Arena` in the current scope
+   --> leanr-elab/src/elaborate.rs:334:53
+    |
+334 |                 let binder = Binder::new(self.arena.get_symbol("_"), from_term);
+    |                                                     ^^^^^^^^^^ method not found in `&'a mut Arena`
+
+error[E0624]: associated function `new` is private
+   --> leanr-elab/src/elaborate.rs:347:43
+    |
+347 |                         let l0 = LevelId::new(0);
+    |                                           ^^^ private associated function
+    |
+   ::: lean-agentic/src/level.rs:14:5
+    |
+ 14 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+   --> leanr-elab/src/elaborate.rs:348:43
+    |
+348 |                         let l1 = LevelId::new(1);
+    |                                           ^^^ private associated function
+    |
+   ::: lean-agentic/src/level.rs:14:5
+    |
+ 14 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+   --> leanr-elab/src/elaborate.rs:352:43
+    |
+352 |                         let ln = LevelId::new(*n);
+    |                                           ^^^ private associated function
+    |
+   ::: lean-agentic/src/level.rs:14:5
+    |
+ 14 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+   --> leanr-elab/src/elaborate.rs:353:44
+    |
+353 |                         let ln1 = LevelId::new(n + 1);
+    |                                            ^^^ private associated function
+    |
+   ::: lean-agentic/src/level.rs:14:5
+    |
+ 14 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+   --> leanr-elab/src/elaborate.rs:357:43
+    |
+357 |                         let l0 = LevelId::new(0);
+    |                                           ^^^ private associated function
+    |
+   ::: lean-agentic/src/level.rs:14:5
+    |
+ 14 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+   --> leanr-elab/src/elaborate.rs:358:43
+    |
+358 |                         let l1 = LevelId::new(1);
+    |                                           ^^^ private associated function
+    |
+   ::: lean-agentic/src/level.rs:14:5
+    |
+ 14 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0599]: no method named `get_symbol` found for mutable reference `&'a mut Arena` in the current scope
+   --> leanr-elab/src/elaborate.rs:397:43
+    |
+397 |                 let name_sym = self.arena.get_symbol(&name.name);
+    |                                           ^^^^^^^^^^ method not found in `&'a mut Arena`
+
+error[E0599]: no method named `get_symbol` found for mutable reference `&'a mut Arena` in the current scope
+   --> leanr-elab/src/elaborate.rs:440:51
+    |
+440 |                         let name_sym = self.arena.get_symbol(&name.name);
+    |                                                   ^^^^^^^^^^ method not found in `&'a mut Arena`
+
+error[E0599]: no method named `get_symbol` found for mutable reference `&'a mut Arena` in the current scope
+   --> leanr-elab/src/elaborate.rs:465:51
+    |
+465 |                         let name_sym = self.arena.get_symbol(&name.name);
+    |                                                   ^^^^^^^^^^ method not found in `&'a mut Arena`
+
+   Compiling zerocopy-derive v0.8.27
+error[E0599]: no method named `get_symbol` found for mutable reference `&'a mut Arena` in the current scope
+   --> leanr-elab/src/elaborate.rs:507:43
+    |
+507 |                 let name_sym = self.arena.get_symbol(&name.name);
+    |                                           ^^^^^^^^^^ method not found in `&'a mut Arena`
+
+error[E0599]: no method named `get_symbol` found for mutable reference `&'a mut Arena` in the current scope
+   --> leanr-elab/src/elaborate.rs:547:43
+    |
+547 |                 let name_sym = self.arena.get_symbol(&name.name);
+    |                                           ^^^^^^^^^^ method not found in `&'a mut Arena`
+
+error[E0624]: associated function `new` is private
+   --> leanr-elab/src/elaborate.rs:559:49
+    |
+559 |         let type0 = self.arena.mk_sort(LevelId::new(0));
+    |                                                 ^^^ private associated function
+    |
+   ::: lean-agentic/src/level.rs:14:5
+    |
+ 14 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+   --> leanr-elab/src/elaborate.rs:574:40
+    |
+574 |         Ok(self.arena.mk_sort(LevelId::new(1)))
+    |                                        ^^^ private associated function
+    |
+   ::: lean-agentic/src/level.rs:14:5
+    |
+ 14 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0308]: mismatched types
+  --> leanr-elab/src/lib.rs:38:43
+   |
+38 |     let mut elab = Elaborator::new(arena, env);
+   |                    ---------------        ^^^ types differ in mutability
+   |                    |
+   |                    arguments to this function are incorrect
+   |
+   = note: expected mutable reference `&mut Environment`
+                      found reference `&Environment`
+note: associated function defined here
+  --> leanr-elab/src/elaborate.rs:59:12
+   |
+59 |     pub fn new(arena: &'a mut Arena, env: &'a mut Environment) -> Self {
+   |            ^^^                       ------------------------
+
+warning: unused variable: `replacement`
+   --> leanr-elab/src/elaborate.rs:578:40
+    |
+578 |     fn substitute(&self, body: TermId, replacement: TermId) -> ElabResult<TermId> {
+    |                                        ^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_replacement`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+  --> leanr-elab/src/implicit.rs:28:13
+   |
+28 |         let mut implicits = Vec::new();
+   |             ----^^^^^^^^^
+   |             |
+   |             help: remove this `mut`
+   |
+   = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `func_type`
+  --> leanr-elab/src/implicit.rs:24:9
+   |
+24 |         func_type: TermId,
+   |         ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_func_type`
+
+warning: unused variable: `arena`
+  --> leanr-elab/src/implicit.rs:25:9
+   |
+25 |         arena: &Arena,
+   |         ^^^^^ help: if this is intentional, prefix it with an underscore: `_arena`
+
+warning: unused variable: `depth`
+  --> leanr-elab/src/implicit.rs:26:9
+   |
+26 |         depth: u32,
+   |         ^^^^^ help: if this is intentional, prefix it with an underscore: `_depth`
+
+Some errors have detailed explanations: E0308, E0599, E0624.
+For more information about an error, try `rustc --explain E0308`.
+   Compiling serde_derive v1.0.228
+warning: `leanr-elab` (lib) generated 9 warnings
+error: could not compile `leanr-elab` (lib) due to 31 previous errors; 9 warnings emitted
+warning: build failed, waiting for other jobs to finish...
+   Compiling futures-macro v0.3.31
+   Compiling thiserror-impl v1.0.69
+warning: `leanr-syntax` (lib) generated 2 warnings (run `cargo fix --lib -p leanr-syntax` to apply 2 suggestions)
+   Compiling tracing-attributes v0.1.30
+warning: `leanr-syntax` (lib) generated 2 warnings (2 duplicates)
+   Compiling curve25519-dalek-derive v0.1.1
+   Compiling async-stream-impl v0.3.6
+   Compiling futures-util v0.3.31
+   Compiling wasm-bindgen-macro v0.2.104
+   Compiling async-stream v0.3.6
+   Compiling tracing v0.1.41
+warning: unused import: `super::*`
+   --> leanr-elab/src/elaborate.rs:595:9
+    |
+595 |     use super::*;
+    |         ^^^^^^^^
+
+   Compiling tracing-subscriber v0.3.20
+error[E0624]: associated function `new` is private
+  --> leanr-elab/src/context.rs:93:30
+   |
+93 |         let sym1 = SymbolId::new(1);
+   |                              ^^^ private associated function
+   |
+  ::: lean-agentic/src/symbol.rs:19:5
+   |
+19 |     pub(crate) fn new(id: u32) -> Self {
+   |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+  --> leanr-elab/src/context.rs:94:27
+   |
+94 |         let ty1 = TermId::new(10);
+   |                           ^^^ private associated function
+   |
+  ::: lean-agentic/src/term.rs:16:5
+   |
+16 |     pub(crate) fn new(id: u32) -> Self {
+   |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+   --> leanr-elab/src/context.rs:111:45
+    |
+111 |         ctx.push("x".to_string(), SymbolId::new(1), TermId::new(10));
+    |                                             ^^^ private associated function
+    |
+   ::: lean-agentic/src/symbol.rs:19:5
+    |
+ 19 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+   --> leanr-elab/src/context.rs:111:61
+    |
+111 |         ctx.push("x".to_string(), SymbolId::new(1), TermId::new(10));
+    |                                                             ^^^ private associated function
+    |
+   ::: lean-agentic/src/term.rs:16:5
+    |
+ 16 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+   --> leanr-elab/src/context.rs:112:45
+    |
+112 |         ctx.push("x".to_string(), SymbolId::new(2), TermId::new(20));
+    |                                             ^^^ private associated function
+    |
+   ::: lean-agentic/src/symbol.rs:19:5
+    |
+ 19 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+   --> leanr-elab/src/context.rs:112:61
+    |
+112 |         ctx.push("x".to_string(), SymbolId::new(2), TermId::new(20));
+    |                                                             ^^^ private associated function
+    |
+   ::: lean-agentic/src/term.rs:16:5
+    |
+ 16 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+   --> leanr-elab/src/metavar.rs:115:40
+    |
+115 |         let mvar1 = mctx.fresh(TermId::new(10), 0);
+    |                                        ^^^ private associated function
+    |
+   ::: lean-agentic/src/term.rs:16:5
+    |
+ 16 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+   --> leanr-elab/src/metavar.rs:116:40
+    |
+116 |         let mvar2 = mctx.fresh(TermId::new(20), 0);
+    |                                        ^^^ private associated function
+    |
+   ::: lean-agentic/src/term.rs:16:5
+    |
+ 16 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+   --> leanr-elab/src/metavar.rs:126:39
+    |
+126 |         let mvar = mctx.fresh(TermId::new(10), 0);
+    |                                       ^^^ private associated function
+    |
+   ::: lean-agentic/src/term.rs:16:5
+    |
+ 16 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+   --> leanr-elab/src/metavar.rs:127:28
+    |
+127 |         let term = TermId::new(100);
+    |                            ^^^ private associated function
+    |
+   ::: lean-agentic/src/term.rs:16:5
+    |
+ 16 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+   --> leanr-elab/src/metavar.rs:139:40
+    |
+139 |         let mvar1 = mctx.fresh(TermId::new(10), 0);
+    |                                        ^^^ private associated function
+    |
+   ::: lean-agentic/src/term.rs:16:5
+    |
+ 16 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+   --> leanr-elab/src/metavar.rs:140:40
+    |
+140 |         let mvar2 = mctx.fresh(TermId::new(20), 0);
+    |                                        ^^^ private associated function
+    |
+   ::: lean-agentic/src/term.rs:16:5
+    |
+ 16 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+   --> leanr-elab/src/metavar.rs:142:36
+    |
+142 |         mctx.assign(mvar1, TermId::new(100)).unwrap();
+    |                                    ^^^ private associated function
+    |
+   ::: lean-agentic/src/term.rs:16:5
+    |
+ 16 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+warning: unused variable: `handler`
+  --> leanr-elab/src/implicit.rs:54:13
+   |
+54 |         let handler = ImplicitHandler::new(mctx);
+   |             ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_handler`
+
+warning: `leanr-elab` (lib test) generated 11 warnings (9 duplicates)
+error: could not compile `leanr-elab` (lib test) due to 44 previous errors; 11 warnings emitted
+   Compiling js-sys v0.3.81
+   Compiling ed25519-dalek v2.2.0
+   Compiling ppv-lite86 v0.2.21
+   Compiling half v2.7.1
+   Compiling rand_chacha v0.3.1
+   Compiling ciborium-ll v0.2.2
+   Compiling hashbrown v0.14.5
+   Compiling rand v0.8.8
+   Compiling futures-executor v0.3.31
+   Compiling futures v0.3.31
+   Compiling ciborium v0.2.2
+   Compiling tinytemplate v1.2.1
+   Compiling uuid v1.18.1
+   Compiling bincode v1.3.3
+   Compiling rand_chacha v0.9.0
+   Compiling proptest v1.8.0
+   Compiling leanr-eval-lite v0.3.0 (/home/assess/assess/src/lean-agentic/leanr-eval-lite)
+   Compiling web-sys v0.3.81
+   Compiling leanr-theorems v0.1.0 (/home/assess/assess/src/lean-agentic/leanr-theorems)
+   Compiling serde-wasm-bindgen v0.6.5
+   Compiling criterion v0.5.1
+   Compiling tokio-stream v0.1.17
+   Compiling runtime v0.1.0 (/home/assess/assess/src/lean-agentic/runtime)
+   Compiling leanr v0.3.0 (/home/assess/assess/src/lean-agentic)
+warning: unused imports: `Deserialize` and `Serialize`
+ --> src/agentdb/vector_store.rs:9:13
+  |
+9 | use serde::{Deserialize, Serialize};
+  |             ^^^^^^^^^^^  ^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `std::collections::HashMap`
+  --> src/agentdb/mod.rs:14:5
+   |
+14 | use std::collections::HashMap;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `Duration`
+  --> src/agentdb/mod.rs:16:17
+   |
+16 | use std::time::{Duration, SystemTime, UNIX_EPOCH};
+   |                 ^^^^^^^^
+
+error[E0432]: unresolved import `orchestration::lease`
+  --> runtime/src/lib.rs:63:45
+   |
+63 | pub use orchestration::{broadcast, channel, lease, quorum, shard, signal, spawn, Awaitable};
+   |                                             ^^^^^ no `lease` in `orchestration`
+   |
+help: a similar name exists in the module
+   |
+63 - pub use orchestration::{broadcast, channel, lease, quorum, shard, signal, spawn, Awaitable};
+63 + pub use orchestration::{broadcast, channel, Lease, quorum, shard, signal, spawn, Awaitable};
+   |
+
+error[E0106]: missing lifetime specifier
+   --> runtime/src/orchestration.rs:199:68
+    |
+199 | pub fn shard<T: Send, K: Hash>(key: &K, shards: &[AgentRef<T>]) -> &AgentRef<T> {
+    |                                     --          --------------     ^ expected named lifetime parameter
+    |
+    = help: this function's return type contains a borrowed value, but the signature does not say whether it is borrowed from `key` or `shards`
+help: consider introducing a named lifetime parameter
+    |
+199 | pub fn shard<'a, T: Send, K: Hash>(key: &'a K, shards: &'a [AgentRef<T>]) -> &'a AgentRef<T> {
+    |              +++                         ++             ++                    ++
+
+warning: unused import: `RecvError`
+ --> runtime/src/mailbox.rs:9:32
+  |
+9 | use flume::{bounded, Receiver, RecvError, Sender, TryRecvError};
+  |                                ^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `RefCap`
+ --> runtime/src/message.rs:6:32
+  |
+6 | use crate::capabilities::{Iso, RefCap, SendCap, Tracked, Val};
+  |                                ^^^^^^
+
+warning: unused imports: `Scheduler` and `TaskFuture`
+  --> runtime/src/orchestration.rs:16:24
+   |
+16 | use crate::scheduler::{Scheduler, TaskFuture};
+   |                        ^^^^^^^^^  ^^^^^^^^^^
+
+warning: unused import: `std::sync::Arc`
+ --> runtime/src/primitives.rs:3:5
+  |
+3 | use std::sync::Arc;
+  |     ^^^^^^^^^^^^^^
+
+warning: unused import: `AtomicUsize`
+  --> runtime/src/scheduler.rs:15:37
+   |
+15 | use std::sync::atomic::{AtomicBool, AtomicUsize, Ordering};
+   |                                     ^^^^^^^^^^^
+
+warning: unused import: `std::thread`
+  --> runtime/src/scheduler.rs:18:5
+   |
+18 | use std::thread;
+   |     ^^^^^^^^^^^
+
+warning: unused import: `tokio::runtime::Handle`
+  --> runtime/src/scheduler.rs:20:5
+   |
+20 | use tokio::runtime::Handle;
+   |     ^^^^^^^^^^^^^^^^^^^^^^
+
+   Compiling leanr-wasm v0.3.0 (/home/assess/assess/src/lean-agentic/leanr-wasm)
+error[E0283]: type annotations needed for `Message<Req, _>`
+   --> runtime/src/orchestration.rs:159:13
+    |
+159 |         let request_clone = Message::new(request.payload().clone());
+    |             ^^^^^^^^^^^^^   ------- type must be known at this point
+    |
+    = note: the type must implement `SendCap`
+help: the following types implement trait `SendCap`
+   --> runtime/src/capabilities.rs:69:1
+    |
+ 69 | impl SendCap for Iso {}
+    | ^^^^^^^^^^^^^^^^^^^^ `Iso`
+ 70 | impl SendCap for Val {}
+    | ^^^^^^^^^^^^^^^^^^^^ `Val`
+ 71 | impl SendCap for Tag {}
+    | ^^^^^^^^^^^^^^^^^^^^ `Tag`
+note: required by a bound in `Message`
+   --> runtime/src/message.rs:14:28
+    |
+ 14 | pub struct Message<T, Cap: SendCap = Iso> {
+    |                            ^^^^^^^ required by this bound in `Message`
+help: consider giving `request_clone` an explicit type, where the type for type parameter `Cap` is specified
+    |
+159 |         let request_clone: Message<_, Cap> = Message::new(request.payload().clone());
+    |                          +++++++++++++++++
+
+warning: field `env` is never read
+  --> leanr-wasm/src/lib.rs:34:5
+   |
+32 | pub struct LeanDemo {
+   |            -------- field in this struct
+33 |     arena: Arena,
+34 |     env: Environment,
+   |     ^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+error[E0283]: type annotations needed for `Message<T, _>`
+   --> runtime/src/orchestration.rs:302:13
+    |
+302 |         let msg_clone = Message::new(msg.payload().clone());
+    |             ^^^^^^^^^   ------- type must be known at this point
+    |
+    = note: the type must implement `SendCap`
+help: the following types implement trait `SendCap`
+   --> runtime/src/capabilities.rs:69:1
+    |
+ 69 | impl SendCap for Iso {}
+    | ^^^^^^^^^^^^^^^^^^^^ `Iso`
+ 70 | impl SendCap for Val {}
+    | ^^^^^^^^^^^^^^^^^^^^ `Val`
+ 71 | impl SendCap for Tag {}
+    | ^^^^^^^^^^^^^^^^^^^^ `Tag`
+note: required by a bound in `Message`
+   --> runtime/src/message.rs:14:28
+    |
+ 14 | pub struct Message<T, Cap: SendCap = Iso> {
+    |                            ^^^^^^^ required by this bound in `Message`
+help: consider giving `msg_clone` an explicit type, where the type for type parameter `Cap` is specified
+    |
+302 |         let msg_clone: Message<_, Cap> = Message::new(msg.payload().clone());
+    |                      +++++++++++++++++
+
+error[E0282]: type annotations needed for `Worker<_>`
+   --> runtime/src/scheduler.rs:233:13
+    |
+233 |         let local_worker = Worker::new_fifo();
+    |             ^^^^^^^^^^^^
+...
+240 |                 task.run();
+    |                 ---- type must be known at this point
+    |
+help: consider giving `local_worker` an explicit type, where the placeholder `_` is specified
+    |
+233 |         let local_worker: Worker<T> = Worker::new_fifo();
+    |                         +++++++++++
+
+warning: unused variable: `id`
+   --> src/agentdb/vector_store.rs:130:9
+    |
+130 |         id: &str,
+    |         ^^ help: if this is intentional, prefix it with an underscore: `_id`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `vector`
+   --> src/agentdb/vector_store.rs:131:9
+    |
+131 |         vector: &[f32],
+    |         ^^^^^^ help: if this is intentional, prefix it with an underscore: `_vector`
+
+warning: unused variable: `payload`
+   --> src/agentdb/vector_store.rs:132:9
+    |
+132 |         payload: HashMap<String, serde_json::Value>,
+    |         ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_payload`
+
+warning: unused variable: `query`
+   --> src/agentdb/vector_store.rs:141:9
+    |
+141 |         query: &[f32],
+    |         ^^^^^ help: if this is intentional, prefix it with an underscore: `_query`
+
+warning: unused variable: `limit`
+   --> src/agentdb/vector_store.rs:142:9
+    |
+142 |         limit: usize,
+    |         ^^^^^ help: if this is intentional, prefix it with an underscore: `_limit`
+
+warning: unused variable: `ef_search`
+   --> src/agentdb/vector_store.rs:143:9
+    |
+143 |         ef_search: u32,
+    |         ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_ef_search`
+
+warning: unused variable: `episode`
+  --> src/agentdb/causal_graph.rs:18:44
+   |
+18 |     pub async fn infer_causal_links(&self, episode: &Episode) -> Result<Vec<EpisodeId>, Box<dyn std::error::Error>> {
+   |                                            ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_episode`
+
+warning: unused variable: `episode_store`
+  --> src/agentdb/memory_consolidation.rs:45:5
+   |
+45 |     episode_store: &Arc<EpisodeStore>,
+   |     ^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_episode_store`
+
+warning: unused variable: `half_life_days`
+  --> src/agentdb/memory_consolidation.rs:46:5
+   |
+46 |     half_life_days: u32,
+   |     ^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_half_life_days`
+
+warning: unused variable: `cluster`
+  --> src/agentdb/memory_consolidation.rs:39:31
+   |
+39 | fn extract_facts_from_cluster(cluster: &[Episode]) -> Result<Vec<crate::agentdb::SemanticFact>, Box<dyn std::error::Error>> {
+   |                               ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_cluster`
+
+Some errors have detailed explanations: E0106, E0282, E0283, E0432.
+For more information about an error, try `rustc --explain E0106`.
+warning: `runtime` (lib) generated 7 warnings
+error: could not compile `runtime` (lib) due to 5 previous errors; 7 warnings emitted
+warning: `leanr-wasm` (lib) generated 1 warning
+warning: unused variable: `query`
+   --> src/agentdb/mod.rs:190:9
+    |
+190 |         query: &str,
+    |         ^^^^^ help: if this is intentional, prefix it with an underscore: `_query`
+
+warning: fields `embedding_dim`, `m`, `ef_construction`, `vectors`, and `payloads` are never read
+   --> src/agentdb/vector_store.rs:110:5
+    |
+109 | struct HnswIndex {
+    |        --------- fields in this struct
+110 |     embedding_dim: usize,
+    |     ^^^^^^^^^^^^^
+111 |     m: u32,
+    |     ^
+112 |     ef_construction: u32,
+    |     ^^^^^^^^^^^^^^^
+113 |     vectors: HashMap<String, Vec<f32>>,
+    |     ^^^^^^^
+114 |     payloads: HashMap<String, HashMap<String, serde_json::Value>>,
+    |     ^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: associated function `cosine_similarity` is never used
+   --> src/agentdb/vector_store.rs:150:8
+    |
+117 | impl HnswIndex {
+    | -------------- associated function in this implementation
+...
+150 |     fn cosine_similarity(a: &[f32], b: &[f32]) -> f32 {
+    |        ^^^^^^^^^^^^^^^^^
+
+   Compiling tokio-test v0.4.4
+warning: `runtime` (lib) generated 7 warnings (7 duplicates)
+error: could not compile `runtime` (lib) due to 5 previous errors; 7 warnings emitted
+warning: `leanr` (lib) generated 16 warnings (run `cargo fix --lib -p leanr` to apply 14 suggestions)
+warning: `leanr` (lib) generated 16 warnings (16 duplicates)
+warning: `lean-agentic` (lib test) generated 5 warnings (run `cargo fix --lib -p lean-agentic --tests` to apply 5 suggestions)
+warning: `leanr-syntax` (lib test) generated 2 warnings (2 duplicates)
+warning: `leanr-rag-gateway` (lib test) generated 2 warnings (2 duplicates)
+warning: `leanr-wasm` (lib test) generated 1 warning (1 duplicate)
+error: unexpected closing delimiter: `)`
+  --> examples/05_browser_theorem_prover.rs:13:11
+   |
+13 | éran, 2004)
+   |           ^ unexpected closing delimiter
+
+error[E0433]: cannot find module or crate `lean_agentic` in this scope
+ --> examples/cost_savings_demo.rs:8:5
+  |
+8 | use lean_agentic::multi_lane::{
+  |     ^^^^^^^^^^^^ use of unresolved module or unlinked crate `lean_agentic`
+  |
+  = help: if you wanted to use a crate named `lean_agentic`, use `cargo add lean_agentic` to add it to your `Cargo.toml`
+
+error: could not compile `leanr` (example "05_browser_theorem_prover") due to 1 previous error
+warning: unused variable: `rate1`
+   --> leanr-theorems/examples/church_rosser_demo.rs:109:26
+    |
+109 |     let (hits1, misses1, rate1) = reduction.stats();
+    |                          ^^^^^ help: if this is intentional, prefix it with an underscore: `_rate1`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `rate2`
+   --> leanr-theorems/examples/church_rosser_demo.rs:116:26
+    |
+116 |     let (hits2, misses2, rate2) = reduction.stats();
+    |                          ^^^^^ help: if this is intentional, prefix it with an underscore: `_rate2`
+
+warning: unused variable: `y_var`
+   --> leanr-theorems/examples/hashcons_confluence_proof.rs:187:9
+    |
+187 |     let y_var = Term::Var("y".to_string());
+    |         ^^^^^ help: if this is intentional, prefix it with an underscore: `_y_var`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+error[E0432]: unresolved import `lean_agentic`
+  --> examples/04_self_healing_database.rs:16:5
+   |
+16 | use lean_agentic::{Arena, Environment, SymbolTable};
+   |     ^^^^^^^^^^^^ use of unresolved module or unlinked crate `lean_agentic`
+   |
+   = help: if you wanted to use a crate named `lean_agentic`, use `cargo add lean_agentic` to add it to your `Cargo.toml`
+
+error[E0433]: cannot find module or crate `runtime` in this scope
+  --> examples/04_self_healing_database.rs:17:5
+   |
+17 | use runtime::{AgentId, Message, capabilities::Iso};
+   |     ^^^^^^^ use of unresolved module or unlinked crate `runtime`
+   |
+   = help: if you wanted to use a crate named `runtime`, use `cargo add runtime` to add it to your `Cargo.toml`
+
+error[E0432]: unresolved import `runtime`
+  --> examples/04_self_healing_database.rs:17:5
+   |
+17 | use runtime::{AgentId, Message, capabilities::Iso};
+   |     ^^^^^^^
+   |
+help: a similar path exists
+   |
+17 | use tokio::runtime::{AgentId, Message, capabilities::Iso};
+   |     +++++++
+
+warning: unused import: `std::time::Duration`
+  --> examples/04_self_healing_database.rs:19:5
+   |
+19 | use std::time::Duration;
+   |     ^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+error[E0433]: cannot find module or crate `lean_agentic` in this scope
+  --> examples/01_hello_world.rs:11:5
+   |
+11 | use lean_agentic::level::LevelArena;
+   |     ^^^^^^^^^^^^ use of unresolved module or unlinked crate `lean_agentic`
+   |
+   = help: if you wanted to use a crate named `lean_agentic`, use `cargo add lean_agentic` to add it to your `Cargo.toml`
+
+error[E0433]: cannot find module or crate `lean_agentic` in this scope
+  --> examples/01_hello_world.rs:71:9
+   |
+71 |     use lean_agentic::term::{Binder, BinderInfo};
+   |         ^^^^^^^^^^^^ use of unresolved module or unlinked crate `lean_agentic`
+   |
+   = help: if you wanted to use a crate named `lean_agentic`, use `cargo add lean_agentic` to add it to your `Cargo.toml`
+
+error[E0432]: unresolved import `lean_agentic`
+  --> examples/01_hello_world.rs:10:5
+   |
+10 | use lean_agentic::{Arena, Environment, SymbolTable};
+   |     ^^^^^^^^^^^^ use of unresolved module or unlinked crate `lean_agentic`
+   |
+   = help: if you wanted to use a crate named `lean_agentic`, use `cargo add lean_agentic` to add it to your `Cargo.toml`
+
+error[E0433]: cannot find module or crate `lean_agentic` in this scope
+  --> examples/02_verified_calculator.rs:15:5
+   |
+15 | use lean_agentic::level::LevelArena;
+   |     ^^^^^^^^^^^^ use of unresolved module or unlinked crate `lean_agentic`
+   |
+   = help: if you wanted to use a crate named `lean_agentic`, use `cargo add lean_agentic` to add it to your `Cargo.toml`
+
+error[E0433]: cannot find module or crate `lean_agentic` in this scope
+  --> examples/02_verified_calculator.rs:16:5
+   |
+16 | use lean_agentic::term::{Binder, BinderInfo};
+   |     ^^^^^^^^^^^^ use of unresolved module or unlinked crate `lean_agentic`
+   |
+   = help: if you wanted to use a crate named `lean_agentic`, use `cargo add lean_agentic` to add it to your `Cargo.toml`
+
+error[E0432]: unresolved import `lean_agentic`
+  --> examples/02_verified_calculator.rs:14:5
+   |
+14 | use lean_agentic::{Arena, Environment, SymbolTable, TermId};
+   |     ^^^^^^^^^^^^ use of unresolved module or unlinked crate `lean_agentic`
+   |
+   = help: if you wanted to use a crate named `lean_agentic`, use `cargo add lean_agentic` to add it to your `Cargo.toml`
+
+For more information about this error, try `rustc --explain E0433`.
+error[E0432]: unresolved import `lean_agentic`
+  --> examples/03_ai_verified_scraper.rs:16:5
+   |
+16 | use lean_agentic::{Arena, Environment, SymbolTable};
+   |     ^^^^^^^^^^^^ use of unresolved module or unlinked crate `lean_agentic`
+   |
+   = help: if you wanted to use a crate named `lean_agentic`, use `cargo add lean_agentic` to add it to your `Cargo.toml`
+
+warning: unused import: `std::collections::HashMap`
+  --> examples/03_ai_verified_scraper.rs:17:5
+   |
+17 | use std::collections::HashMap;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+error: could not compile `leanr` (example "cost_savings_demo") due to 1 previous error
+Some errors have detailed explanations: E0432, E0433.
+For more information about an error, try `rustc --explain E0432`.
+error: could not compile `leanr` (example "01_hello_world") due to 3 previous errors
+error: could not compile `leanr` (example "02_verified_calculator") due to 3 previous errors
+warning: unused variable: `pattern`
+   --> examples/03_ai_verified_scraper.rs:146:17
+    |
+146 |         for (i, pattern) in self.safety_policy.forbidden_patterns.iter().enumerate() {
+    |                 ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_pattern`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `proof`
+   --> examples/04_self_healing_database.rs:322:12
+    |
+322 |         Ok(proof) => println!("  Write succeeded with proof!\n"),
+    |            ^^^^^ help: if this is intentional, prefix it with an underscore: `_proof`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `proof`
+   --> examples/04_self_healing_database.rs:327:20
+    |
+327 |         Ok((value, proof)) => {
+    |                    ^^^^^ help: if this is intentional, prefix it with an underscore: `_proof`
+
+For more information about this error, try `rustc --explain E0432`.
+warning: `leanr` (example "04_self_healing_database") generated 3 warnings
+error: could not compile `leanr` (example "04_self_healing_database") due to 3 previous errors; 3 warnings emitted
+warning: `leanr` (example "03_ai_verified_scraper") generated 2 warnings
+error: could not compile `leanr` (example "03_ai_verified_scraper") due to 1 previous error; 2 warnings emitted
+warning: unused import: `std::time::Duration`
+ --> tests/integration_test.rs:5:9
+  |
+5 |     use std::time::Duration;
+  |         ^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused imports: `Arena`, `Level`, and `SymbolTable`
+   --> leanr-eval-lite/src/lib.rs:146:24
+    |
+146 |     use lean_agentic::{Arena, SymbolTable, Level};
+    |                        ^^^^^  ^^^^^^^^^^^  ^^^^^
+    |
+    = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+error[E0624]: associated function `new` is private
+  --> leanr-eval-lite/src/cache.rs:85:29
+   |
+85 |         let term1 = TermId::new(1);
+   |                             ^^^ private associated function
+   |
+  ::: lean-agentic/src/term.rs:16:5
+   |
+16 |     pub(crate) fn new(id: u32) -> Self {
+   |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+  --> leanr-eval-lite/src/cache.rs:86:29
+   |
+86 |         let whnf1 = TermId::new(10);
+   |                             ^^^ private associated function
+   |
+  ::: lean-agentic/src/term.rs:16:5
+   |
+16 |     pub(crate) fn new(id: u32) -> Self {
+   |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+  --> leanr-eval-lite/src/cache.rs:87:29
+   |
+87 |         let term2 = TermId::new(2);
+   |                             ^^^ private associated function
+   |
+  ::: lean-agentic/src/term.rs:16:5
+   |
+16 |     pub(crate) fn new(id: u32) -> Self {
+   |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+  --> leanr-eval-lite/src/cache.rs:88:29
+   |
+88 |         let whnf2 = TermId::new(20);
+   |                             ^^^ private associated function
+   |
+  ::: lean-agentic/src/term.rs:16:5
+   |
+16 |     pub(crate) fn new(id: u32) -> Self {
+   |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+   --> leanr-eval-lite/src/cache.rs:102:29
+    |
+102 |         let term3 = TermId::new(3);
+    |                             ^^^ private associated function
+    |
+   ::: lean-agentic/src/term.rs:16:5
+    |
+ 16 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+   --> leanr-eval-lite/src/cache.rs:103:29
+    |
+103 |         let whnf3 = TermId::new(30);
+    |                             ^^^ private associated function
+    |
+   ::: lean-agentic/src/term.rs:16:5
+    |
+ 16 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+   --> leanr-eval-lite/src/cache.rs:113:30
+    |
+113 |         cache.insert(TermId::new(1), TermId::new(10));
+    |                              ^^^ private associated function
+    |
+   ::: lean-agentic/src/term.rs:16:5
+    |
+ 16 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+   --> leanr-eval-lite/src/cache.rs:113:46
+    |
+113 |         cache.insert(TermId::new(1), TermId::new(10));
+    |                                              ^^^ private associated function
+    |
+   ::: lean-agentic/src/term.rs:16:5
+    |
+ 16 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+   --> leanr-eval-lite/src/cache.rs:114:30
+    |
+114 |         cache.insert(TermId::new(2), TermId::new(20));
+    |                              ^^^ private associated function
+    |
+   ::: lean-agentic/src/term.rs:16:5
+    |
+ 16 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+error[E0624]: associated function `new` is private
+   --> leanr-eval-lite/src/cache.rs:114:46
+    |
+114 |         cache.insert(TermId::new(2), TermId::new(20));
+    |                                              ^^^ private associated function
+    |
+   ::: lean-agentic/src/term.rs:16:5
+    |
+ 16 |     pub(crate) fn new(id: u32) -> Self {
+    |     ---------------------------------- private associated function defined here
+
+warning: unused import: `crate::capabilities::Iso`
+   --> runtime/src/orchestration.rs:312:9
+    |
+312 |     use crate::capabilities::Iso;
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `super::*`
+   --> src/agentdb/vector_store.rs:165:9
+    |
+165 |     use super::*;
+    |         ^^^^^^^^
+
+error[E0499]: cannot borrow `arena` as mutable more than once at a time
+   --> leanr-eval-lite/src/normalize.rs:284:38
+    |
+284 |         let nat_sort = arena.mk_sort(arena.mk_level_zero());
+    |                        ----- ------- ^^^^^ second mutable borrow occurs here
+    |                        |     |
+    |                        |     first borrow later used by call
+    |                        first mutable borrow occurs here
+    |
+help: try adding a local storing this argument...
+   --> leanr-eval-lite/src/normalize.rs:284:38
+    |
+284 |         let nat_sort = arena.mk_sort(arena.mk_level_zero());
+    |                                      ^^^^^^^^^^^^^^^^^^^^^
+help: ...and then using that local as the argument to this call
+   --> leanr-eval-lite/src/normalize.rs:284:24
+    |
+284 |         let nat_sort = arena.mk_sort(arena.mk_level_zero());
+    |                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Some errors have detailed explanations: E0499, E0624.
+For more information about an error, try `rustc --explain E0499`.
+warning: `leanr-eval-lite` (lib test) generated 1 warning
+error: could not compile `leanr-eval-lite` (lib test) due to 11 previous errors; 1 warning emitted
+error[E0283]: type annotations needed for `message::Message<Req, _>`
+   --> runtime/src/orchestration.rs:159:13
+    |
+159 |         let request_clone = Message::new(request.payload().clone());
+    |             ^^^^^^^^^^^^^   ------- type must be known at this point
+    |
+    = note: the type must implement `SendCap`
+help: the following types implement trait `SendCap`
+   --> runtime/src/capabilities.rs:69:1
+    |
+ 69 | impl SendCap for Iso {}
+    | ^^^^^^^^^^^^^^^^^^^^ `capabilities::Iso`
+ 70 | impl SendCap for Val {}
+    | ^^^^^^^^^^^^^^^^^^^^ `capabilities::Val`
+ 71 | impl SendCap for Tag {}
+    | ^^^^^^^^^^^^^^^^^^^^ `Tag`
+note: required by a bound in `message::Message`
+   --> runtime/src/message.rs:14:28
+    |
+ 14 | pub struct Message<T, Cap: SendCap = Iso> {
+    |                            ^^^^^^^ required by this bound in `Message`
+help: consider giving `request_clone` an explicit type, where the type for type parameter `Cap` is specified
+    |
+159 |         let request_clone: message::Message<_, Cap> = Message::new(request.payload().clone());
+    |                          ++++++++++++++++++++++++++
+
+error[E0283]: type annotations needed for `message::Message<T, _>`
+   --> runtime/src/orchestration.rs:302:13
+    |
+302 |         let msg_clone = Message::new(msg.payload().clone());
+    |             ^^^^^^^^^   ------- type must be known at this point
+    |
+    = note: the type must implement `SendCap`
+help: the following types implement trait `SendCap`
+   --> runtime/src/capabilities.rs:69:1
+    |
+ 69 | impl SendCap for Iso {}
+    | ^^^^^^^^^^^^^^^^^^^^ `capabilities::Iso`
+ 70 | impl SendCap for Val {}
+    | ^^^^^^^^^^^^^^^^^^^^ `capabilities::Val`
+ 71 | impl SendCap for Tag {}
+    | ^^^^^^^^^^^^^^^^^^^^ `Tag`
+note: required by a bound in `message::Message`
+   --> runtime/src/message.rs:14:28
+    |
+ 14 | pub struct Message<T, Cap: SendCap = Iso> {
+    |                            ^^^^^^^ required by this bound in `Message`
+help: consider giving `msg_clone` an explicit type, where the type for type parameter `Cap` is specified
+    |
+302 |         let msg_clone: message::Message<_, Cap> = Message::new(msg.payload().clone());
+    |                      ++++++++++++++++++++++++++
+
+error[E0283]: type annotations needed
+   --> runtime/src/mailbox.rs:279:38
+    |
+279 |             let result = sender.send(Message::new(i)).await;
+    |                                 ---- ^^^^^^^^^^^^ cannot infer type of the type parameter `Cap` declared on the struct `Message`
+    |                                 |
+    |                                 required by a bound introduced by this call
+    |
+    = note: the type must implement `SendCap`
+help: the following types implement trait `SendCap`
+   --> runtime/src/capabilities.rs:69:1
+    |
+ 69 | impl SendCap for Iso {}
+    | ^^^^^^^^^^^^^^^^^^^^ `capabilities::Iso`
+ 70 | impl SendCap for Val {}
+    | ^^^^^^^^^^^^^^^^^^^^ `capabilities::Val`
+ 71 | impl SendCap for Tag {}
+    | ^^^^^^^^^^^^^^^^^^^^ `Tag`
+note: required by a bound in `MailboxSender::<T>::send`
+   --> runtime/src/mailbox.rs:168:28
+    |
+164 | impl<T: Send> MailboxSender<T> {
+...
+168 |     pub async fn send<Cap: SendCap>(&self, msg: Message<T, Cap>) -> Result<(), RuntimeError> {
+    |                            ^^^^^^^ required by this bound in `MailboxSender::<T>::send`
+help: consider specifying the generic arguments
+    |
+279 |             let result = sender.send(Message::<i32, Cap>::new(i)).await;
+    |                                             ++++++++++++
+
+error[E0283]: type annotations needed
+   --> runtime/src/mailbox.rs:297:14
+    |
+297 |             .send(Message::new("test".to_string()))
+    |              ^^^^ -------------------------------- type must be known at this point
+    |              |
+    |              cannot infer type of the type parameter `Cap` declared on the method `send`
+    |
+    = note: the type must implement `SendCap`
+help: the following types implement trait `SendCap`
+   --> runtime/src/capabilities.rs:69:1
+    |
+ 69 | impl SendCap for Iso {}
+    | ^^^^^^^^^^^^^^^^^^^^ `capabilities::Iso`
+ 70 | impl SendCap for Val {}
+    | ^^^^^^^^^^^^^^^^^^^^ `capabilities::Val`
+ 71 | impl SendCap for Tag {}
+    | ^^^^^^^^^^^^^^^^^^^^ `Tag`
+note: required by a bound in `MailboxSender::<T>::send`
+   --> runtime/src/mailbox.rs:168:28
+    |
+164 | impl<T: Send> MailboxSender<T> {
+...
+168 |     pub async fn send<Cap: SendCap>(&self, msg: Message<T, Cap>) -> Result<(), RuntimeError> {
+    |                            ^^^^^^^ required by this bound in `MailboxSender::<T>::send`
+help: consider specifying a concrete type for the type parameter `Cap`
+    |
+297 |             .send::</* Type */>(Message::new("test".to_string()))
+    |                  ++++++++++++++
+
+error[E0283]: type annotations needed
+   --> runtime/src/orchestration.rs:330:37
+    |
+330 |         let result = signal(&agent, Message::new("test".to_string())).await;
+    |                      ------         ^^^^^^^^^^^^ cannot infer type of the type parameter `Cap` declared on the struct `Message`
+    |                      |
+    |                      required by a bound introduced by this call
+    |
+    = note: the type must implement `SendCap`
+help: the following types implement trait `SendCap`
+   --> runtime/src/capabilities.rs:69:1
+    |
+ 69 | impl SendCap for Iso {}
+    | ^^^^^^^^^^^^^^^^^^^^ `capabilities::Iso`
+ 70 | impl SendCap for Val {}
+    | ^^^^^^^^^^^^^^^^^^^^ `capabilities::Val`
+ 71 | impl SendCap for Tag {}
+    | ^^^^^^^^^^^^^^^^^^^^ `Tag`
+note: required by a bound in `orchestration::signal`
+   --> runtime/src/orchestration.rs:72:35
+    |
+ 72 | pub async fn signal<T: Send, Cap: SendCap>(
+    |                                   ^^^^^^^ required by this bound in `signal`
+help: consider specifying the generic arguments
+    |
+330 |         let result = signal(&agent, Message::<String, Cap>::new("test".to_string())).await;
+    |                                            +++++++++++++++
+
+warning: `runtime` (lib test) generated 8 warnings (7 duplicates)
+error: could not compile `runtime` (lib test) due to 8 previous errors; 8 warnings emitted
+warning: unused variable: `config`
+   --> src/agentdb/mod.rs:273:13
+    |
+273 |         let config = AgentDbConfig::default();
+    |             ^^^^^^ help: if this is intentional, prefix it with an underscore: `_config`
+
+warning: `leanr-theorems` (example "church_rosser_demo") generated 2 warnings (run `cargo fix --example "church_rosser_demo" -p leanr-theorems` to apply 2 suggestions)
+warning: `leanr-theorems` (example "hashcons_confluence_proof") generated 1 warning (run `cargo fix --example "hashcons_confluence_proof" -p leanr-theorems` to apply 1 suggestion)
+warning: `leanr` (test "integration_test") generated 1 warning (run `cargo fix --test "integration_test" -p leanr` to apply 1 suggestion)
+warning: `leanr` (lib test) generated 18 warnings (16 duplicates) (run `cargo fix --lib -p leanr --tests` to apply 2 suggestions)
+warning: unused dependency `leanr-eval-lite`
+ --> leanr-theorems/Cargo.toml:8:1
+  |
+8 | leanr-eval-lite = { path = "../leanr-eval-lite" }
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `leanr-eval-lite`
+warning: unused dependency `serde_json`
+  --> leanr-theorems/Cargo.toml:12:1
+   |
+12 | serde_json = { workspace = true }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `serde_json`
+warning: unused dependency `wasm-bindgen`
+  --> leanr-theorems/Cargo.toml:10:1
+   |
+10 | wasm-bindgen = { workspace = true }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `wasm-bindgen`
+warning: `leanr-theorems` (manifest) generated 3 warnings
+warning: unused dependency `serde-wasm-bindgen`
+  --> leanr-wasm/Cargo.toml:21:1
+   |
+21 | serde-wasm-bindgen = "0.6"
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `serde-wasm-bindgen`
+warning: `leanr-wasm` (manifest) generated 1 warning
+
+real	0m57.248s
+user	6m2.551s
+sys	0m20.097s

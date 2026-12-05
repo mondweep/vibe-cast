@@ -1,0 +1,3 @@
+/home/assess/assess/probes/SleanMustFail.lean:5:48: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 30) (tableFn 2 [0, 1]) (fun x => 0) 1 = true
+is false

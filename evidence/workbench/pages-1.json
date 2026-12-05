@@ -1,0 +1,20 @@
+{
+ "url": "https://rvm-agent-workbench.ruv.workers.dev/",
+ "wisp": null,
+ "requests": {
+  "https://rvm-agent-workbench.ruv.workers.dev": 46,
+  "blob://": 1
+ },
+ "websockets": [],
+ "commands": [],
+ "boot": [
+  {
+   "page": 0,
+   "state": "Ready",
+   "ms": 1113,
+   "browserRssBytes": 723656704
+  }
+ ],
+ "errors": [],
+ "browserRssBytesEnd": 723668992
+}

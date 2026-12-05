@@ -1,0 +1,14 @@
+[2026/12/05 - 12:59:01] INFO     running wisp-server-python v0.11.0 (async)
+[2026/12/05 - 12:59:01] INFO     running on CPython 3.12.3
+[2026/12/05 - 12:59:01] INFO     listening on 127.0.0.1:6001
+[2026/12/05 - 12:59:01] INFO     running using 22 threads
+[2026/12/05 - 12:59:09] INFO     (b8e27ecf) incoming connection on / from 127.0.0.1 (origin: https://rvm-agent-workbench.ruv.workers.dev)
+[2026/12/05 - 12:59:09] DEBUG    (b8e27ecf) Creating a new stream to example.com:443
+[2026/12/05 - 12:59:11] DEBUG    (b8e27ecf) Creating a new stream to api.anthropic.com:443
+[2026/12/05 - 12:59:13] DEBUG    (b8e27ecf) Creating a new stream to chatgpt.com:443
+[2026/12/05 - 12:59:17] DEBUG    (b8e27ecf) Creating a new stream to api.anthropic.com:443
+[2026/12/05 - 13:05:31] INFO     (8998c31e) incoming connection on / from 127.0.0.1 (origin: https://rvm-agent-workbench.ruv.workers.dev)
+[2026/12/05 - 13:05:31] DEBUG    (8998c31e) Creating a new stream to example.com:443
+[2026/12/05 - 13:05:33] DEBUG    (8998c31e) Creating a new stream to api.anthropic.com:443
+[2026/12/05 - 13:05:35] DEBUG    (8998c31e) Creating a new stream to chatgpt.com:443
+[2026/12/05 - 13:05:39] DEBUG    (8998c31e) Creating a new stream to api.anthropic.com:443

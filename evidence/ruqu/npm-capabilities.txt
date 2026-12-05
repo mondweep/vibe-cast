@@ -1,0 +1,6 @@
+ruqu — quantum capabilities (pure-Rust → WebAssembly)
+  max qubits        25
+  state @ max       ~536.9 MB
+  gates             h x y z s t rx ry rz cnot cz swap rzz measure reset barrier
+  algorithms        simulate · grover · qaoa
+  commands          init · doctor · capabilities · simulate · grover · qaoa · observer-lab · magic-factory · research · research-memory · version

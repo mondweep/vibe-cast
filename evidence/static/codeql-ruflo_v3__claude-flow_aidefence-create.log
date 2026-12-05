@@ -1,0 +1,295 @@
+WARNING: This CodeQL Distribution is installed in '/home/assess', which is the home directory. This could cause performance issues. Consider moving to a new location outside of the root, downloads or desktop directory. Alternatively, set the 'CODEQL_ALLOW_INSTALLATION_ANYWHERE' environment variable to 'true' to avoid seeing this message again.
+[2026-12-05 12:32:14] [build-stdout] Single-threaded extraction.
+[2026-12-05 12:32:14] [build-stdout] package.json: Main file set to src/index.ts
+[2026-12-05 12:32:14] [build-stdout] Found Node.js at: node
+[2026-12-05 12:32:14] [build-stdout] Found Node.js version: v24.23.0
+[2026-12-05 12:32:14] [build-stdout] Memory for TypeScript process: 2000 MB, and 400 MB reserve
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/data/core.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/data/core.ts (180 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/data/encoded-instruction.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/data/encoded-instruction.ts (17 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/data/exfil-url.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/data/exfil-url.ts (26 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/data/index.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/data/index.ts (6 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/data/instruction-override-i18n.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/data/instruction-override-i18n.ts (22 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/data/slack-markup-forgery.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/data/slack-markup-forgery.ts (41 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/data/tool-invocation.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/data/tool-invocation.ts (38 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/adapter.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/adapter.ts (21 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/decoders.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/decoders.ts (49 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/engine.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/engine.ts (57 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/index.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/index.ts (5 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/normalize.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/normalize.ts (43 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/pattern-loader.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/packs/pattern-loader.ts (22 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/entities/index.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/entities/index.ts (1 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/entities/threat.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/entities/threat.ts (11 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/index.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/index.ts (1 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/threat-detection-service.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/threat-detection-service.ts (84 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/threat-learning-service.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/domain/services/threat-learning-service.ts (50 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/infrastructure/agentdb-vector-store.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/infrastructure/agentdb-vector-store.ts (58 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/__tests__/adr-118-wider-detection.test.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/__tests__/adr-118-wider-detection.test.ts (12 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/__tests__/agentdb-vector-store.test.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/__tests__/agentdb-vector-store.test.ts (40 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/__tests__/aimds-packs-timing.test.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/__tests__/aimds-packs-timing.test.ts (14 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/__tests__/aimds-packs.test.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/__tests__/aimds-packs.test.ts (38 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/__tests__/core005-compact-boundary.test.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/__tests__/core005-compact-boundary.test.ts (20 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/__tests__/threat-detection.test.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/__tests__/threat-detection.test.ts (46 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/index.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/src/index.ts (39 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/vitest.config.ts
+[2026-12-05 12:32:15] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/vitest.config.ts (2 ms)
+[2026-12-05 12:32:15] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/agents/architect.yaml
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/agents/architect.yaml (15 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/agents/coder.yaml
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/agents/coder.yaml (1 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/agents/reviewer.yaml
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/agents/reviewer.yaml (1 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/agents/security-architect.yaml
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/agents/security-architect.yaml (1 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/agents/tester.yaml
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/agents/tester.yaml (1 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/package.json
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/package.json (3 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/tsconfig.json
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/assess/src/ruflo/v3/@claude-flow/aidefence/tsconfig.json (0 ms)
+[2026-12-05 12:32:16] [build-stderr] No externs trap cache found
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/es/es2017.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/es/es2017.js (10 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/es/es3.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/es/es3.js (150 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/es/proxy.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/es/proxy.js (2 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/es/es5.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/es/es5.js (12 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/es/es6.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/es/es6.js (78 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/es/intl.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/es/intl.js (13 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/es/es6_collections.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/es/es6_collections.js (10 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/es/es2016.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/es/es2016.js (1 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/crypto.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/crypto.js (77 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/repl.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/repl.js (8 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/events.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/events.js (8 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/https.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/https.js (13 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/dgram.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/dgram.js (12 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/url.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/url.js (6 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/zlib.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/zlib.js (28 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/cluster.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/cluster.js (65 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/constants.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/constants.js (96 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/readline.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/readline.js (14 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/path.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/path.js (20 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/fs.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/fs.js (108 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/dns.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/dns.js (18 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/vm.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/vm.js (11 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/sys.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/sys.js (1 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/string_decoder.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/string_decoder.js (3 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/globals.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/globals.js (112 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/module.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/module.js (5 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/timers.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/timers.js (6 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/punycode.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/punycode.js (5 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/console.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/console.js (1 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/querystring.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/querystring.js (7 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/http.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/http.js (35 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/os.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/os.js (15 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/assert_legacy.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/assert_legacy.js (1 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/tty.js
+[2026-12-05 12:32:16] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/tty.js (6 ms)
+[2026-12-05 12:32:16] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/net.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/net.js (28 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/buffer.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/buffer.js (8 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/assert.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/assert.js (9 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/v8.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/v8.js (4 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/process.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/process.js (1 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/child_process.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/child_process.js (50 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/domain.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/domain.js (6 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/stream.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/stream.js (49 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/util.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/util.js (16 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/tls.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/nodejs/tls.js (31 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/lib/should.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/lib/should.js (13 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/lib/jquery-3.2.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/lib/jquery-3.2.js (125 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/lib/vows.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/lib/vows.js (15 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/lib/bdd.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/lib/bdd.js (4 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/vm/rhino.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/vm/rhino.js (4 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/vm/spidermonkey.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/vm/spidermonkey.js (1 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/vm/jsshell.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/vm/jsshell.js (30 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/vm/v8.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/vm/v8.js (5 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_dom2.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_dom2.js (92 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_dom1.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_dom1.js (42 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/webstorage.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/webstorage.js (7 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/gecko_ext.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/gecko_ext.js (1 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_dom4.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_dom4.js (1 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_screen_orientation.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_screen_orientation.js (2 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_batterystatus.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_batterystatus.js (2 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_midi.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_midi.js (10 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/ie_event.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/ie_event.js (12 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/url.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/url.js (6 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_rtc.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_rtc.js (93 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_anim_timing.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_anim_timing.js (4 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_pointer_events.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_pointer_events.js (4 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/html5.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/html5.js (185 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/mediasource.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/mediasource.js (8 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/webkit_css.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/webkit_css.js (61 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/webkit_notifications.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/webkit_notifications.js (9 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_requestidlecallback.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_requestidlecallback.js (2 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_indexeddb.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_indexeddb.js (29 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_encoding.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_encoding.js (2 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/whatwg_encoding.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/whatwg_encoding.js (2 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_elementtraversal.js
+[2026-12-05 12:32:17] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_elementtraversal.js (2 ms)
+[2026-12-05 12:32:17] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/webgl.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/webgl.js (129 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/fileapi.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/fileapi.js (36 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_xml.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_xml.js (15 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_device_sensor_event.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_device_sensor_event.js (4 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_css.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_css.js (76 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_dom3.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_dom3.js (28 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_selectors.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_selectors.js (4 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_event.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_event.js (20 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/window.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/window.js (4 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/ie_css.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/ie_css.js (9 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_event3.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_event3.js (2 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/webkit_event.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/webkit_event.js (1 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/chrome.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/chrome.js (21 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_serviceworker.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_serviceworker.js (23 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/gecko_css.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/gecko_css.js (10 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/webkit_dom.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/webkit_dom.js (13 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_navigation_timing.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_navigation_timing.js (11 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/gecko_dom.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/gecko_dom.js (30 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/iphone.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/iphone.js (5 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/intl.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/intl.js (8 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_touch_event.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_touch_event.js (7 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/webkit_usercontent.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/webkit_usercontent.js (1 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/streamsapi.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/streamsapi.js (17 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/fetchapi.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/fetchapi.js (17 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_gamepad.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_gamepad.js (2 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_css3d.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_css3d.js (6 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_permissions.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_permissions.js (3 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_range.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_range.js (8 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/page_visibility.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/page_visibility.js (0 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/flash.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/flash.js (8 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/gecko_event.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/gecko_event.js (4 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_geolocation.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_geolocation.js (4 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/ie_dom.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/ie_dom.js (42 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/ie_vml.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/ie_vml.js (1 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/gecko_xml.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/gecko_xml.js (1 ms)
+[2026-12-05 12:32:18] [build-stdout] Extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_webcrypto.js
+[2026-12-05 12:32:18] [build-stdout] Done extracting /home/assess/codeql/javascript/tools/data/externs/web/w3c_webcrypto.js (13 ms)

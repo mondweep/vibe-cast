@@ -1,0 +1,53 @@
+✔ [2/23] Built Lean4CheckerTests.PrivateConflictB (86ms)
+✔ [3/23] Built Lean4CheckerTests.PrivateConflictA (79ms)
+✔ [4/23] Built Lean4CheckerTests.PrivateConflictB2 (82ms)
+✔ [5/23] Built Lean4CheckerTests.PrivateConflictA2 (81ms)
+✔ [6/23] Built Lean4Checker (269ms)
+✔ [7/23] Built Lean4CheckerTests (274ms)
+✔ [8/23] Built Lean4CheckerTests.PrivateConflictC (85ms)
+✔ [9/23] Built Lean4Checker.Lean (552ms)
+✔ [10/23] Built Lean4CheckerTests.TestDriver (522ms)
+✖ [11/23] Building Lean4CheckerTests.AddFalse (697ms)
+trace: .> LEAN_PATH=/home/assess/assess/tools/lean4checker/.lake/build/lib/lean /home/assess/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/assess/assess/tools/lean4checker/Lean4CheckerTests/AddFalse.lean -o /home/assess/assess/tools/lean4checker/.lake/build/lib/lean/Lean4CheckerTests/AddFalse.olean -i /home/assess/assess/tools/lean4checker/.lake/build/lib/lean/Lean4CheckerTests/AddFalse.ilean -c /home/assess/assess/tools/lean4checker/.lake/build/ir/Lean4CheckerTests/AddFalse.c --setup /home/assess/assess/tools/lean4checker/.lake/build/ir/Lean4CheckerTests/AddFalse.setup.json --json
+error: Lean4CheckerTests/AddFalse.lean:7:61: Application type mismatch: The argument
+  none
+has type
+  Option ?m.12
+but is expected to have type
+  Declaration
+in the application
+  @Environment.addDeclCore env 0 decl none
+error: Lean4CheckerTests/AddFalse.lean:7:8: Type mismatch
+  Except.ok env
+has type
+  Except ?m.15 ?m.14
+but is expected to have type
+  Option IO.CancelToken → Except Kernel.Exception Environment
+error: Lean4CheckerTests/AddFalse.lean:6:16: Unknown constant `USize.thmDecl`
+
+Note: Inferred this name from the expected resulting type of `.thmDecl`:
+  USize
+✔ [12/23] Built Lean4Checker.Lean:c.o (173ms)
+✖ [13/23] Building Lean4Checker.Replay (1.0s)
+trace: .> LEAN_PATH=/home/assess/assess/tools/lean4checker/.lake/build/lib/lean /home/assess/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/assess/assess/tools/lean4checker/Lean4Checker/Replay.lean -o /home/assess/assess/tools/lean4checker/.lake/build/lib/lean/Lean4Checker/Replay.olean -i /home/assess/assess/tools/lean4checker/.lake/build/lib/lean/Lean4Checker/Replay.ilean -c /home/assess/assess/tools/lean4checker/.lake/build/ir/Lean4Checker/Replay.c --setup /home/assess/assess/tools/lean4checker/.lake/build/ir/Lean4Checker/Replay.setup.json --json
+error: Lean4Checker/Replay.lean:65:34: Application type mismatch: The argument
+  d
+has type
+  Declaration
+but is expected to have type
+  USize
+in the application
+  __do_lift✝.env.addDeclCore 0 d
+error: Lean4Checker/Replay.lean:66:4: Type mismatch
+  Except.ok env
+has type
+  Except ?m.11 ?m.10
+but is expected to have type
+  Declaration → Except Kernel.Exception Kernel.Environment
+✔ [20/23] Built Lean4CheckerTests.OpenPrivate (1.2s)
+✔ [21/23] Built Lean4CheckerTests.AddFalseConstructor (1.0s)
+✔ [22/23] Built Lean4CheckerTests.ReplaceAxiom (1.3s)
+Some required targets logged failures:
+- Lean4CheckerTests.AddFalse
+- Lean4Checker.Replay
+error: build failed

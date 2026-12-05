@@ -1,0 +1,15 @@
+LA-03 add_decl(False : Sort0 := Sort0) -> Ok(())
+LA-03 check_declaration on the same decl -> Err("Conversion check failed: TermId(0) ≠ TermId(1)")
+LA-03 add_decl(axiom bogus : Π(A:Sort0).A) -> Ok(())
+LA-11 check λ(A:Sort0).A : Π(A:Sort0).Sort0: accepted=true, 450.7 ns per check (fresh checker each time, 200000 iters)
+LA-11 check (λ(A:Sort1).λ(x:A).x) Sort0 : Π(A:Sort0).A  [False]: accepted=true, 1605.3 ns per check (fresh checker each time, 200000 iters)
+LA-04 depth     1 (3 nodes): same TermId=true, id-compare 1.43 ns, structural 22.5 ns, ratio 16x  [200000]
+LA-04 depth     4 (9 nodes): same TermId=true, id-compare 1.20 ns, structural 73.1 ns, ratio 61x  [200000]
+LA-04 depth    16 (33 nodes): same TermId=true, id-compare 1.38 ns, structural 283.8 ns, ratio 205x  [200000]
+LA-04 depth    64 (129 nodes): same TermId=true, id-compare 1.46 ns, structural 1652.4 ns, ratio 1131x  [200000]
+LA-04 depth   256 (513 nodes): same TermId=true, id-compare 1.37 ns, structural 7393.8 ns, ratio 5384x  [200000]
+LA-04 depth  1024 (2049 nodes): same TermId=true, id-compare 1.38 ns, structural 30778.5 ns, ratio 22247x  [200000]
+LA-05 collision after 442 interns: Var(v328) and Var(v442) both got TermId 11440; get(11440) now returns Some(Var("v442")) — Var(v328) is no longer retrievable
+LA-05 64-bit DefaultHasher: 50% collision probability after ~5.06e9 distinct terms (birthday bound 1.1774*2^32)
+LA-06 ill-typed 'proof' of 1 = 2: VerificationResult { mathematically_valid: true, cryptographically_valid: true, agent_id: "attacker", timestamp: 1796474024, trusted: true }
+LA-07 quorum on the same bogus proof: reached=true validator_signatures=5 verify=true

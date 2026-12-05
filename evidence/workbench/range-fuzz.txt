@@ -1,0 +1,7 @@
+Range bytes=0- -> 206 8194
+Range bytes=-1 -> 206 1
+Range bytes=999999999999- -> 416 0
+Range bytes=5-1 -> 416 0
+Range bytes=0-1,2-3 -> 416 0
+Range bytes=abc -> 416 0
+Range bytes=0-18446744073709551616 -> 206 8194

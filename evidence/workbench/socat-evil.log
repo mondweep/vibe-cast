@@ -1,0 +1,48 @@
+2026/12/05 13:13:44 socat[2204520] N listening on AF=10 [0000:0000:0000:0000:0000:0000:0000:0000]:6443
+2026/12/05 13:14:00 socat[2204520] N accepting connection from AF=10 [0000:0000:0000:0000:0000:ffff:7f00:0001]:54398 on AF=10 [0000:0000:0000:0000:0000:ffff:7f00:0001]:6443
+2026/12/05 13:14:00 socat[2204520] N forked off child process 2204903
+2026/12/05 13:14:00 socat[2204520] N listening on AF=10 [0000:0000:0000:0000:0000:0000:0000:0000]:6443
+2026/12/05 13:14:00 socat[2204903] N no peer certificate and no check
+2026/12/05 13:14:00 socat[2204903] N SSL proto version used: TLSv1.3
+2026/12/05 13:14:00 socat[2204903] N SSL connection using TLS_AES_128_GCM_SHA256
+2026/12/05 13:14:00 socat[2204903] N SSL connection compression "none"
+2026/12/05 13:14:00 socat[2204903] N SSL connection expansion "none"
+2026/12/05 13:14:00 socat[2204903] N opening connection to AF=2 127.0.0.1:6001
+2026/12/05 13:14:00 socat[2204903] N successfully connected from local address AF=2 127.0.0.1:59720
+2026/12/05 13:14:00 socat[2204903] N starting data transfer loop with FDs [7,7] and [6,6]
+2026/12/05 13:14:00 socat[2204903] N write(6, 0x563ce839b000, 487) completed
+2026/12/05 13:14:00 socat[2204903] N write(6, 0x563ce839b000, 25) completed
+2026/12/05 13:14:00 socat[2204903] N write(6, 0x563ce839b000, 1584) completed
+2026/12/05 13:14:00 socat[2204903] N write(6, 0x563ce839b000, 91) completed
+2026/12/05 13:14:00 socat[2204903] N write(6, 0x563ce839b000, 136) completed
+2026/12/05 13:14:00 socat[2204903] N write(6, 0x563ce839b000, 42) completed
+2026/12/05 13:14:00 socat[2204903] N write(6, 0x563ce839b000, 83) completed
+2026/12/05 13:14:01 socat[2204903] N write(6, 0x563ce839b000, 31) completed
+2026/12/05 13:14:01 socat[2204903] N write(6, 0x563ce839b000, 1590) completed
+2026/12/05 13:14:02 socat[2204903] N write(6, 0x563ce839b000, 18) completed
+2026/12/05 13:14:02 socat[2204903] N write(6, 0x563ce839b000, 12) completed
+2026/12/05 13:14:03 socat[2204903] N write(6, 0x563ce839b000, 25) completed
+2026/12/05 13:14:03 socat[2204903] N write(6, 0x563ce839b000, 1584) completed
+2026/12/05 13:14:04 socat[2204903] N write(6, 0x563ce839b000, 18) completed
+2026/12/05 13:14:04 socat[2204903] N write(6, 0x563ce839b000, 12) completed
+2026/12/05 13:14:07 socat[2204903] N write(6, 0x563ce839b000, 31) completed
+2026/12/05 13:14:07 socat[2204903] N write(6, 0x563ce839b000, 388) completed
+2026/12/05 13:14:10 socat[2204903] N write(6, 0x563ce839b000, 32) completed
+2026/12/05 13:14:10 socat[2204903] N write(6, 0x563ce839b000, 389) completed
+2026/12/05 13:14:20 socat[2204903] N write(6, 0x563ce839b000, 10) completed
+2026/12/05 13:14:34 socat[2204903] N write(6, 0x563ce839b000, 31) completed
+2026/12/05 13:14:34 socat[2204903] N write(6, 0x563ce839b000, 1590) completed
+2026/12/05 13:14:40 socat[2204903] N write(6, 0x563ce839b000, 10) completed
+2026/12/05 13:14:51 socat[2204903] N write(6, 0x563ce839b000, 29) completed
+2026/12/05 13:14:51 socat[2204903] N write(6, 0x563ce839b000, 149) completed
+2026/12/05 13:14:53 socat[2204903] N write(6, 0x563ce839b000, 23) completed
+2026/12/05 13:14:53 socat[2204903] N write(6, 0x563ce839b000, 89) completed
+2026/12/05 13:14:56 socat[2204903] N write(6, 0x563ce839b000, 8) completed
+2026/12/05 13:14:56 socat[2204903] N socket 1 (fd 7) is at EOF
+2026/12/05 13:14:56 socat[2204903] E SSL_write(): error:0A000126:SSL routines::unexpected eof while reading
+2026/12/05 13:14:56 socat[2204903] N exit(1)
+2026/12/05 13:14:56 socat[2204520] N childdied(): handling signal 17
+2026/12/05 13:14:56 socat[2204520] N socat_signal(): handling signal 15
+2026/12/05 13:14:56 socat[2204520] W exiting on signal 15
+2026/12/05 13:14:56 socat[2204520] N socat_signal(): finishing signal 15
+2026/12/05 13:14:56 socat[2204520] N exit(143)

@@ -1,0 +1,74 @@
+{
+ "url": "https://rvm-agent-workbench.ruv.workers.dev/",
+ "wisp": null,
+ "requests": {
+  "https://rvm-agent-workbench.ruv.workers.dev": 424,
+  "blob://": 10
+ },
+ "websockets": [],
+ "commands": [],
+ "boot": [
+  {
+   "page": 0,
+   "state": "Ready",
+   "ms": 977,
+   "browserRssBytes": 727179264
+  },
+  {
+   "page": 1,
+   "state": "Ready",
+   "ms": 874,
+   "browserRssBytes": 1061388288
+  },
+  {
+   "page": 2,
+   "state": "Ready",
+   "ms": 828,
+   "browserRssBytes": 1395089408
+  },
+  {
+   "page": 3,
+   "state": "Ready",
+   "ms": 833,
+   "browserRssBytes": 1730207744
+  },
+  {
+   "page": 4,
+   "state": "Ready",
+   "ms": 856,
+   "browserRssBytes": 2062487552
+  },
+  {
+   "page": 5,
+   "state": "Ready",
+   "ms": 886,
+   "browserRssBytes": 2389676032
+  },
+  {
+   "page": 6,
+   "state": "Ready",
+   "ms": 854,
+   "browserRssBytes": 2714914816
+  },
+  {
+   "page": 7,
+   "state": "Ready",
+   "ms": 903,
+   "browserRssBytes": 3038965760
+  },
+  {
+   "page": 8,
+   "state": "Ready",
+   "ms": 862,
+   "browserRssBytes": 3364601856
+  },
+  {
+   "page": 9,
+   "state": "Ready",
+   "ms": 836,
+   "browserRssBytes": 3689771008
+  }
+ ],
+ "errors": [],
+ "browserRssBytesEnd": 3689762816
+}

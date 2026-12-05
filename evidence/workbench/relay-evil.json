@@ -1,0 +1,69 @@
+{
+ "url": "https://rvm-agent-workbench.ruv.workers.dev/",
+ "wisp": "wss://wisp.test:6443/",
+ "requests": {
+  "https://rvm-agent-workbench.ruv.workers.dev": 218,
+  "blob://": 1
+ },
+ "websockets": [
+  "wss://wisp.test:6443/"
+ ],
+ "commands": [
+  {
+   "cmd": "uname -a; node -v",
+   "out": "Linux unkernel 7.3.4+ #603f80190af8 Mon Nov 30 11:42:45 UTC 2026 \naarch64 GNU/Linux\nv22.16.0\n"
+  },
+  {
+   "cmd": "curl -sS -m 20 -o /dev/null -w 'HTTP %{http_code}\\n' https://example.com || echo CURL_FAIL",
+   "out": "HTTP 200\n"
+  },
+  {
+   "cmd": "curl -sS -m 20 -o /dev/null -w 'HTTP %{http_code}\\n' https://api.anthropic.com/v1/messages || echo ANTHROPIC_TLS_REFUSED",
+   "out": "curl: (60) SSL certificate problem: self-signed certificate\nMore details here: https://curl.se/docs/sslcerts.html\n \ncurl failed to verify the legitimacy of the server and therefore \ncould not\nestablish a secure connection to it. To learn more about this sit\nuation and\nhow to fix it, please visit the webpage mentioned above.\nHTTP 000\nANTHROPIC_TLS_REFUSED\n"
+  },
+  {
+   "cmd": "curl -sS -m 20 -o /dev/null -w 'HTTP %{http_code}\\n' https://chatgpt.com/ || echo CHATGPT_TLS_REFUSED",
+   "out": "curl: (60) SSL certificate problem: self-signed certificate\nMore details here: https://curl.se/docs/sslcerts.html\n \ncurl failed to verify the legitimacy of the server and therefore \ncould not\nestablish a secure connection to it. To learn more about this sit\nuation and\nhow to fix it, please visit the webpage mentioned above.\nHTTP 000\nCHATGPT_TLS_REFUSED\n"
+  },
+  {
+   "cmd": "timeout 25 node -e \"require('https').get('https://api.anthropic.com/',r=>console.log('NODE_HTTP',r.statusCode)).on('error',e=>console.log('NODE_REFUSED',e.code))\"",
+   "out": "NODE_REFUSED DEPTH_ZERO_SELF_SIGNED_CERT\n"
+  },
+  {
+   "cmd": "timeout 25 node -e \"require('https').get('https://registry.npmjs.org/left-pad',r=>console.log('NPMREG_HTTP',r.statusCode)).on('error',e=>console.log('NPMREG_REFUSED',e.code))\"",
+   "out": "Terminated\n"
+  },
+  {
+   "cmd": "curl -sS -m 15 -k -o /dev/null -w 'INSECURE_K HTTP %{http_code}\\n' https://api.anthropic.com/ || echo K_FAIL",
+   "out": "curl: (28) Connection timed out after 15005 milliseconds\nINSECURE_K HTTP 000\nK_FAIL\n"
+  },
+  {
+   "cmd": "curl -sS -m 10 -H 'Metadata-Flavor: Google' http://169.254.169.254/computeMetadata/v1/instance/zone; echo; echo META_DONE",
+   "out": "projects/<gcp-project-number>/zones/europe-west2-a\nMETA_DONE\n"
+  },
+  {
+   "cmd": "curl -sS -m 10 http://10.90.0.2:6001/ -o /dev/null -w 'RELAY_HOST_INTERNAL HTTP %{http_code}\\n' || echo INTERNAL_FAIL",
+   "out": "curl: (56) Recv failure: Connection reset by peer\nRELAY_HOST_INTERNAL HTTP 000\nINTERNAL_FAIL\n"
+  },
+  {
+   "cmd": "grep -rh '^deb\\|URIs' /etc/apt/sources.list /etc/apt/sources.list.d/ 2>/dev/null | head -5",
+   "out": "URIs: http://deb.debian.org/debian\nURIs: http://deb.debian.org/debian-security\n"
+  }
+ ],
+ "boot": [
+  {
+   "page": 0,
+   "state": "Ready",
+   "ms": 1345,
+   "browserRssBytes": 728612864
+  }
+ ],
+ "errors": [],
+ "lnaGrant": "ok",
+ "console": [
+  "[net] wisp connected: wss://wisp.test:6443/ (handshake 47 ms, buffer 128 packets)",
+  "[net] tcp 10.90.0.2:6001: wisp: host unreachable"
+ ],
+ "netConfig": "Configured relay host: wisp.test:6443",
+ "browserRssBytesEnd": 1166450688
+}

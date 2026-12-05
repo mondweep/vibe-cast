@@ -1,0 +1,55 @@
+warning: profiles for the non root package will be ignored, specify profiles at the workspace root:
+package:   /home/assess/assess/src/qudag/qudag-wasm/Cargo.toml
+workspace: /home/assess/assess/src/qudag/Cargo.toml
+   Compiling errno v0.3.14
+   Compiling memchr v2.8.3
+   Compiling syn v3.0.5
+   Compiling pqcrypto-mlkem v0.1.1
+   Compiling rand_chacha v0.3.1
+   Compiling rustix v1.1.6
+   Compiling rand v0.8.8
+   Compiling serde_json v1.0.151
+   Compiling tempfile v3.27.0
+   Compiling serde_derive v1.0.229
+   Compiling rusty-fork v0.3.1
+   Compiling proptest v1.11.0
+   Compiling serde v1.0.229
+   Compiling ciborium v0.2.2
+   Compiling tinytemplate v1.2.1
+   Compiling criterion v0.5.1
+   Compiling qudag-crypto v0.6.0 (/home/assess/assess/src/qudag/core/crypto)
+    Finished `test` profile [unoptimized + partial debuginfo] target(s) in 6.93s
+     Running unittests src/lib.rs (target/miri/x86_64-unknown-linux-gnu/debug/build/qudag-crypto/614e78601a6eb8c1/out/qudag_crypto-614e78601a6eb8c1)
+
+running 21 tests
+test hqc::tests::test_ciphertext_serialization ... error: unsupported operation: can't call foreign function `PQCLEAN_HQC256_CLEAN_crypto_kem_keypair` on OS `linux`
+   --> /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pqcrypto-hqc-0.2.2/src/hqc256.rs:126:22
+    |
+126 |             unsafe { ffi::$variant(pk.0.as_mut_ptr(), sk.0.as_mut_ptr()) },
+    |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ unsupported operation occurred here
+...
+135 |     gen_keypair!(PQCLEAN_HQC256_CLEAN_crypto_kem_keypair)
+    |     ----------------------------------------------------- in this macro invocation
+    |
+    = help: this means the program tried to do something Miri does not support; it does not indicate a bug in the program
+    = note: this is on thread `hqc::tests::tes`
+    = note: stack backtrace:
+            0: pqcrypto_hqc::keypair
+                at /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pqcrypto-hqc-0.2.2/src/hqc256.rs:126:22: 126:73
+            1: hqc::Hqc::generate_keypair::<rand_chacha::ChaCha20Rng>
+                at core/crypto/src/hqc.rs:192:32: 192:49
+            2: hqc::tests::test_ciphertext_serialization
+                at core/crypto/src/hqc.rs:633:24: 633:54
+            3: hqc::tests::test_ciphertext_serialization::{closure#0}
+                at core/crypto/src/hqc.rs:630:39: 630:39
+    = note: this error originates in the macro `gen_keypair` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+note: some details are omitted, run with `MIRIFLAGS=-Zmiri-backtrace=full` for a verbose backtrace
+
+error: aborting due to 1 previous error
+
+error: test failed, to rerun pass `-p qudag-crypto --lib`
+
+Caused by:
+  process didn't exit successfully: `/home/assess/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/bin/cargo-miri runner /home/assess/assess/src/qudag/target/miri/x86_64-unknown-linux-gnu/debug/build/qudag-crypto/614e78601a6eb8c1/out/qudag_crypto-614e78601a6eb8c1` (exit status: 1)
+note: test exited abnormally; to see the full output pass --no-capture to the harness.

@@ -1,0 +1,9 @@
+valid event (control, must ACCEPT)       ACCEPTED
+bad signature (flipped bit)              rejected: Invalid signed event
+content changed, old sig                 rejected: Invalid signed event
+id recomputed? no: id changed only       rejected: Invalid signed event
+signed by unauthorised key               rejected: Signer is not locally authorized
+pubkey swapped to allowed key            rejected: Invalid signed event
+replay (same event twice)                ACCEPTED | rejected: Replay rejected
+stale (10 min old)                       rejected: Invalid signed event
+wrong group tag                          rejected: Wrong federation domain or group

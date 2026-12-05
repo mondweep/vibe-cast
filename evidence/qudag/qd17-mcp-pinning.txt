@@ -1,0 +1,14 @@
+/home/assess/assess/src/qudag/README.md:138:npx qudag@latest --help
+/home/assess/assess/src/qudag/README.md:265:    "command": "npx",
+/home/assess/assess/src/qudag/README.md:267:      "qudag-mcp-proxy",
+/home/assess/assess/src/qudag/claude-flow:26:  exec npx claude-flow@latest "$@"
+51:npx ruflo@latest init
+60:`init` adds ruflo's agents, hooks, memory and MCP server to the project, and Claude Code picks them up on its next start. Codex and other MCP clients work too: point them at `npx -y ruflo@latest mcp start`.
+75:| | **Claude Code Plugin** | **CLI install (`npx ruflo init`)** |
+96:**Codex or another MCP client, without project setup.** Configure the **command** `npx` with the **arguments** `["-y", "ruflo@latest", "mcp", "start"]`. To set up a project interactively, run `npx ruflo@latest init wizard`.
+98:**Plain terminal.** The console also runs on its own, without Claude Code: `npx ruflo tui`. Add `--plain` to print one frame for scripts. See the [terminal UI guide](docs/USERGUIDE.md#terminal-ui-optional).
+117:npx ruflo@latest init wizard
+120:# npx ruflo@latest init
+126:> 💡 **Windows users:** the `curl ... | bash` form needs a POSIX shell (Git-Bash, WSL, MSYS). The `npx ruflo@latest init wizard` line works natively in PowerShell and cmd. If you hit an `'bash' is not recognized` error, use the `npx` line instead — both end up running the same init flow.
+132:claude mcp add claude-flow -- npx ruflo@latest mcp start
+139:**Grok Build:** `npx ruflo init --grok` writes the project host surface (`.grok/`, the team bus, and the operator guide) and nothing outside the project; add `--dry-run` to preview. Setup, the `spawn_subagent` contract, the optional status row, and what to re-check when Grok updates: [the Grok operator guide](v3/@claude-flow/cli/templates/grok/docs/README.md).

@@ -1,0 +1,10 @@
+genesis: alice=Ok(rUv(1000)) mallory=Ok(rUv(10))
+1 unsigned alice->mallory 100 (must be rejected): Ok("ACCEPTED")
+2 replay same tx/nonce (must be rejected): Ok("ACCEPTED")
+3 signed by mallory key, sender=alice: verify_signature=Ok(true); apply (must be rejected): Ok("ACCEPTED")
+   signature algorithm label: ML-DSA-87
+4 tampered signature: verify_signature=Ok(false); apply (must be rejected): Ok("ACCEPTED")
+5 unauthorised mint 1,000,000 to mallory (must be rejected): Ok("ACCEPTED")
+final: alice=Ok(rUv(596)) mallory=Ok(rUv(1000410))
+6 node1 applies alice->mallory: true; node2 applies alice->bob (same nonce): true
+   node1 mallory=Ok(rUv(100)) bob=Ok(rUv(0)) | node2 mallory=Ok(rUv(0)) bob=Ok(rUv(100))  (no shared state or conflict detection between nodes)

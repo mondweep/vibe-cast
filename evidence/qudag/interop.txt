@@ -1,0 +1,9 @@
+PASS ML-KEM-768: python encaps -> QuDAG decaps        25/25
+PASS ML-KEM-768: QuDAG encaps -> python decaps        25/25
+PASS ML-KEM-768: tampered ct implicit-rejection equal 25/25
+PASS ML-KEM-768: python keys, QuDAG encaps            25/25
+PASS ML-KEM-768: non-canonical ek rejected            25/25
+PASS ML-DSA-65: QuDAG sign -> python verify           10/10
+PASS ML-DSA-65: tampered signature rejected          10/10
+PASS ML-DSA-65: python sign -> QuDAG verify           10/10
+PASS ML-DSA-65: wrong message rejected                10/10

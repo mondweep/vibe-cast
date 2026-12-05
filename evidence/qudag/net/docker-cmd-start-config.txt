@@ -1,0 +1,6 @@
+error: unexpected argument '--config' found
+
+Usage: qudag start [OPTIONS]
+
+For more information, try '--help'.
+qudag start --config rc=2

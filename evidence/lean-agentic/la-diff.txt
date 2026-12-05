@@ -1,0 +1,16 @@
+unsound_accept: 0
+wrong_type: 58
+    ('(A (L (S 1) (L (V 0) (V 0))) (S 0))', 'LA: (P (S 0) (V 0))', 'REF: (P (S 0) (S 0))')
+    ('(L (S 0) (L (V 0) (V 0)))', 'LA: (P (S 0) (P (V 0) (V 0)))', 'REF: (P (S 0) (P (V 0) (V 1)))')
+    ('(L (S 1) (L (V 0) (V 0)))', 'LA: (P (S 1) (P (V 0) (V 0)))', 'REF: (P (S 1) (P (V 0) (V 1)))')
+    ('(L (S 2) (L (V 0) (V 0)))', 'LA: (P (S 2) (P (V 0) (V 0)))', 'REF: (P (S 2) (P (V 0) (V 1)))')
+    ('(L (S 3) (L (V 0) (V 0)))', 'LA: (P (S 3) (P (V 0) (V 0)))', 'REF: (P (S 3) (P (V 0) (V 1)))')
+incomplete: 189
+    (A (L (S 0) (S 1)) (P (S 0) (V 0)))
+    (A (L (S 0) (V 0)) (P (S 0) (V 0)))
+    (A (L (S 3) (S 1)) (P (S 2) (S 1)))
+    (A (L (S 2) (V 0)) (P (S 1) (V 0)))
+    (A (L (S 1) (S 1)) (P (S 0) (S 0)))
+panics: 0
+{'total': 400000, 'both_reject': 397009, 'agree': 2744, 'la_type_unparsable': 0}
+mutation: {'well_typed_seeds': 1000, 'ill_typed_mutants': 982, 'rejected_by_la': 982} rate 1.0

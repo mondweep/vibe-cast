@@ -1,0 +1,18 @@
+     Locking 1 package to highest compatible version
+   Compiling lean-agentic v0.3.0 (/home/assess/assess/src/lean-agentic/lean-agentic)
+warning: unused variable: `levels`
+   --> /home/assess/assess/src/lean-agentic/lean-agentic/src/typechecker.rs:204:9
+    |
+204 |         levels: &mut LevelArena,
+    |         ^^^^^^ help: if this is intentional, prefix it with an underscore: `_levels`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `lean-agentic` (lib) generated 1 warning (run `cargo fix --lib -p lean-agentic` to apply 1 suggestion)
+   Compiling la-false v0.1.0 (/home/assess/assess/probes/la-false)
+    Finished `release` profile [optimized] target(s) in 0.95s
+     Running `target/release/la-false`
+infer(K) = Ok("Some(Pi(Binder { name: SymbolId(0), ty: TermId(1), implicit: false, info: Default }, TermId(9)))")
+K Sort0 5          : Π(A:Sort0). A  accepted = true
+K Sort0 (ΠP.P)     : Π(A:Sort0). A  accepted = false
+K' Sort1 Sort0     : Π(A:Sort0). A  accepted = true

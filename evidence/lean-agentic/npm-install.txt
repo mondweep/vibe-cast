@@ -1,0 +1,21 @@
+npm warn deprecated prebuild-install@7.1.3: No longer maintained. Please contact the author of the relevant native addon; alternatives are available.
+npm warn deprecated @opentelemetry/sdk-trace-node@2.9.0: Use @opentelemetry/sdk-trace package
+npm warn deprecated prom-client@15.1.3: prom-client has been replaced by @prometheus-io/client
+npm warn deprecated @opentelemetry/propagator-jaeger@2.9.0: Package no longer supported. See https://github.com/open-telemetry/opentelemetry-js/pull/7077
+npm warn deprecated @opentelemetry/sdk-trace-base@2.9.0: Use @opentelemetry/sdk-trace package
+
+added 408 packages, and audited 409 packages in 29s
+
+77 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+npm warn install-scripts 6 packages have install scripts not yet covered by allowScripts:
+npm warn install-scripts   agentdb@3.10.1 (postinstall: node scripts/postinstall.cjs || true)
+npm warn install-scripts   argon2@0.44.0 (install: cross-env ZERO_AR_DATE=1 node-gyp-build)
+npm warn install-scripts   better-sqlite3@12.11.1 (install: prebuild-install || node-gyp rebuild --release)
+npm warn install-scripts   hnswlib-node@3.0.0 (install: node-gyp rebuild)
+npm warn install-scripts   onnxruntime-node@1.30.0 (postinstall: node ./script/install)
+npm warn install-scripts   protobufjs@7.6.6 (postinstall: node scripts/postinstall)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.

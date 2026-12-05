@@ -1,0 +1,7 @@
+[2m2026-12-05T12:29:08.867848Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m943:[0m Registering dark address: testprobe.dark
+Registering dark address: testprobe.dark
+✓ Successfully registered dark address
+  Domain: testprobe.dark
+  Address: 2nV2VYwoP9GJ9AjFu9gVDfB63wsk
+  Registration time: 1796473748
+rc=0

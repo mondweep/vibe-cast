@@ -1,0 +1,10 @@
+local peer id 12D3KooWDCkGMiS8kW8os49n6hAUhf29yd8ri1QvEg5Lb9cDMGSf  connected peers: [PeerId("12D3KooWBnYD4Zm3z8H9HyXRRZ1FeBUcvTRvug5YthXpPSHCu32S"), PeerId("12D3KooWJ6gPSf1fQMCxVC1V47PjGukc9HRuDoDM6QkapHTwWx2m"), PeerId("12D3KooWHjC3Y9nT7StVtQDc6zom1H8DdQiUkuJkerUQAZostr5o"), PeerId("12D3KooWCQgwB1c2xz8sxnGiHPbhXvsbag7RhhdRrkiHdNwgw3T2"), PeerId("12D3KooWQdFrMdJWZbg2rRTpSA6w3C7hGaFyDCaL4S7ZaP7MwFRS")]
+subscribe qudag: Ok(())
+subscribe dag: Ok(())
+subscribe vertices: Ok(())
+subscribe consensus: Ok(())
+subscribe qudag/dag/1.0.0: Ok(())
+subscribe blocks: Ok(())
+subscribe transactions: Ok(())
+publish ok=0 errors={"Publish error: NoPeersSubscribedToTopic": 70}
+events seen in 10s: {"PeerConnected": 7, "PeerDiscovered": 5, "RoutingTableUpdated": 11}

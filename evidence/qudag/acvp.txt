@@ -1,0 +1,6 @@
+ML-KEM-768 decaps: 10 / 10 fails []
+ML-KEM-768 ek check: 10 / 10 fails []
+ML-DSA-65 sigVer qudag          1/1  wrongly_accepted=0 []  wrongly_rejected=0
+ML-DSA-65 sigVer pqclean_clean  15/15  wrongly_accepted=0 []  wrongly_rejected=0
+ML-DSA-65 sigVer pqclean_avx2   15/15  wrongly_accepted=0 []  wrongly_rejected=0
+ML-DSA-65 sigVer dilithium_py   15/15  wrongly_accepted=0 []  wrongly_rejected=0

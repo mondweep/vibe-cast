@@ -1,0 +1,5 @@
+node1: 8 connects, 2 disconnects, 0 gossip msgs, last heartbeat: [2m2026-12-05T12:28:44.898361Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1839:[0m Node heartbeat - DAG: 0 vertices
+node2: 8 connects, 2 disconnects, 0 gossip msgs, last heartbeat: [2m2026-12-05T12:28:47.038215Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1839:[0m Node heartbeat - DAG: 0 vertices
+node3: 10 connects, 2 disconnects, 0 gossip msgs, last heartbeat: [2m2026-12-05T12:28:49.253011Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1839:[0m Node heartbeat - DAG: 0 vertices
+node4: 9 connects, 2 disconnects, 0 gossip msgs, last heartbeat: [2m2026-12-05T12:28:51.301921Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1839:[0m Node heartbeat - DAG: 0 vertices
+node5: 10 connects, 2 disconnects, 0 gossip msgs, last heartbeat: [2m2026-12-05T12:28:53.520332Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m1839:[0m Node heartbeat - DAG: 0 vertices

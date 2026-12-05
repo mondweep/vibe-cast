@@ -1,0 +1,3 @@
+trivial subspace dim (constants+gradients, width<=3) = 4; configs up to n=14
+sum over 256 rules: true nontrivial dimension = 84, library rank = 84, library theorems = 84, rules with laws in library = 66
+rules where library differs from computed space (rule, true_dim, lib_rank, n_lib, n_lib_not_conserved): [] (count 0)

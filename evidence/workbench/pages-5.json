@@ -1,0 +1,44 @@
+{
+ "url": "https://rvm-agent-workbench.ruv.workers.dev/",
+ "wisp": null,
+ "requests": {
+  "https://rvm-agent-workbench.ruv.workers.dev": 214,
+  "blob://": 5
+ },
+ "websockets": [],
+ "commands": [],
+ "boot": [
+  {
+   "page": 0,
+   "state": "Ready",
+   "ms": 942,
+   "browserRssBytes": 726372352
+  },
+  {
+   "page": 1,
+   "state": "Ready",
+   "ms": 870,
+   "browserRssBytes": 1061126144
+  },
+  {
+   "page": 2,
+   "state": "Ready",
+   "ms": 826,
+   "browserRssBytes": 1394208768
+  },
+  {
+   "page": 3,
+   "state": "Ready",
+   "ms": 843,
+   "browserRssBytes": 1729265664
+  },
+  {
+   "page": 4,
+   "state": "Ready",
+   "ms": 839,
+   "browserRssBytes": 2063634432
+  }
+ ],
+ "errors": [],
+ "browserRssBytesEnd": 2063699968
+}

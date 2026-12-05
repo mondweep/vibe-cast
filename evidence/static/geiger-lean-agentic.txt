@@ -1,0 +1,27 @@
+     Removed 179 files, 82.0MiB total
+    Checking lean-agentic v0.3.0 (/home/assess/assess/src/lean-agentic/lean-agentic)
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/lean-agentic/target/debug/deps/lean_agentic-deb5cc1bcf9ea889.d","emit":"dep-info"}
+{"$message_type":"diagnostic","message":"unused variable: `levels`","code":{"code":"unused_variables","explanation":null},"level":"warning","spans":[{"file_name":"lean-agentic/src/typechecker.rs","byte_start":7360,"byte_end":7366,"line_start":204,"line_end":204,"column_start":9,"column_end":15,"is_primary":true,"text":[{"text":"        levels: &mut LevelArena,","highlight_start":9,"highlight_end":15}],"label":null,"suggested_replacement":null,"suggestion_applicability":null,"expansion":null}],"children":[{"message":"`#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default","code":null,"level":"note","spans":[],"children":[],"rendered":null},{"message":"if this is intentional, prefix it with an underscore","code":null,"level":"help","spans":[{"file_name":"lean-agentic/src/typechecker.rs","byte_start":7360,"byte_end":7366,"line_start":204,"line_end":204,"column_start":9,"column_end":15,"is_primary":true,"text":[{"text":"        levels: &mut LevelArena,","highlight_start":9,"highlight_end":15}],"label":null,"suggested_replacement":"_levels","suggestion_applicability":"MachineApplicable","expansion":null}],"children":[],"rendered":null}],"rendered":"\u001b[1m\u001b[33mwarning\u001b[0m\u001b[1m: unused variable: `levels`\u001b[0m\n   \u001b[1m\u001b[94m--> \u001b[0mlean-agentic/src/typechecker.rs:204:9\n    \u001b[1m\u001b[94m|\u001b[0m\n\u001b[1m\u001b[94m204\u001b[0m \u001b[1m\u001b[94m|\u001b[0m         levels: &mut LevelArena,\n    \u001b[1m\u001b[94m|\u001b[0m         \u001b[1m\u001b[33m^^^^^^\u001b[0m \u001b[1m\u001b[33mhelp: if this is intentional, prefix it with an underscore: `_levels`\u001b[0m\n    \u001b[1m\u001b[94m|\u001b[0m\n    \u001b[1m\u001b[94m= \u001b[0m\u001b[1mnote\u001b[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default\n\n"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/lean-agentic/target/debug/deps/liblean_agentic-deb5cc1bcf9ea889.rmeta","emit":"metadata"}
+{"$message_type":"diagnostic","message":"1 warning emitted","code":null,"level":"warning","spans":[],"children":[],"rendered":"\u001b[1m\u001b[33mwarning\u001b[0m\u001b[1m: 1 warning emitted\u001b[0m\n\n"}
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.69s
+Failed to parse file: /home/assess/assess/src/lean-agentic/examples/05_browser_theorem_prover.rs, Syn(Error("cannot parse string into token stream"), "/home/assess/assess/src/lean-agentic/examples/05_browser_theorem_prover.rs") 
+Failed to parse file: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signal-hook-registry-1.4.6/src/lib.rs, Syn(Error("expected `;`"), "/home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signal-hook-registry-1.4.6/src/lib.rs") 
+    Scanning done
+
+Metric output format: x/y=z%
+    x = safe code found in the crate
+    y = total code found in the crate
+    z = percentage of safe ratio as defined by x/y
+
+Symbols:
+    :) = No `unsafe` usage found, declares #![forbid(unsafe_code)]
+    ?  = No `unsafe` usage found, missing #![forbid(unsafe_code)]
+    !  = `unsafe` usage found
+
+Functions  Expressions  Impls  Traits  Methods  Dependency
+
+    0/0=100.00%  1145/1145=100.00%    39/39=100.00%       0/0=100.00%   146/146=100.00%  ?  lean-agentic 0.3.0
+
+    0/0=100.00%  1145/1145=100.00%    39/39=100.00%       0/0=100.00%   146/146=100.00%
+

@@ -1,0 +1,12 @@
+✔ [2/9] Built Slean.Basic (590ms)
+✔ [3/9] Built Slean.World.CellularAutomaton (522ms)
+✔ [4/9] Built Slean.World.Structures (413ms)
+✔ [5/9] Built Slean.Packed (496ms)
+✔ [6/9] Built Slean.Law (604ms)
+✔ [7/9] Built Slean.Library.ElementaryConservation (17s)
+✔ [8/9] Built Slean (300ms)
+Build completed successfully (9 jobs).
+
+real	0m19.202s
+user	0m20.392s
+sys	0m1.237s

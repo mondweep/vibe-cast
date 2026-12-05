@@ -1,0 +1,5 @@
+[2m2026-12-05T12:29:08.935008Z[0m [32m INFO[0m ThreadId(01) [2mtools/cli/src/main.rs[0m[2m:[0m[2m997:[0m Resolving dark address: testprobe.dark
+Resolving dark address: testprobe.dark
+✗ Domain not found: testprobe.dark
+  Use 'qudag address register testprobe.dark' to register it first
+rc=0

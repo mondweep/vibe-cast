@@ -1,0 +1,13 @@
+Starting QuDAG MCP Server
+=========================
+Bind Address: 127.0.0.1:3000
+Transport: "stdio"
+Server Name: QuDAG MCP Server
+Version: 0.6.0
+
+✓ MCP server initialized successfully
+✓ QuDAG tools and resources loaded
+
+✓ Starting MCP server main loop
+  Press Ctrl+C to stop the server
+

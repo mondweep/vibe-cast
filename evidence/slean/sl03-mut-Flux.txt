@@ -1,0 +1,385 @@
+/home/assess/assess/probes/slean/MutFlux.lean:6:144: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 2) (tableFn 2 [1, 0, 0, 0, 0, 2, 1, 1])
+      (tableFn 2 [0, 0, 2, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]) 3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:9:155: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 3) (tableFn 2 [1, 0, 0, 0, 0, 2, 1, 1])
+      (tableFn 2
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1])
+      3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:12:156: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 4) (tableFn 2 [1, 0, 0, 0, 0, -1, 4, 1])
+      (tableFn 2
+        [0, 0, 0, 0, 1, 1, 0, 0, 2, 1, 1, 1, -1, -1, -1, -1, 1, 1, 1, 1, 2, 2, 1, 1, -2, -2, -2, -2, -2, -2, -2, -2])
+      3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:15:144: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 10) (tableFn 2 [1, 0, 0, 0, 0, 2, -2, 1])
+      (tableFn 2 [0, 0, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 4, 4, 4, 4, 1, 1, 2, 2, 1, 1, 2, 2, 5, 4, 4, 4, 4, 4, 4, 4]) 3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:18:96: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 12) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:21:96: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 14) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:24:96: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 15) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:27:144: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 15) (tableFn 2 [1, 0, 0, 0, 0, 0, 0, 1])
+      (tableFn 2 [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]) 3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:30:162: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 16) (tableFn 2 [1, 0, 0, 0, 0, 2, 1, 1])
+      (tableFn 2
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, -1, -1, -1, 0, 0, 0, 1, -2, -2, -2, -2, -1, -1, -2, -2, -2, -2, -2,
+          -2])
+      3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:33:154: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 17) (tableFn 2 [1, 0, 0, 0, 0, 2, 1, 1])
+      (tableFn 2
+        [1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, -1, -1, -1, -1, 0, 0, -1, -1, -1, -1, -1, -1])
+      3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:36:96: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 34) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 1, 1, 2, 2, 2, 2, 1, 1, 1, 2, 1, 1, 1, 1]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:39:97: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 35) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1, -1, 0, 0, 0]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:42:96: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 42) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 1, 1, 1, 2, 2, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:45:144: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 42) (tableFn 2 [1, 0, 0, 0, 0, -1, 0, 1])
+      (tableFn 2 [0, 0, 1, 1, 2, 2, 2, 2, 2, 2, 3, 3, 2, 2, 2, 2, 1, 1, 2, 2, 3, 3, 3, 3, 2, 2, 3, 3, 2, 3, 2, 2]) 3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:48:96: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 43) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:51:100: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 48) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, -2]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:54:97: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 49) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, -1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:57:96: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 51) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 2, 0, 0, 0, 0]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:60:144: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 51) (tableFn 2 [1, 0, 0, 0, 0, 0, 0, 1])
+      (tableFn 2 [0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 0, 0]) 3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:63:145: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 56) (tableFn 2 [1, 0, 0, 0, 0, -1, -2, 1])
+      (tableFn 2 [0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, -1, 0, 0, 0, 2, 2, 2, 2, 1, 1, 1, 1]) 3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:66:96: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 59) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 0, 0, 1, 1, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:69:164: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 63) (tableFn 2 [1, 0, 0, 0, 3, 2, 0, 1])
+      (tableFn 2
+        [0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, -1, 0, 0, 0, 0, -2, -2, -2, -2, -1, -2, -2, -2, -2, -2, -2, -2, -3, -3, -3,
+          -3])
+      3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:72:98: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 68) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 0, 0, 1, 1, 0, 0, 2, 1, 1, 1, 0, 0, -1, -1]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:75:144: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 76) (tableFn 2 [1, 0, 0, 0, 0, -1, -2, 1])
+      (tableFn 2 [0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 2, 2, 1, 1]) 3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:78:157: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 80) (tableFn 2 [1, 0, 0, 0, 0, 2, -2, 1])
+      (tableFn 2
+        [0, -1, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, 0, 0, -1, -1, 0, 0, 0, 0, -2, -2, -2, -2, 0, 0, 0, 0, -1, -1, -2, -2])
+      3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:81:99: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 84) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 0, 0, 1, 1, 0, 0, 0, -1, 1, 1, 0, 0, -1, -1]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:84:96: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 85) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 1, 1, 2, 2, 1, 1, 0, 1, 2, 2, 1, 1, 0, 0]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:87:144: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 85) (tableFn 2 [1, 0, 0, 0, 0, 0, 0, 1])
+      (tableFn 2 [0, 0, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 2, 2, 1, 2, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0]) 3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:90:144: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 98) (tableFn 2 [1, 0, 0, 0, 0, -1, -2, 1])
+      (tableFn 2 [0, 0, 1, 1, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 2, 2, 1, 1, 2, 2, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 1, 1]) 3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:93:98: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 112) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:96:151: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 112) (tableFn 2 [1, 0, 0, 0, 0, -1, 0, 1])
+      (tableFn 2
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, -1, -1, -2, -2])
+      3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:99:97: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 113) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, -1, 0]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:102:96: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 115) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:105:167: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 119) (tableFn 2 [1, 0, 0, 0, 3, 2, 0, 1])
+      (tableFn 2
+        [0, 0, 0, 0, 0, 0, 1, 1, -1, -1, -1, -1, -1, 0, -2, -2, -2, -2, -2, -2, -2, -2, -1, -1, -1, -1, -1, -1, -2, -2,
+          -3, -3])
+      3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:108:144: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 138) (tableFn 2 [1, 0, 0, 0, 0, 2, -2, -2])
+      (tableFn 2 [0, 0, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 4, 4, 4, 4, 1, 0, 2, 2, 1, 1, 2, 2, 4, 4, 4, 4, 6, 6, 6, 6]) 3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:111:97: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 140) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 0, -1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:114:96: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 142) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 0, 0]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:117:98: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 143) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:120:72: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 170) (tableFn 2 [1, 0]) (tableFn 2 [0, 0, 1, 1, 1, 0, 2, 2]) 1 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:123:96: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 170) (tableFn 2 [1, 0, 0, 0]) (tableFn 2 [0, 0, 1, 1, 2, 2, 2, 2, 1, 1, 2, 1, 2, 2, 2, 2]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:126:144: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 170) (tableFn 2 [1, 0, 0, 0, 0, 0, 0, 0])
+      (tableFn 2 [0, 0, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]) 3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:129:152: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 170) (tableFn 2 [0, 0, 1, 0, 0, 0, 0, 0])
+      (tableFn 2
+        [0, 0, 0, 0, -1, -1, 0, 0, -1, -1, -1, -1, 0, 0, 0, 0, 0, 1, 0, 0, -1, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
+      3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:132:98: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 171) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 2, 0, 0, -1, -1]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:135:156: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 171) (tableFn 2 [1, 0, 0, 0, 0, 0, 1, 1])
+      (tableFn 2
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, -1, 0, 0, 1, 0, 0, 0, 0, 0, -1, -1, -1, -1, -2, -2, -2, -2])
+      3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:138:146: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 172) (tableFn 2 [1, 0, 0, 0, 0, 2, 1, 1])
+      (tableFn 2 [0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, -2, -1, 0, 0, 0, 0]) 3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:141:144: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 174) (tableFn 2 [2, 0, 0, 0, 0, -2, 2, -1])
+      (tableFn 2 [0, 0, 2, 2, 4, 4, 4, 4, 2, 2, 5, 5, 2, 2, 5, 5, 2, 2, 4, 4, 6, 6, 6, 6, 2, 2, 3, 4, 3, 3, 6, 6]) 3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:144:154: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 175) (tableFn 2 [1, 0, 0, 0, 0, 2, -2, 1])
+      (tableFn 2
+        [0, 0, 0, 0, 0, 0, 0, 0, 2, 2, -1, -1, 1, 2, -1, -1, 0, 0, 0, 0, -2, -2, -2, -2, 2, 2, 0, 0, 1, 1, -2, -2])
+      3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:147:72: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 184) (tableFn 2 [1, 0]) (tableFn 2 [0, 0, 0, 0, 0, 0, 1, 2]) 1 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:150:148: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 185) (tableFn 2 [2, 0, 0, 0, 0, 1, 2, 2])
+      (tableFn 2 [0, 0, 0, 0, 2, 2, 1, 1, 2, 2, 2, 2, 1, 1, 0, 1, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, -1, -1, -1, -1])
+      3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:153:97: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 187) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 0, 0, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, -1]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:156:166: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 191) (tableFn 2 [1, 0, 0, 0, 3, 2, 0, 1])
+      (tableFn 2
+        [0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, -1, 0, 0, -1, -1, -2, -2, -2, -2, -2, -3, -2, -2, -2, -2, -2, -2, -1, -1,
+          -2, -2])
+      3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:159:96: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 196) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 1, 0, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:162:101: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 200) (tableFn 2 [1, 0, 2, 0]) (tableFn 2 [0, 0, 0, -1, 0, 0, 1, 1, -1, -1, -1, -1, 1, 1, 1, 1]) 2 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:165:145: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 200) (tableFn 2 [0, 0, 1, 0, -1, -1, 0, 0])
+      (tableFn 2 [0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0]) 3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:168:156: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 202) (tableFn 2 [1, 0, 0, 0, 3, 2, 0, 1])
+      (tableFn 2
+        [0, 0, 1, 1, 2, 2, 2, 2, -1, -1, -1, -1, 2, 1, 1, 1, -2, -2, -1, -1, -2, -2, -1, -1, 1, 1, 1, 1, 0, 0, 0, 0])
+      3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:171:73: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 204) (tableFn 2 [1, 0]) (tableFn 2 [-1, 0, 0, 0, 1, 1, 1, 1]) 1 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:174:96: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 204) (tableFn 2 [1, 0, 0, 0]) (tableFn 2 [0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:177:144: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 204) (tableFn 2 [1, 0, 0, 0, 0, 0, 0, 0])
+      (tableFn 2 [0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]) 3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:180:149: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 204) (tableFn 2 [0, 0, 1, 0, 0, 0, 0, 0])
+      (tableFn 2 [0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, -1, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
+      3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:183:152: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 205) (tableFn 2 [2, 0, 0, 0, 0, 1, 2, 2])
+      (tableFn 2
+        [0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, -1, -1, -2, -1, -1, -1, -1, -1])
+      3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:186:96: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 206) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:189:100: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 207) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, -1]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:192:151: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 208) (tableFn 2 [1, 0, 0, 0, 0, 2, -2, -2])
+      (tableFn 2
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, 0, 0, 0, 0, 0, 0, 0, 0, -2, -2, -2, -2, 0, 0, 0, 0, 0, 0, -1, 0])
+      3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:195:96: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 212) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:198:96: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 213) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 1, 1, 2, 2, 0, 1, 1, 1, 2, 2, 1, 1, 1, 1]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:201:150: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 216) (tableFn 2 [1, 0, 0, 0, 3, 2, 0, 1])
+      (tableFn 2 [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, -1, -1, 1, 1, 1, 1, 0, 0, 0, 0, -2, -2, -1, -1, 0, 0, 1, 1, 0, 0, 0, 0])
+      3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:204:96: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 220) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 0, 0, 1, 1, 1, 2, 0, 0, 1, 1, 0, 0, 0, 0]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:207:96: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 221) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 1, 1, 1, 2, 2, 2, 1, 1, 2, 2, 1, 1, 1, 1]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:210:168: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 223) (tableFn 2 [1, 0, 0, 0, 3, 0, 1, 1])
+      (tableFn 2
+        [0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, -1, -1, -1, -1, -1, -2, -2, -2, -2, -1, -1, -1, -1, -2, -2, -2, -2, -2, -2,
+          -2, -1])
+      3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:213:72: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 226) (tableFn 2 [1, 0]) (tableFn 2 [1, 0, 1, 1, 1, 1, 1, 1]) 1 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:216:161: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 227) (tableFn 2 [2, 0, 0, 0, 0, 1, 2, 2])
+      (tableFn 2
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -1, -1, -1, 0, 0, 0, 0, 0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1,
+          -1])
+      3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:219:145: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 228) (tableFn 2 [1, 0, 0, 0, 0, 2, 1, 1])
+      (tableFn 2 [0, 0, 0, 0, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0]) 3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:222:96: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 236) (tableFn 2 [1, 0, 0, 0]) (tableFn 2 [0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:225:145: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 236) (tableFn 2 [1, 0, 0, 0, 0, 0, 0, 0])
+      (tableFn 2 [-1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]) 3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:228:73: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 240) (tableFn 2 [1, 0]) (tableFn 2 [0, 0, -1, 0, 0, 0, 0, 0]) 1 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:231:97: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 240) (tableFn 2 [1, 0, 0, 0]) (tableFn 2 [0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:234:144: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 240) (tableFn 2 [1, 0, 0, 0, 0, 0, 0, 0])
+      (tableFn 2 [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]) 3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:237:145: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 240) (tableFn 2 [0, 0, 1, 0, 0, 0, 0, 0])
+      (tableFn 2 [0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]) 3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:240:96: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 241) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:243:144: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 241) (tableFn 2 [1, 0, 0, 0, 0, 0, 1, 1])
+      (tableFn 2 [0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]) 3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:246:96: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 243) (tableFn 2 [1, 0, 0, 1]) (tableFn 2 [0, 0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]) 2 = true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:249:144: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 244) (tableFn 2 [2, 0, 0, 0, 0, -2, 2, -1])
+      (tableFn 2 [0, 0, 0, 0, 2, 2, 0, 0, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]) 3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:252:144: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 245) (tableFn 2 [1, 0, 0, 0, 0, 2, -2, 1])
+      (tableFn 2 [0, 0, 3, 3, 2, 2, 4, 4, 2, 2, 2, 2, 4, 4, 4, 4, 1, 1, 4, 5, 1, 1, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]) 3 =
+    true
+is false
+/home/assess/assess/probes/slean/MutFlux.lean:255:168: error: Tactic `decide` proved that the proposition
+  fluxCheck (eca 247) (tableFn 2 [1, 0, 0, 0, 3, 2, 0, 1])
+      (tableFn 2
+        [0, 0, 0, 0, 0, 0, 1, 1, -1, -1, -1, -1, -1, -1, -1, -1, -3, -2, -2, -2, -2, -2, -1, -1, -1, -1, -1, -1, -1, -1,
+          -1, -1])
+      3 =
+    true
+is false

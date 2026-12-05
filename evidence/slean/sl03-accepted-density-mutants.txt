@@ -1,0 +1,4 @@
+ACCEPTED mut_eca_240_b00074 (rule 240, width 1): independent simulator counterexample found = False
+ACCEPTED mut_eca_240_b00075 (rule 240, width 2): independent simulator counterexample found = False
+ACCEPTED mut_eca_240_b00076 (rule 240, width 3): independent simulator counterexample found = False
+ACCEPTED mut_eca_240_b00077 (rule 240, width 3): independent simulator counterexample found = False

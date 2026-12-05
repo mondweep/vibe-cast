@@ -1,0 +1,425 @@
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on build directory
+warning: unreachable call
+   --> /home/assess/assess/src/qudag/core/network/src/p2p.rs:185:10
+    |
+185 | #[derive(NetworkBehaviour)]
+    |          ^^^^^^^^^^^^^^^^
+    |          |
+    |          unreachable call
+    |          any code following this expression is unreachable
+    |
+    = note: `#[warn(unreachable_code)]` (part of `#[warn(unused)]`) on by default
+    = note: this warning originates in the derive macro `NetworkBehaviour` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: `qudag-network` (lib) generated 1 warning
+   Compiling qudag-fuzz v0.1.0 (/home/assess/assess/src/qudag/fuzz)
+error[E0432]: unresolved imports `qudag_dag::DAG`, `qudag_dag::consensus::ConsensusDecision`, `qudag_dag::consensus::ConsensusState`, `qudag_dag::error::DAGError`
+  --> fuzz_targets/dag_consensus_fuzz.rs:7:5
+   |
+ 7 |     DAG, Vertex, Edge, VertexId, 
+   |     ^^^ no `DAG` in the root
+ 8 |     consensus::{QRAvalanche, ConsensusDecision, ConsensusState},
+   |                              ^^^^^^^^^^^^^^^^^  ^^^^^^^^^^^^^^ no `ConsensusState` in `consensus`
+   |                              |
+   |                              no `ConsensusDecision` in `consensus`
+ 9 |     tip_selection::TipSelection,
+10 |     error::DAGError,
+   |     ^^^^^^^--------
+   |            |
+   |            no `DAGError` in `error`
+   |
+help: a similar name exists in the module
+   |
+ 7 -     DAG, Vertex, Edge, VertexId, 
+ 7 +     dag, Vertex, Edge, VertexId, 
+   |
+help: a similar name exists in the module
+   |
+ 8 -     consensus::{QRAvalanche, ConsensusDecision, ConsensusState},
+ 8 +     consensus::{QRAvalanche, ConsensusDecision, ConsensusStatus},
+   |
+help: a similar name exists in the module
+   |
+10 -     error::DAGError,
+10 +     error::DagError,
+   |
+
+warning: unused imports: `HashMap` and `HashSet`
+ --> fuzz_targets/dag_consensus_fuzz.rs:3:24
+  |
+3 | use std::collections::{HashMap, HashSet};
+  |                        ^^^^^^^  ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Edge`
+ --> fuzz_targets/dag_consensus_fuzz.rs:7:18
+  |
+7 |     DAG, Vertex, Edge, VertexId, 
+  |                  ^^^^
+
+error[E0308]: arguments to this function are incorrect
+   --> fuzz_targets/dag_consensus_fuzz.rs:534:33
+    |
+534 |         if let Ok(dag_vertex) = Vertex::new(
+    |                                 ^^^^^^^^^^^
+535 |             vertex.id.clone(),
+536 |             vertex.parents.clone(),
+    |             ---------------------- unexpected argument #2 of type `Vec<VertexId>`
+537 |             vertex.payload.clone(),
+    |             ---------------------- argument #3 of type `HashSet<VertexId>` is missing
+    |
+note: associated function defined here
+   --> /home/assess/assess/src/qudag/core/dag/src/vertex.rs:95:12
+    |
+ 93 | impl Vertex {
+ 94 |     /// Creates a new vertex with the given parameters
+ 95 |     pub fn new(
+    |            ^^^
+help: did you mean
+    |
+534 ~         if let Ok(dag_vertex) = Vertex::new(
+535 +             vertex.id.clone(),
+536 +             vertex.payload.clone(),
+537 +             /* HashSet<VertexId> */,
+538 ~         ) {
+    |
+
+error[E0308]: mismatched types
+   --> fuzz_targets/dag_consensus_fuzz.rs:534:16
+    |
+534 |           if let Ok(dag_vertex) = Vertex::new(
+    |  ________________^^^^^^^^^^^^^^___-
+    | |                |
+    | |                expected `Vertex`, found `Result<_, _>`
+535 | |             vertex.id.clone(),
+536 | |             vertex.parents.clone(),
+537 | |             vertex.payload.clone(),
+538 | |         ) {
+    | |_________- this expression has type `Vertex`
+    |
+    = note: expected struct `Vertex`
+                 found enum `Result<_, _>`
+
+error[E0308]: mismatched types
+   --> fuzz_targets/dag_consensus_fuzz.rs:40:29
+    |
+ 40 |     let id = VertexId::from(vertex_id);
+    |              -------------- ^^^^^^^^^ expected `VertexId`, found `u64`
+    |              |
+    |              arguments to this function are incorrect
+    |
+note: associated function defined here
+   --> /home/assess/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/convert/mod.rs:594:8
+    |
+588 | pub const trait From<T>: Sized {
+...
+594 |     fn from(value: T) -> Self;
+    |        ^^^^
+note: associated function provided through this blanket `impl`
+   --> /home/assess/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/convert/mod.rs:787:1
+    |
+787 | const impl<T> From<T> for T {
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0308]: mismatched types
+   --> fuzz_targets/dag_consensus_fuzz.rs:51:44
+    |
+ 51 |             let parent_id = VertexId::from(data[i + 9] as u64);
+    |                             -------------- ^^^^^^^^^^^^^^^^^^ expected `VertexId`, found `u64`
+    |                             |
+    |                             arguments to this function are incorrect
+    |
+note: associated function defined here
+   --> /home/assess/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/convert/mod.rs:594:8
+    |
+588 | pub const trait From<T>: Sized {
+...
+594 |     fn from(value: T) -> Self;
+    |        ^^^^
+note: associated function provided through this blanket `impl`
+   --> /home/assess/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/convert/mod.rs:787:1
+    |
+787 | const impl<T> From<T> for T {
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0308]: arguments to this function are incorrect
+   --> fuzz_targets/dag_consensus_fuzz.rs:107:32
+    |
+107 |         let dag_vertex = match Vertex::new(
+    |                                ^^^^^^^^^^^
+108 |             vertex.id.clone(),
+109 |             vertex.parents.clone(),
+    |             ---------------------- unexpected argument #2 of type `Vec<VertexId>`
+110 |             vertex.payload.clone(),
+    |             ---------------------- argument #3 of type `HashSet<VertexId>` is missing
+    |
+note: associated function defined here
+   --> /home/assess/assess/src/qudag/core/dag/src/vertex.rs:95:12
+    |
+ 93 | impl Vertex {
+ 94 |     /// Creates a new vertex with the given parameters
+ 95 |     pub fn new(
+    |            ^^^
+help: did you mean
+    |
+107 ~         let dag_vertex = match Vertex::new(
+108 +             vertex.id.clone(),
+109 +             vertex.payload.clone(),
+110 +             /* HashSet<VertexId> */,
+111 ~         ) {
+    |
+
+error[E0308]: mismatched types
+   --> fuzz_targets/dag_consensus_fuzz.rs:112:13
+    |
+107 |           let dag_vertex = match Vertex::new(
+    |  ________________________________-
+108 | |             vertex.id.clone(),
+109 | |             vertex.parents.clone(),
+110 | |             vertex.payload.clone(),
+111 | |         ) {
+    | |_________- this expression has type `Vertex`
+112 |               Ok(v) => v,
+    |               ^^^^^ expected `Vertex`, found `Result<_, _>`
+    |
+    = note: expected struct `Vertex`
+                 found enum `Result<_, _>`
+
+error[E0308]: mismatched types
+   --> fuzz_targets/dag_consensus_fuzz.rs:113:13
+    |
+107 |           let dag_vertex = match Vertex::new(
+    |  ________________________________-
+108 | |             vertex.id.clone(),
+109 | |             vertex.parents.clone(),
+110 | |             vertex.payload.clone(),
+111 | |         ) {
+    | |_________- this expression has type `Vertex`
+112 |               Ok(v) => v,
+113 |               Err(_) => continue,
+    |               ^^^^^^ expected `Vertex`, found `Result<_, _>`
+    |
+    = note: expected struct `Vertex`
+                 found enum `Result<_, _>`
+
+error[E0782]: expected a type, found a trait
+   --> fuzz_targets/dag_consensus_fuzz.rs:130:24
+    |
+130 |     let tip_selector = TipSelection::new();
+    |                        ^^^^^^^^^^^^  --- not an associated item of trait `TipSelection`, so `TipSelection` is interpreted as a type
+    |
+help: you can add the `dyn` keyword if you want a trait object
+    |
+130 |     let tip_selector = <dyn TipSelection>::new();
+    |                        ++++             +
+
+error[E0599]: no method named `query_vertex` found for struct `QRAvalanche` in the current scope
+   --> fuzz_targets/dag_consensus_fuzz.rs:551:27
+    |
+551 |         let _ = consensus.query_vertex(&vertex.id, &state);
+    |                           ^^^^^^^^^^^^ method not found in `QRAvalanche`
+
+error[E0599]: no method named `query_vertex` found for struct `QRAvalanche` in the current scope
+   --> fuzz_targets/dag_consensus_fuzz.rs:169:34
+    |
+169 |         let decision = consensus.query_vertex(&vertex.id, &state)
+    |                                  ^^^^^^^^^^^^ method not found in `QRAvalanche`
+
+error[E0599]: no method named `query_vertex` found for struct `QRAvalanche` in the current scope
+   --> fuzz_targets/dag_consensus_fuzz.rs:511:36
+    |
+511 |         let _decision1 = consensus.query_vertex(&vertex.id, &state);
+    |                                    ^^^^^^^^^^^^ method not found in `QRAvalanche`
+
+error[E0599]: no method named `query_vertex` found for struct `QRAvalanche` in the current scope
+   --> fuzz_targets/dag_consensus_fuzz.rs:512:36
+    |
+512 |         let _decision2 = consensus.query_vertex(&vertex.id, &state);
+    |                                    ^^^^^^^^^^^^ method not found in `QRAvalanche`
+
+error[E0599]: no method named `is_finalized` found for struct `QRAvalanche` in the current scope
+   --> fuzz_targets/dag_consensus_fuzz.rs:187:34
+    |
+187 |         let is_final = consensus.is_finalized(&vertex.id, &state)
+    |                                  ^^^^^^^^^^^^ method not found in `QRAvalanche`
+
+error[E0599]: no method named `query_vertex` found for struct `QRAvalanche` in the current scope
+   --> fuzz_targets/dag_consensus_fuzz.rs:513:36
+    |
+513 |         let _decision3 = consensus.query_vertex(&vertex.id, &state);
+    |                                    ^^^^^^^^^^^^ method not found in `QRAvalanche`
+
+error[E0599]: no method named `query_vertex` found for struct `QRAvalanche` in the current scope
+   --> fuzz_targets/dag_consensus_fuzz.rs:192:38
+    |
+192 |             let decision = consensus.query_vertex(&vertex.id, &state)
+    |                                      ^^^^^^^^^^^^ method not found in `QRAvalanche`
+
+error[E0599]: no method named `query_vertex` found for struct `QRAvalanche` in the current scope
+   --> fuzz_targets/dag_consensus_fuzz.rs:517:23
+    |
+517 |             consensus.query_vertex(&vertex.id, &state),
+    |                       ^^^^^^^^^^^^ method not found in `QRAvalanche`
+
+error[E0599]: no method named `query_vertex` found for struct `QRAvalanche` in the current scope
+   --> fuzz_targets/dag_consensus_fuzz.rs:219:31
+    |
+219 |             let _ = consensus.query_vertex(&vertex.id, &state);
+    |                               ^^^^^^^^^^^^ method not found in `QRAvalanche`
+
+error[E0599]: no method named `query_vertex` found for struct `QRAvalanche` in the current scope
+   --> fuzz_targets/dag_consensus_fuzz.rs:518:23
+    |
+518 |             consensus.query_vertex(&vertex.id, &state),
+    |                       ^^^^^^^^^^^^ method not found in `QRAvalanche`
+
+error[E0599]: no method named `query_vertex` found for struct `QRAvalanche` in the current scope
+   --> fuzz_targets/dag_consensus_fuzz.rs:222:31
+    |
+222 |             let _ = consensus.query_vertex(&vertex.id, &state);
+    |                               ^^^^^^^^^^^^ method not found in `QRAvalanche`
+
+error[E0599]: no method named `query_vertex` found for struct `QRAvalanche` in the current scope
+   --> fuzz_targets/dag_consensus_fuzz.rs:519:23
+    |
+519 |             consensus.query_vertex(&vertex.id, &state)
+    |                       ^^^^^^^^^^^^ method not found in `QRAvalanche`
+
+error[E0782]: expected a type, found a trait
+   --> fuzz_targets/dag_consensus_fuzz.rs:259:24
+    |
+259 |     let tip_selector = TipSelection::new();
+    |                        ^^^^^^^^^^^^  --- not an associated item of trait `TipSelection`, so `TipSelection` is interpreted as a type
+    |
+help: you can add the `dyn` keyword if you want a trait object
+    |
+259 |     let tip_selector = <dyn TipSelection>::new();
+    |                        ++++             +
+
+error[E0599]: no method named `query_vertex` found for struct `QRAvalanche` in the current scope
+   --> fuzz_targets/dag_consensus_fuzz.rs:226:38
+    |
+226 |             let decision = consensus.query_vertex(&vertex.id, &state)
+    |                                      ^^^^^^^^^^^^ method not found in `QRAvalanche`
+
+error[E0308]: mismatched types
+   --> fuzz_targets/dag_consensus_fuzz.rs:275:17
+    |
+272 |             let dag_vertex = Vertex::new(
+    |                              ----------- arguments to this function are incorrect
+...
+275 |                 vertex.payload,
+    |                 ^^^^^^^^^^^^^^ expected `HashSet<VertexId>`, found `Vec<u8>`
+    |
+    = note: expected struct `HashSet<VertexId>`
+               found struct `Vec<u8>`
+note: associated function defined here
+   --> /home/assess/assess/src/qudag/core/dag/src/vertex.rs:95:12
+    |
+ 93 | impl Vertex {
+ 94 |     /// Creates a new vertex with the given parameters
+ 95 |     pub fn new(
+    |            ^^^
+
+error[E0599]: no method named `query_vertex` found for struct `QRAvalanche` in the current scope
+   --> fuzz_targets/dag_consensus_fuzz.rs:242:34
+    |
+242 |         let decision = consensus.query_vertex(&vertex.id, &state)
+    |                                  ^^^^^^^^^^^^ method not found in `QRAvalanche`
+
+error[E0599]: no method named `map_err` found for struct `Vertex` in the current scope
+   --> fuzz_targets/dag_consensus_fuzz.rs:276:15
+    |
+272 |             let dag_vertex = Vertex::new(
+273 |                 vertex.id.clone(),
+274 |                 vec![], // No parents - genesis vertex
+275 |                 vertex.payload,
+276 |             ).map_err(|e| format!("Failed to create genesis vertex: {:?}", e))?;
+    |               ^^^^^^^ method not found in `Vertex`
+
+error[E0308]: arguments to this function are incorrect
+   --> fuzz_targets/dag_consensus_fuzz.rs:305:35
+    |
+305 |                 let dag_vertex1 = Vertex::new(
+    |                                   ^^^^^^^^^^^
+306 |                     circular_vertex1.id.clone(),
+307 |                     circular_vertex1.parents,
+    |                     ------------------------ unexpected argument #2 of type `Vec<VertexId>`
+308 |                     circular_vertex1.payload,
+    |                     ------------------------ argument #3 of type `HashSet<VertexId>` is missing
+    |
+note: associated function defined here
+   --> /home/assess/assess/src/qudag/core/dag/src/vertex.rs:95:12
+    |
+ 93 | impl Vertex {
+ 94 |     /// Creates a new vertex with the given parameters
+ 95 |     pub fn new(
+    |            ^^^
+help: did you mean
+    |
+305 ~                 let dag_vertex1 = Vertex::new(
+306 +                     circular_vertex1.id.clone(),
+307 +                     circular_vertex1.payload,
+308 +                     /* HashSet<VertexId> */,
+309 ~                 );
+    |
+
+error[E0308]: arguments to this function are incorrect
+   --> fuzz_targets/dag_consensus_fuzz.rs:311:35
+    |
+311 |                 let dag_vertex2 = Vertex::new(
+    |                                   ^^^^^^^^^^^
+312 |                     vertex2.id.clone(),
+313 |                     vertex2.parents,
+    |                     --------------- unexpected argument #2 of type `Vec<VertexId>`
+314 |                     vertex2.payload,
+    |                     --------------- argument #3 of type `HashSet<VertexId>` is missing
+    |
+note: associated function defined here
+   --> /home/assess/assess/src/qudag/core/dag/src/vertex.rs:95:12
+    |
+ 93 | impl Vertex {
+ 94 |     /// Creates a new vertex with the given parameters
+ 95 |     pub fn new(
+    |            ^^^
+help: did you mean
+    |
+311 ~                 let dag_vertex2 = Vertex::new(
+312 +                     vertex2.id.clone(),
+313 +                     vertex2.payload,
+314 +                     /* HashSet<VertexId> */,
+315 ~                 );
+    |
+
+error[E0308]: mismatched types
+   --> fuzz_targets/dag_consensus_fuzz.rs:317:25
+    |
+317 |                 if let (Ok(v1), Ok(v2)) = (dag_vertex1, dag_vertex2) {
+    |                         ^^^^^^            -------------------------- this expression has type `(Vertex, Vertex)`
+    |                         |
+    |                         expected `Vertex`, found `Result<_, _>`
+    |
+    = note: expected struct `Vertex`
+                 found enum `Result<_, _>`
+
+error[E0308]: mismatched types
+   --> fuzz_targets/dag_consensus_fuzz.rs:317:33
+    |
+317 |                 if let (Ok(v1), Ok(v2)) = (dag_vertex1, dag_vertex2) {
+    |                                 ^^^^^^    -------------------------- this expression has type `(Vertex, Vertex)`
+    |                                 |
+    |                                 expected `Vertex`, found `Result<_, _>`
+    |
+    = note: expected struct `Vertex`
+                 found enum `Result<_, _>`
+
+Some errors have detailed explanations: E0308, E0432, E0599, E0782.
+For more information about an error, try `rustc --explain E0308`.
+warning: `qudag-fuzz` (bin "dag_consensus_fuzz") generated 2 warnings
+error: could not compile `qudag-fuzz` (bin "dag_consensus_fuzz") due to 30 previous errors; 2 warnings emitted
+Error: failed to build fuzz script: ASAN_OPTIONS="detect_odr_violation=0" RUSTFLAGS=" -Cpasses=sancov-module -Cllvm-args=-sanitizer-coverage-level=4 -Cllvm-args=-sanitizer-coverage-inline-8bit-counters -Cllvm-args=-sanitizer-coverage-pc-table -Cllvm-args=-sanitizer-coverage-trace-compares --cfg fuzzing -Cllvm-args=-simplifycfg-branch-fold-threshold=0 -Zsanitizer=address -Cllvm-args=-sanitizer-coverage-stack-depth -Ccodegen-units=1" "cargo" "build" "--manifest-path" "/home/assess/assess/src/qudag/fuzz/Cargo.toml" "--target" "x86_64-unknown-linux-gnu" "--release" "--config" "profile.release.debug=\"line-tables-only\"" "--bin" "dag_consensus_fuzz"

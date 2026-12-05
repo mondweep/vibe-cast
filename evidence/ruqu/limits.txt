@@ -1,0 +1,6 @@
+QuantumState::new(25) -> Ok(25)
+QuantumState::new(30) -> Ok(30)
+QuantumState::new(32) -> Ok(32)
+QuantumState::new(33) -> Err(QubitLimitExceeded { requested: 33, maximum: 32 })
+QuantumState::new(40) -> Err(QubitLimitExceeded { requested: 40, maximum: 32 })
+QuantumState::new(100) -> Err(QubitLimitExceeded { requested: 100, maximum: 32 })

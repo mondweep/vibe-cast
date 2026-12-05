@@ -1,0 +1,21 @@
+     Locking 1 package to highest compatible version
+   Compiling lean-agentic v0.3.0 (/home/assess/assess/src/lean-agentic/lean-agentic)
+warning: unused variable: `levels`
+   --> /home/assess/assess/src/lean-agentic/lean-agentic/src/typechecker.rs:204:9
+    |
+204 |         levels: &mut LevelArena,
+    |         ^^^^^^ help: if this is intentional, prefix it with an underscore: `_levels`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `lean-agentic` (lib) generated 1 warning (run `cargo fix --lib -p lean-agentic` to apply 1 suggestion)
+   Compiling la-search v0.1.0 (/home/assess/assess/probes/la-search)
+    Finished `release` profile [optimized] target(s) in 0.93s
+     Running `target/release/la-search`
+size 1: cumulative 5 closed terms tried, 0 accepted as proofs of False
+size 2: cumulative 5 closed terms tried, 0 accepted as proofs of False
+size 3: cumulative 80 closed terms tried, 0 accepted as proofs of False
+size 4: cumulative 80 closed terms tried, 0 accepted as proofs of False
+size 5: cumulative 2330 closed terms tried, 0 accepted as proofs of False
+size 6: cumulative 2330 closed terms tried, 0 accepted as proofs of False
+size 7: cumulative 86705 closed terms tried, 0 accepted as proofs of False

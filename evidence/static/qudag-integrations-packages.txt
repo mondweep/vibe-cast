@@ -1,0 +1,5 @@
+/home/assess/assess/src/qudag/integrations/ruvector-index/package.json
+/home/assess/assess/src/qudag/integrations/ruv-stack/package.json
+/home/assess/assess/src/qudag/integrations/agentbbs/package.json
+/home/assess/assess/src/qudag/integrations/ruflo-x/package.json
+/home/assess/assess/src/qudag/integrations/ruflo-nostr/package.json

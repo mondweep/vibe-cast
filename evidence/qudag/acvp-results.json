@@ -1,0 +1,38 @@
+{
+ "mlkem768_decap": {
+  "tot": 10,
+  "ok": 10,
+  "fail": []
+ },
+ "mlkem768_ekcheck": {
+  "tot": 10,
+  "ok": 10,
+  "fail": []
+ },
+ "mldsa65_sigver": {
+  "qudag": {
+   "tot": 1,
+   "ok": 1,
+   "wrongly_accepted": [],
+   "wrongly_rejected": []
+  },
+  "pqclean_clean": {
+   "tot": 15,
+   "ok": 15,
+   "wrongly_accepted": [],
+   "wrongly_rejected": []
+  },
+  "pqclean_avx2": {
+   "tot": 15,
+   "ok": 15,
+   "wrongly_accepted": [],
+   "wrongly_rejected": []
+  },
+  "dilithium_py": {
+   "tot": 15,
+   "ok": 15,
+   "wrongly_accepted": [],
+   "wrongly_rejected": []
+  }
+ }
+}

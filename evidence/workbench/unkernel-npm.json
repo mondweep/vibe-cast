@@ -1,0 +1,21 @@
+{
+  "name": "unkernel",
+  "version": "0.3.0-261130-3ef745b",
+  "license": "MIT AND GPL-2.0-only",
+  "repository.url": "git+https://github.com/pithings/unkernel.git",
+  "dist.integrity": "sha512-ukgZqrvkXCq6Z1vEx1c6lbxme8D87pvbTHEXZ9eAPqklg2GkoA6joi2IBydoV/2Z4MgYwPIJV8uOQY3FwDLIPA==",
+  "dist.signatures": [
+    {
+      "sig": "MEUCIQDFPrk4ITGNyDHe2vp6mdfbjVlzeEzxkK0VDMlA9E7UbgIgEU9WryhqiQo9Wyu79MWX3jGwLFhyIG/Os/ZYhDo18M8=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+    },
+    {
+      "sig": "MEYCIQDPrg9ckoK0k2xc904gXq1bJ1IVP0b+a6XPE7jSTL+LGAIhAMjdwBu61ikMspcVO8yELN9zzkkVlrtzE4PnZ2nPxPe2",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+    }
+  ],
+  "maintainers": [
+    "pi0 <pyapar@gmail.com>"
+  ],
+  "_npmUser": "GitHub Actions <npm-oidc-no-reply@github.com>"
+}

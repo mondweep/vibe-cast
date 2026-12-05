@@ -1,0 +1,716 @@
+warning: profiles for the non root package will be ignored, specify profiles at the workspace root:
+package:   /home/assess/assess/src/qudag/qudag-wasm/Cargo.toml
+workspace: /home/assess/assess/src/qudag/Cargo.toml
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#log@0.4.34 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#log@0.4.34 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#log@0.4.34 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#log@0.4.34 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#log@0.4.34 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#log@0.4.34 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#log@0.4.34 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#log@0.4.34 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#valuable@0.1.1 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#valuable@0.1.1 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#critical-section@1.2.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#critical-section@1.2.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#critical-section@1.2.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#critical-section@1.2.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#critical-section@1.2.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#parking_lot_core@0.9.12 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#parking_lot_core@0.9.12 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#parking_lot_core@0.9.12 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#parking_lot_core@0.9.12 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#parking_lot_core@0.9.12 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#portable-atomic@1.15.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#portable-atomic@1.15.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#portable-atomic@1.15.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#portable-atomic@1.15.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#portable-atomic@1.15.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.9.6 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.9.6 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.9.6 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.9.6 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.9.6 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.11.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.11.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.11.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.11.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.11.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.11.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.11.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.11.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.11.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.11.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.11.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.11.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.11.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.11.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.11.0 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#const-oid@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#libm@0.2.16 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#libm@0.2.16 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#pkcs8@0.10.2 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#bytes@1.12.1 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#bytes@1.12.1 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#bytes@1.12.1 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#bytes@1.12.1 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#bytes@1.12.1 
+Failed to match (ignoring source) package: registry+https://github.com/rust-lang/crates.io-index#bytes@1.12.1 
+     Removed 486 files, 440.3MiB total
+   Compiling libc v0.2.189
+    Checking cfg-if v1.0.4
+    Checking typenum v1.20.1
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.24
+   Compiling quote v1.0.47
+   Compiling version_check v0.9.5
+    Checking subtle v2.6.1
+   Compiling find-msvc-tools v0.1.12
+   Compiling shlex v2.0.1
+    Checking cpufeatures v0.2.17
+    Checking cmov v0.5.4
+   Compiling dunce v1.0.5
+   Compiling getrandom v0.4.3
+   Compiling glob v0.3.4
+   Compiling semver v1.0.28
+    Checking rand_core v0.10.1
+   Compiling zerocopy v0.8.57
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/cfg_if-a86f97880d6f22bc.d","emit":"dep-info"}
+   Compiling autocfg v1.5.1
+   Compiling getrandom v0.3.4
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libcfg_if-a86f97880d6f22bc.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/libc-3b13eb1b33a17f2f/build_script_build-3b13eb1b33a17f2f.d","emit":"dep-info"}
+    Checking opaque-debug v0.3.1
+   Compiling serde_core v1.0.229
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/quote-a87265b5078f5dd7/build_script_build-a87265b5078f5dd7.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/proc-macro2-1f556a046c37a163/build_script_build-1f556a046c37a163.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/unicode_ident-2c76b166ca7cd7ba.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/version_check-4f4acae54f1c8c20.d","emit":"dep-info"}
+   Compiling paste v1.0.15
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/subtle-bd003de361807306.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/opaque_debug-1a1722d2f2d1c809.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/zerocopy-bdea60b31af9797a/build_script_build-bdea60b31af9797a.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libopaque_debug-1a1722d2f2d1c809.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/shlex-171b96cf6e5edd43.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/cpufeatures-241550bd032ceb95.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libcpufeatures-241550bd032ceb95.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libunicode_ident-2c76b166ca7cd7ba.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/paste-ca45c9ac7c04b4c3/build_script_build-ca45c9ac7c04b4c3.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/rand_core-e97e693dcbe449c6.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/find_msvc_tools-121503f74a1622af.d","emit":"dep-info"}
+    Checking keccak v0.2.2
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/semver-b93394928791cb75.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libunicode_ident-2c76b166ca7cd7ba.rlib","emit":"link"}
+    Checking pqcrypto-traits v0.3.5
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/dunce-f7e70709143cb763.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libsubtle-bd003de361807306.rmeta","emit":"metadata"}
+   Compiling serde v1.0.229
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/serde_core-bc4f527fc139f6aa/build_script_build-bc4f527fc139f6aa.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libdunce-f7e70709143cb763.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/keccak-a85d08b1cbf84b2d.d","emit":"dep-info"}
+    Checking signature v2.2.0
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libdunce-f7e70709143cb763.rlib","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/autocfg-f2557e2a9aa6b622.d","emit":"dep-info"}
+    Checking base64ct v1.8.3
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/librand_core-e97e693dcbe449c6.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/getrandom-c963a3fa894ca462/build_script_build-c963a3fa894ca462.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/pqcrypto_traits-dd017978a9939593.d","emit":"dep-info"}
+    Checking once_cell v1.21.4
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/glob-11d0f8ffe499ac29.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libpqcrypto_traits-dd017978a9939593.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libkeccak-a85d08b1cbf84b2d.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libshlex-171b96cf6e5edd43.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/getrandom-a8f9b48227fb07b0/build_script_build-a8f9b48227fb07b0.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libversion_check-4f4acae54f1c8c20.rmeta","emit":"metadata"}
+   Compiling thiserror v1.0.69
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/cmov-69d7f48ecf8ab6fe.d","emit":"dep-info"}
+    Checking constant_time_eq v0.4.2
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/once_cell-f033c576fb99c931.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/serde-ac85da8c56a0f47e/build_script_build-ac85da8c56a0f47e.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/signature-3aaf1817f9a7784f.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libshlex-171b96cf6e5edd43.rlib","emit":"link"}
+    Checking cpufeatures v0.3.1
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/thiserror-4c2c77ce13bf98ed/build_script_build-4c2c77ce13bf98ed.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libfind_msvc_tools-121503f74a1622af.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/constant_time_eq-67dea725953aa310.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/base64ct-476e81d649545fe7.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/cpufeatures-475eff86460c3485.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libcpufeatures-475eff86460c3485.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/paste-ca45c9ac7c04b4c3/build_script_build-ca45c9ac7c04b4c3","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libsignature-3aaf1817f9a7784f.rmeta","emit":"metadata"}
+    Checking keccak v0.1.6
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libonce_cell-f033c576fb99c931.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/quote-a87265b5078f5dd7/build_script_build-a87265b5078f5dd7","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libconstant_time_eq-67dea725953aa310.rmeta","emit":"metadata"}
+    Checking ed25519 v2.2.3
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/proc-macro2-1f556a046c37a163/build_script_build-1f556a046c37a163","emit":"link"}
+    Checking tracing-core v0.1.36
+    Checking pin-project-lite v0.2.17
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/keccak-80b2293f059331eb.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/getrandom-a8f9b48227fb07b0/build_script_build-a8f9b48227fb07b0","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libglob-11d0f8ffe499ac29.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/ed25519-52771eda378f2797.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/typenum-8166f6e794c42c5f.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libsemver-b93394928791cb75.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/pin_project_lite-bd2ba2d31ac1ea2e.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/serde_core-bc4f527fc139f6aa/build_script_build-bc4f527fc139f6aa","emit":"link"}
+    Checking arrayvec v0.7.8
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libpin_project_lite-bd2ba2d31ac1ea2e.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/libc-3b13eb1b33a17f2f/build_script_build-3b13eb1b33a17f2f","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libfind_msvc_tools-121503f74a1622af.rlib","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/paste-d6aae44e0614417d.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libkeccak-80b2293f059331eb.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libbase64ct-476e81d649545fe7.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libversion_check-4f4acae54f1c8c20.rlib","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libed25519-52771eda378f2797.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libcmov-69d7f48ecf8ab6fe.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/tracing_core-995377498abe5137.d","emit":"dep-info"}
+    Checking hex v0.4.3
+    Checking lazy_static v1.5.0
+   Compiling generic-array v0.14.7
+    Checking ctutils v0.4.8
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/thiserror-4c2c77ce13bf98ed/build_script_build-4c2c77ce13bf98ed","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/getrandom-c963a3fa894ca462/build_script_build-c963a3fa894ca462","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libsemver-b93394928791cb75.rlib","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/arrayvec-92b9d5470fffe2cf.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/zerocopy-bdea60b31af9797a/build_script_build-bdea60b31af9797a","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/generic-array-bf42c1b3b49ae1f9/build_script_build-bf42c1b3b49ae1f9.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/lazy_static-bd7559aaeab10764.d","emit":"dep-info"}
+   Compiling rustc_version v0.4.1
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/hex-efc3fc0061c0e951.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/liblazy_static-bd7559aaeab10764.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/ctutils-0e1e2dec7c84ccc0.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libglob-11d0f8ffe499ac29.rlib","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/serde-ac85da8c56a0f47e/build_script_build-ac85da8c56a0f47e","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libautocfg-f2557e2a9aa6b622.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/rustc_version-292a62ae8e2328aa.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/proc_macro2-82f64e149d11998a.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libarrayvec-92b9d5470fffe2cf.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/generic-array-bf42c1b3b49ae1f9/build_script_build-bf42c1b3b49ae1f9","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libctutils-0e1e2dec7c84ccc0.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libhex-efc3fc0061c0e951.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libtracing_core-995377498abe5137.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libautocfg-f2557e2a9aa6b622.rlib","emit":"link"}
+   Compiling num-traits v0.2.19
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/num-traits-3c91eab0d6e12fbf/build_script_build-3c91eab0d6e12fbf.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/librustc_version-292a62ae8e2328aa.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libpaste-d6aae44e0614417d.so","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/librustc_version-292a62ae8e2328aa.rlib","emit":"link"}
+   Compiling curve25519-dalek v4.1.3
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/num-traits-3c91eab0d6e12fbf/build_script_build-3c91eab0d6e12fbf","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/curve25519-dalek-dd58c1c8132a8bc3/build_script_build-dd58c1c8132a8bc3.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/serde_core-82c2b67c1d69d834.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libc-51ff6e4ce9dfd304.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libc-037bbc96f046f207.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/curve25519-dalek-dd58c1c8132a8bc3/build_script_build-dd58c1c8132a8bc3","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libproc_macro2-82f64e149d11998a.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/num_traits-91b0f56c91c9877b.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libproc_macro2-82f64e149d11998a.rlib","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/quote-de0737bb4f69c080.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libtypenum-8166f6e794c42c5f.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libquote-de0737bb4f69c080.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/generic_array-f5bedd7256d00c2a.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libquote-de0737bb4f69c080.rlib","emit":"link"}
+   Compiling syn v2.0.119
+   Compiling syn v3.0.5
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libnum_traits-91b0f56c91c9877b.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/zerocopy-26a677ed970cf0ab.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/syn-cd83cd3957f25608.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/liblibc-037bbc96f046f207.rmeta","emit":"metadata"}
+    Checking getrandom v0.2.17
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/liblibc-51ff6e4ce9dfd304.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/getrandom-ad99514791e6ffaa.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/getrandom-54be8b1255e34292.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/getrandom-bd452968df2b2c94.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/liblibc-51ff6e4ce9dfd304.rlib","emit":"link"}
+   Compiling jobserver v0.1.35
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/syn-b7c0c4b6f041e489.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libgetrandom-54be8b1255e34292.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libgetrandom-ad99514791e6ffaa.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libgetrandom-bd452968df2b2c94.rmeta","emit":"metadata"}
+    Checking rand_core v0.6.4
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libgeneric_array-f5bedd7256d00c2a.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/jobserver-fab0e687c8fbdd25.d","emit":"dep-info"}
+    Checking block-buffer v0.10.4
+    Checking inout v0.1.4
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/rand_core-c62d3b8a39c4a091.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/block_buffer-3663058994052786.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/inout-e36e357a8646ebe0.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libblock_buffer-3663058994052786.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libinout-e36e357a8646ebe0.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/librand_core-c62d3b8a39c4a091.rmeta","emit":"metadata"}
+    Checking crypto-common v0.1.7
+    Checking password-hash v0.5.0
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/crypto_common-7ef6de2a3bdb2fb8.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libjobserver-fab0e687c8fbdd25.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/password_hash-d1dd2ebfee9e98e3.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libcrypto_common-7ef6de2a3bdb2fb8.rmeta","emit":"metadata"}
+    Checking digest v0.10.7
+    Checking universal-hash v0.5.1
+    Checking aead v0.5.2
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/universal_hash-6cee33d49cb19a39.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/aead-16ed961c0ffd8dcd.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/digest-41a6b6f4efad00d3.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libjobserver-fab0e687c8fbdd25.rlib","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libuniversal_hash-6cee33d49cb19a39.rmeta","emit":"metadata"}
+   Compiling cc v1.4.5
+    Checking polyval v0.6.2
+    Checking poly1305 v0.8.0
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libaead-16ed961c0ffd8dcd.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/polyval-488e6fd91208989b.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libpassword_hash-d1dd2ebfee9e98e3.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/poly1305-db04bc18e26c1cf2.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libdigest-41a6b6f4efad00d3.rmeta","emit":"metadata"}
+    Checking sha2 v0.10.9
+    Checking hmac v0.12.1
+    Checking blake2 v0.10.6
+    Checking sha3 v0.10.9
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/cc-f2daaa808498a7ea.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libpolyval-488e6fd91208989b.rmeta","emit":"metadata"}
+    Checking ghash v0.5.1
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/hmac-25c18a96a7e7e19e.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/blake2-52522c5fbeb057a4.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/sha3-cbe543e79147a153.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/ghash-de6ed8af698f3264.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/sha2-e0124799f647bf67.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libghash-de6ed8af698f3264.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libhmac-25c18a96a7e7e19e.rmeta","emit":"metadata"}
+    Checking hkdf v0.12.4
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libpoly1305-db04bc18e26c1cf2.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/hkdf-3812901890ecdb64.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libhkdf-3812901890ecdb64.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libsha3-cbe543e79147a153.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libblake2-52522c5fbeb057a4.rmeta","emit":"metadata"}
+    Checking argon2 v0.5.3
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libsha2-e0124799f647bf67.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/argon2-2bb325da318edcee.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libserde_core-82c2b67c1d69d834.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libargon2-2bb325da318edcee.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libcc-f2daaa808498a7ea.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libcc-f2daaa808498a7ea.rlib","emit":"link"}
+   Compiling pqcrypto-internals v0.2.11
+   Compiling blake3 v1.8.7
+   Compiling pqcrypto-hqc v0.2.2
+   Compiling pqcrypto-mldsa v0.1.2
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/pqcrypto-internals-5b6bd0a73799a573/build_script_build-5b6bd0a73799a573.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/pqcrypto-mldsa-7279e26786ee5d06/build_script_build-7279e26786ee5d06.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/pqcrypto-hqc-07c71fea1be0f40f/build_script_build-07c71fea1be0f40f.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/blake3-43f0af47ddd9f5f5/build_script_build-43f0af47ddd9f5f5.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libsyn-cd83cd3957f25608.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/pqcrypto-internals-5b6bd0a73799a573/build_script_build-5b6bd0a73799a573","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/pqcrypto-hqc-07c71fea1be0f40f/build_script_build-07c71fea1be0f40f","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/blake3-43f0af47ddd9f5f5/build_script_build-43f0af47ddd9f5f5","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/build/pqcrypto-mldsa-7279e26786ee5d06/build_script_build-7279e26786ee5d06","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libsyn-cd83cd3957f25608.rlib","emit":"link"}
+   Compiling serde_derive v1.0.229
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/serde_derive-feeb19c09ad9ff73.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/blake3-61242be731afcf37.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libblake3-61242be731afcf37.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libzerocopy-26a677ed970cf0ab.rmeta","emit":"metadata"}
+    Checking ppv-lite86 v0.2.21
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libsyn-b7c0c4b6f041e489.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/ppv_lite86-9076d920567514e5.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libppv_lite86-9076d920567514e5.rmeta","emit":"metadata"}
+    Checking rand_chacha v0.3.1
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/rand_chacha-cc302a92e948bd0f.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libsyn-b7c0c4b6f041e489.rlib","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/librand_chacha-cc302a92e948bd0f.rmeta","emit":"metadata"}
+    Checking rand v0.8.8
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libserde_derive-feeb19c09ad9ff73.so","emit":"link"}
+   Compiling zeroize_derive v1.5.0
+   Compiling curve25519-dalek-derive v0.1.1
+   Compiling tracing-attributes v0.1.31
+   Compiling thiserror-impl v1.0.69
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/curve25519_dalek_derive-f1a1c039720c71d8.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/zeroize_derive-edae9ad6d3af65c2.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/rand-3feab03bd30d683c.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/tracing_attributes-9faf2bb9e08a4486.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/serde-50ca5878e640ca1e.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/thiserror_impl-11125e0e79b3b07a.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libcurve25519_dalek_derive-f1a1c039720c71d8.so","emit":"link"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libzeroize_derive-edae9ad6d3af65c2.so","emit":"link"}
+    Checking zeroize v1.9.0
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/zeroize-572f786f9759f899.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libserde-50ca5878e640ca1e.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libzeroize-572f786f9759f899.rmeta","emit":"metadata"}
+    Checking hybrid-array v0.4.15
+    Checking cipher v0.4.4
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/librand-3feab03bd30d683c.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/cipher-e3f60c9e42ce1a2d.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/hybrid_array-4d8394fbf024463b.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libcipher-e3f60c9e42ce1a2d.rmeta","emit":"metadata"}
+    Checking chacha20 v0.9.1
+    Checking aes v0.8.4
+    Checking ctr v0.9.2
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/ctr-b2eb5c4e7acb4c6f.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/chacha20-eca20392efac2337.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/curve25519_dalek-84893611a93d6e4b.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/aes-6ba7f93c250e2e16.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libctr-b2eb5c4e7acb4c6f.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libchacha20-eca20392efac2337.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libtracing_attributes-9faf2bb9e08a4486.so","emit":"link"}
+    Checking chacha20poly1305 v0.10.1
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libthiserror_impl-11125e0e79b3b07a.so","emit":"link"}
+    Checking tracing v0.1.44
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/chacha20poly1305-8c6fe7433df8d9aa.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/thiserror-864700b4e0d7b1b6.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libchacha20poly1305-8c6fe7433df8d9aa.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libthiserror-864700b4e0d7b1b6.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/tracing-45f9ac66bbaae816.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libtracing-45f9ac66bbaae816.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libaes-6ba7f93c250e2e16.rmeta","emit":"metadata"}
+    Checking aes-gcm v0.10.3
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/aes_gcm-7519b8085887ebf2.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libaes_gcm-7519b8085887ebf2.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libcurve25519_dalek-84893611a93d6e4b.rmeta","emit":"metadata"}
+    Checking x25519-dalek v2.0.1
+    Checking ed25519-dalek v2.2.0
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/x25519_dalek-c5d2a9755c3f8cbf.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libx25519_dalek-c5d2a9755c3f8cbf.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/ed25519_dalek-db0d616fc93de07a.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libhybrid_array-4d8394fbf024463b.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libed25519_dalek-db0d616fc93de07a.rmeta","emit":"metadata"}
+    Checking crypto-common v0.2.2
+    Checking block-buffer v0.12.1
+    Checking module-lattice v0.2.3
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/module_lattice-80e8a6553900c0a0.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/block_buffer-40bd7225f90ac843.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/crypto_common-df4fb264c575b335.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libblock_buffer-40bd7225f90ac843.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libmodule_lattice-80e8a6553900c0a0.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/pqcrypto_internals-7a0808a328e0e43c.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libpqcrypto_internals-7a0808a328e0e43c.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libcrypto_common-df4fb264c575b335.rmeta","emit":"metadata"}
+    Checking digest v0.11.3
+    Checking kem v0.3.0
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/kem-9db7c5580b79eca2.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/digest-f8f80138a52b8959.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libkem-9db7c5580b79eca2.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libdigest-f8f80138a52b8959.rmeta","emit":"metadata"}
+    Checking sha3 v0.11.0
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/sha3-2ac5474f039959fc.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libsha3-2ac5474f039959fc.rmeta","emit":"metadata"}
+    Checking ml-kem v0.3.2
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/ml_kem-6263685d52de652d.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/pqcrypto_hqc-7b5f35e25e2e2e1c.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libpqcrypto_hqc-7b5f35e25e2e2e1c.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libml_kem-6263685d52de652d.rmeta","emit":"metadata"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/pqcrypto_mldsa-a8b874b161671abf.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libpqcrypto_mldsa-a8b874b161671abf.rmeta","emit":"metadata"}
+    Checking qudag-crypto v0.6.0 (/home/assess/assess/src/qudag/core/crypto)
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/qudag_crypto-b673a50e866359fe.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/home/assess/assess/src/qudag/target/debug/deps/libqudag_crypto-b673a50e866359fe.rmeta","emit":"metadata"}
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 10.50s
+Failed to parse file: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fxhash-0.2.1/lib.rs, Syn(Error("expected `:`"), "/home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/fxhash-0.2.1/lib.rs") 
+Failed to parse file: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signal-hook-registry-1.4.8/src/lib.rs, Syn(Error("expected `;`"), "/home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signal-hook-registry-1.4.8/src/lib.rs") 
+Failed to parse file: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pin-project-1.1.13/tests/ui/pinned_drop/invalid-self.rs, Syn(Error("expected `,`"), "/home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pin-project-1.1.13/tests/ui/pinned_drop/invalid-self.rs") 
+Failed to parse file: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aws-lc-rs-1.18.1/util/process-criterion-csv.rs, Syn(Error("expected one of: `fn`, `extern`, `use`, `static`, `const`, `unsafe`, `mod`, `type`, `struct`, `enum`, `union`, `trait`, `auto`, `impl`, `default`, `macro`, identifier, `self`, `super`, `crate`, `::`"), "/home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aws-lc-rs-1.18.1/util/process-criterion-csv.rs") 
+Failed to parse file: /home/assess/assess/src/qudag/tools/cli/tests/security/peer_security_test.rs, Syn(Error("cannot parse string into token stream"), "/home/assess/assess/src/qudag/tools/cli/tests/security/peer_security_test.rs") 
+    Scanning done
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/kem-0.3.0/README.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curve25519-dalek-4.1.3/docs/avx2-notes.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.5.3/README.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/crypto-common-0.2.2/README.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rand_core-0.10.1/README.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-2.2.3/README.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64ct-1.8.3/README.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hybrid-array-0.4.15/README.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/module-lattice-0.2.3/README.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/x25519-dalek-2.0.1/README.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curve25519-dalek-4.1.3/docs/parallel-formulas.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cpufeatures-0.3.1/README.md
+WARNING: Dependency file was never scanned: /home/assess/assess/src/qudag/target/debug/build/serde_core-0f394088023f3e87/out/private.rs
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/password-hash-0.5.0/README.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signature-2.2.0/README.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cmov-0.5.4/README.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curve25519-dalek-derive-0.1.1/README.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/chacha20poly1305-0.10.1/README.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/digest-0.11.3/README.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zeroize-1.9.0/README.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/curve25519-dalek-4.1.3/README.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aes-gcm-0.10.3/README.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keccak-0.2.2/README.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cc-1.4.5/src/detect_compiler_family.c
+WARNING: Dependency file was never scanned: /home/assess/assess/src/qudag/target/debug/build/serde-450c52c7ee7b70ee/out/private.rs
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ctutils-0.4.8/README.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sha3-0.11.0/README.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ml-kem-0.3.2/README.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/getrandom-0.4.3/README.md
+WARNING: Dependency file was never scanned: /home/assess/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/getrandom-0.3.4/README.md
+
+Metric output format: x/y=z%
+    x = safe code found in the crate
+    y = total code found in the crate
+    z = percentage of safe ratio as defined by x/y
+
+Symbols:
+    :) = No `unsafe` usage found, declares #![forbid(unsafe_code)]
+    ?  = No `unsafe` usage found, missing #![forbid(unsafe_code)]
+    !  = `unsafe` usage found
+
+Functions  Expressions  Impls  Traits  Methods  Dependency
+
+  136/136=100.00%  6012/6277=95.78%     89/91=97.80%        3/3=100.00%   242/253=95.65%  ?  qudag-crypto 0.6.0
+    0/0=100.00%  9433/9433=100.00%    12/12=100.00%       2/2=100.00%     6/6=100.00%  ?  ├── aes-gcm 0.10.3
+    0/0=100.00%   170/170=100.00%     16/16=100.00%       8/8=100.00%    28/28=100.00%  :) │   ├── aead 0.5.2
+   15/17=88.24%   805/1147=70.18%     81/83=97.59%        1/1=100.00%   154/161=95.65%  !  │   │   ├── arrayvec 0.7.8
+   25/25=100.00%  3352/3357=99.85%    330/330=100.00%     23/23=100.00%   742/742=100.00%  ?  │   │   │   ├── serde 1.0.229
+   12/12=100.00%  1575/1580=99.68%    230/230=100.00%     22/22=100.00%   368/368=100.00%  !  │   │   │   │   ├── serde_core 1.0.229
+  152/152=100.00%  5946/5946=100.00%    49/49=100.00%       0/0=100.00%   141/141=100.00%  ?  │   │   │   │   └── serde_derive 1.0.229
+  100/100=100.00%  3403/3417=99.59%    147/147=100.00%      3/3=100.00%   338/341=99.12%  !  │   │   │   │       ├── proc-macro2 1.0.107
+   12/12=100.00%  1733/1737=99.77%      0/0=100.00%        0/0=100.00%     0/0=100.00%  !  │   │   │   │       │   └── unicode-ident 1.0.24
+   25/25=100.00%   291/291=100.00%     74/74=100.00%      10/10=100.00%    75/75=100.00%  ?  │   │   │   │       ├── quote 1.0.47
+  100/100=100.00%  3403/3417=99.59%    147/147=100.00%      3/3=100.00%   338/341=99.12%  !  │   │   │   │       │   └── proc-macro2 1.0.107
+  830/830=100.00% 39410/39498=99.78%  2139/2142=99.86%     27/27=100.00%  2122/2124=99.91%  !  │   │   │   │       └── syn 3.0.5
+  100/100=100.00%  3403/3417=99.59%    147/147=100.00%      3/3=100.00%   338/341=99.12%  !  │   │   │   │           ├── proc-macro2 1.0.107
+   25/25=100.00%   291/291=100.00%     74/74=100.00%      10/10=100.00%    75/75=100.00%  ?  │   │   │   │           ├── quote 1.0.47
+   12/12=100.00%  1733/1737=99.77%      0/0=100.00%        0/0=100.00%     0/0=100.00%  !  │   │   │   │           └── unicode-ident 1.0.24
+    4/6=66.67%    96/133=72.18%      43/44=97.73%        6/6=100.00%    36/38=94.74%  !  │   │   │   └── zeroize 1.9.0
+   25/25=100.00%  3352/3357=99.85%    330/330=100.00%     23/23=100.00%   742/742=100.00%  ?  │   │   │       ├── serde 1.0.229
+    8/8=100.00%   282/282=100.00%      3/3=100.00%        0/0=100.00%     5/5=100.00%  :) │   │   │       └── zeroize_derive 1.5.0
+  100/100=100.00%  3403/3417=99.59%    147/147=100.00%      3/3=100.00%   338/341=99.12%  !  │   │   │           ├── proc-macro2 1.0.107
+   25/25=100.00%   291/291=100.00%     74/74=100.00%      10/10=100.00%    75/75=100.00%  ?  │   │   │           ├── quote 1.0.47
+  825/825=100.00% 38027/38114=99.77%  2045/2048=99.85%     26/26=100.00%  2034/2036=99.90%  !  │   │   │           └── syn 2.0.119
+  100/100=100.00%  3403/3417=99.59%    147/147=100.00%      3/3=100.00%   338/341=99.12%  !  │   │   │               ├── proc-macro2 1.0.107
+   25/25=100.00%   291/291=100.00%     74/74=100.00%      10/10=100.00%    75/75=100.00%  ?  │   │   │               ├── quote 1.0.47
+   12/12=100.00%  1733/1737=99.77%      0/0=100.00%        0/0=100.00%     0/0=100.00%  !  │   │   │               └── unicode-ident 1.0.24
+    0/0=100.00%    60/60=100.00%       7/7=100.00%       12/12=100.00%     5/5=100.00%  :) │   │   ├── crypto-common 0.1.7
+    1/2=50.00%   330/615=53.66%      47/67=70.15%        1/9=11.11%    66/71=92.96%  !  │   │   │   ├── generic-array 0.14.7
+   25/25=100.00%  3352/3357=99.85%    330/330=100.00%     23/23=100.00%   742/742=100.00%  ?  │   │   │   │   ├── serde 1.0.229
+    0/0=100.00%   589/589=100.00%   1552/1552=100.00%    61/61=100.00%   393/393=100.00%  :) │   │   │   │   ├── typenum 1.20.1
+    4/6=66.67%    96/133=72.18%      43/44=97.73%        6/6=100.00%    36/38=94.74%  !  │   │   │   │   └── zeroize 1.9.0
+   10/10=100.00%   541/543=99.63%      28/28=100.00%       6/6=100.00%    54/54=100.00%  !  │   │   │   ├── rand_core 0.6.4
+   41/47=87.23%   568/760=74.74%      11/12=91.67%        0/0=100.00%    13/16=81.25%  !  │   │   │   │   ├── getrandom 0.2.17
+    0/0=100.00%     0/0=100.00%        0/0=100.00%        0/0=100.00%     0/0=100.00%  ?  │   │   │   │   │   ├── cfg-if 1.0.4
+   59/152=38.82%  6023/6761=89.08%     51/61=83.61%        0/0=100.00%    17/118=14.41%  !  │   │   │   │   │   └── libc 0.2.189
+   25/25=100.00%  3352/3357=99.85%    330/330=100.00%     23/23=100.00%   742/742=100.00%  ?  │   │   │   │   └── serde 1.0.229
+    0/0=100.00%   589/589=100.00%   1552/1552=100.00%    61/61=100.00%   393/393=100.00%  :) │   │   │   └── typenum 1.20.1
+    1/2=50.00%   330/615=53.66%      47/67=70.15%        1/9=11.11%    66/71=92.96%  !  │   │   └── generic-array 0.14.7
+  107/150=71.33%  3617/4730=76.47%      0/0=100.00%        0/0=100.00%     0/0=100.00%  !  │   ├── aes 0.8.4
+    0/0=100.00%     0/0=100.00%        0/0=100.00%        0/0=100.00%     0/0=100.00%  ?  │   │   ├── cfg-if 1.0.4
+    2/2=100.00%   532/539=98.70%      32/32=100.00%      17/17=100.00%    27/27=100.00%  !  │   │   ├── cipher 0.4.4
+    0/0=100.00%    60/60=100.00%       7/7=100.00%       12/12=100.00%     5/5=100.00%  :) │   │   │   ├── crypto-common 0.1.7
+    0/0=100.00%   155/281=55.16%      26/26=100.00%       0/0=100.00%    44/47=93.62%  !  │   │   │   ├── inout 0.1.4
+    1/2=50.00%   330/615=53.66%      47/67=70.15%        1/9=11.11%    66/71=92.96%  !  │   │   │   │   └── generic-array 0.14.7
+    4/6=66.67%    96/133=72.18%      43/44=97.73%        6/6=100.00%    36/38=94.74%  !  │   │   │   └── zeroize 1.9.0
+    2/3=66.67%     3/15=20.00%        0/0=100.00%        0/0=100.00%     0/0=100.00%  ?  │   │   ├── cpufeatures 0.2.17
+    4/6=66.67%    96/133=72.18%      43/44=97.73%        6/6=100.00%    36/38=94.74%  !  │   │   └── zeroize 1.9.0
+    2/2=100.00%   532/539=98.70%      32/32=100.00%      17/17=100.00%    27/27=100.00%  !  │   ├── cipher 0.4.4
+    1/1=100.00%   407/407=100.00%     28/28=100.00%       1/1=100.00%    51/51=100.00%  :) │   ├── ctr 0.9.2
+    2/2=100.00%   532/539=98.70%      32/32=100.00%      17/17=100.00%    27/27=100.00%  !  │   │   └── cipher 0.4.4
+    0/0=100.00%    29/29=100.00%      10/10=100.00%       0/0=100.00%     6/6=100.00%  ?  │   ├── ghash 0.5.1
+    0/0=100.00%     0/0=100.00%        0/0=100.00%        0/0=100.00%     0/0=100.00%  ?  │   │   ├── opaque-debug 0.3.1
+    5/12=41.67%   847/1028=82.39%     53/53=100.00%       0/0=100.00%    41/43=95.35%  !  │   │   ├── polyval 0.6.2
+    0/0=100.00%     0/0=100.00%        0/0=100.00%        0/0=100.00%     0/0=100.00%  ?  │   │   │   ├── cfg-if 1.0.4
+    2/3=66.67%     3/15=20.00%        0/0=100.00%        0/0=100.00%     0/0=100.00%  ?  │   │   │   ├── cpufeatures 0.2.17
+    0/0=100.00%     0/0=100.00%        0/0=100.00%        0/0=100.00%     0/0=100.00%  ?  │   │   │   ├── opaque-debug 0.3.1
+    1/1=100.00%    48/49=97.96%        4/4=100.00%        3/3=100.00%     2/2=100.00%  !  │   │   │   ├── universal-hash 0.5.1
+    0/0=100.00%    60/60=100.00%       7/7=100.00%       12/12=100.00%     5/5=100.00%  :) │   │   │   │   ├── crypto-common 0.1.7
+    1/1=100.00%   209/217=96.31%      29/29=100.00%       5/5=100.00%    36/36=100.00%  !  │   │   │   │   └── subtle 2.6.1
+    4/6=66.67%    96/133=72.18%      43/44=97.73%        6/6=100.00%    36/38=94.74%  !  │   │   │   └── zeroize 1.9.0
+    4/6=66.67%    96/133=72.18%      43/44=97.73%        6/6=100.00%    36/38=94.74%  !  │   │   └── zeroize 1.9.0
+    1/1=100.00%   209/217=96.31%      29/29=100.00%       5/5=100.00%    36/36=100.00%  !  │   ├── subtle 2.6.1
+    4/6=66.67%    96/133=72.18%      43/44=97.73%        6/6=100.00%    36/38=94.74%  !  │   └── zeroize 1.9.0
+    3/4=75.00%   829/831=99.76%      34/34=100.00%       0/0=100.00%    70/70=100.00%  !  ├── argon2 0.5.3
+   11/11=100.00%  1564/1589=98.43%     32/32=100.00%       2/2=100.00%    64/64=100.00%  !  │   ├── base64ct 1.8.3
+   14/14=100.00%    86/106=81.13%       2/15=13.33%        2/3=66.67%     3/3=100.00%  !  │   ├── blake2 0.10.6
+    6/6=100.00%   651/651=100.00%     58/58=100.00%      21/21=100.00%    76/76=100.00%  :) │   │   └── digest 0.10.7
+    1/1=100.00%   225/241=93.36%       9/9=100.00%        2/2=100.00%    23/23=100.00%  !  │   │       ├── block-buffer 0.10.4
+    1/2=50.00%   330/615=53.66%      47/67=70.15%        1/9=11.11%    66/71=92.96%  !  │   │       │   └── generic-array 0.14.7
+    0/0=100.00%    60/60=100.00%       7/7=100.00%       12/12=100.00%     5/5=100.00%  :) │   │       ├── crypto-common 0.1.7
+    1/1=100.00%   209/217=96.31%      29/29=100.00%       5/5=100.00%    36/36=100.00%  !  │   │       └── subtle 2.6.1
+    2/3=66.67%     3/15=20.00%        0/0=100.00%        0/0=100.00%     0/0=100.00%  ?  │   ├── cpufeatures 0.2.17
+    3/3=100.00%   769/769=100.00%     64/64=100.00%       3/3=100.00%   127/127=100.00%  :) │   ├── password-hash 0.5.0
+   11/11=100.00%  1564/1589=98.43%     32/32=100.00%       2/2=100.00%    64/64=100.00%  !  │   │   ├── base64ct 1.8.3
+   10/10=100.00%   541/543=99.63%      28/28=100.00%       6/6=100.00%    54/54=100.00%  !  │   │   ├── rand_core 0.6.4
+    1/1=100.00%   209/217=96.31%      29/29=100.00%       5/5=100.00%    36/36=100.00%  !  │   │   └── subtle 2.6.1
+    4/6=66.67%    96/133=72.18%      43/44=97.73%        6/6=100.00%    36/38=94.74%  !  │   └── zeroize 1.9.0
+  159/243=65.43%  3467/7913=43.81%     48/48=100.00%       2/2=100.00%    94/94=100.00%  !  ├── blake3 1.8.7
+   15/17=88.24%   805/1147=70.18%     81/83=97.59%        1/1=100.00%   154/161=95.65%  !  │   ├── arrayvec 0.7.8
+    0/0=100.00%     0/0=100.00%        0/0=100.00%        0/0=100.00%     0/0=100.00%  ?  │   ├── cfg-if 1.0.4
+   76/86=88.37%   879/969=90.71%       2/2=100.00%        0/0=100.00%     2/2=100.00%  !  │   ├── constant_time_eq 0.4.2
+    2/3=66.67%     4/16=25.00%        0/0=100.00%        0/0=100.00%     0/0=100.00%  ?  │   ├── cpufeatures 0.3.1
+   10/10=100.00%   707/707=100.00%     69/69=100.00%      25/25=100.00%    75/75=100.00%  :) │   ├── digest 0.11.3
+    0/0=100.00%   242/315=76.83%      24/24=100.00%       4/4=100.00%    45/48=93.75%  !  │   │   ├── block-buffer 0.12.1
+    2/2=100.00%   286/415=68.92%      79/83=95.18%        7/8=87.50%   103/105=98.10%  !  │   │   │   ├── hybrid-array 0.4.15
+    8/8=100.00%   700/700=100.00%     81/81=100.00%      12/12=100.00%   149/149=100.00%  :) │   │   │   │   ├── ctutils 0.4.8
+   19/23=82.61%   622/658=94.53%      32/32=100.00%       2/2=100.00%    56/56=100.00%  !  │   │   │   │   │   ├── cmov 0.5.4
+    1/1=100.00%   209/217=96.31%      29/29=100.00%       5/5=100.00%    36/36=100.00%  !  │   │   │   │   │   └── subtle 2.6.1
+   25/25=100.00%  3352/3357=99.85%    330/330=100.00%     23/23=100.00%   742/742=100.00%  ?  │   │   │   │   ├── serde 1.0.229
+    1/1=100.00%   209/217=96.31%      29/29=100.00%       5/5=100.00%    36/36=100.00%  !  │   │   │   │   ├── subtle 2.6.1
+    0/0=100.00%   589/589=100.00%   1552/1552=100.00%    61/61=100.00%   393/393=100.00%  :) │   │   │   │   ├── typenum 1.20.1
+  134/146=91.78%  2264/2728=82.99%    218/292=74.66%      37/66=56.06%   260/297=87.54%  !  │   │   │   │   ├── zerocopy 0.8.57
+   90/91=98.90%  3910/3976=98.34%     43/269=15.99%       8/8=100.00%   387/387=100.00%  ?  │   │   │   │   │   └── zerocopy-derive 0.8.57
+  100/100=100.00%  3403/3417=99.59%    147/147=100.00%      3/3=100.00%   338/341=99.12%  !  │   │   │   │   │       ├── proc-macro2 1.0.107
+   25/25=100.00%   291/291=100.00%     74/74=100.00%      10/10=100.00%    75/75=100.00%  ?  │   │   │   │   │       ├── quote 1.0.47
+  825/825=100.00% 38027/38114=99.77%  2045/2048=99.85%     26/26=100.00%  2034/2036=99.90%  !  │   │   │   │   │       └── syn 2.0.119
+    4/6=66.67%    96/133=72.18%      43/44=97.73%        6/6=100.00%    36/38=94.74%  !  │   │   │   │   └── zeroize 1.9.0
+    4/6=66.67%    96/133=72.18%      43/44=97.73%        6/6=100.00%    36/38=94.74%  !  │   │   │   └── zeroize 1.9.0
+    0/0=100.00%    74/74=100.00%      17/17=100.00%      18/18=100.00%    13/13=100.00%  :) │   │   ├── crypto-common 0.2.2
+   79/86=91.86%   751/1000=75.10%     19/19=100.00%       1/1=100.00%    23/23=100.00%  !  │   │   │   ├── getrandom 0.4.3
+    0/0=100.00%     0/0=100.00%        0/0=100.00%        0/0=100.00%     0/0=100.00%  ?  │   │   │   │   ├── cfg-if 1.0.4
+   59/152=38.82%  6023/6761=89.08%     51/61=83.61%        0/0=100.00%    17/118=14.41%  !  │   │   │   │   ├── libc 0.2.189
+    6/6=100.00%   318/318=100.00%     24/24=100.00%      10/10=100.00%    38/38=100.00%  ?  │   │   │   │   └── rand_core 0.10.1
+    2/2=100.00%   286/415=68.92%      79/83=95.18%        7/8=87.50%   103/105=98.10%  !  │   │   │   ├── hybrid-array 0.4.15
+    6/6=100.00%   318/318=100.00%     24/24=100.00%      10/10=100.00%    38/38=100.00%  ?  │   │   │   └── rand_core 0.10.1
+    8/8=100.00%   700/700=100.00%     81/81=100.00%      12/12=100.00%   149/149=100.00%  :) │   │   ├── ctutils 0.4.8
+    4/6=66.67%    96/133=72.18%      43/44=97.73%        6/6=100.00%    36/38=94.74%  !  │   │   └── zeroize 1.9.0
+   54/61=88.52%  1363/1929=70.66%     70/75=93.33%        4/4=100.00%   189/219=86.30%  ?  │   ├── rayon-core 1.13.0
+    0/0=100.00%   888/1355=65.54%     18/24=75.00%        0/0=100.00%    43/49=87.76%  ?  │   │   ├── crossbeam-deque 0.8.8
+   21/24=87.50%   795/1229=64.69%     81/92=88.04%        4/4=100.00%   143/172=83.14%  ?  │   │   │   ├── crossbeam-epoch 0.9.21
+   18/23=78.26%   821/895=91.73%      69/85=81.18%        1/1=100.00%   108/111=97.30%  ?  │   │   │   │   └── crossbeam-utils 0.8.23
+   18/23=78.26%   821/895=91.73%      69/85=81.18%        1/1=100.00%   108/111=97.30%  ?  │   │   │   └── crossbeam-utils 0.8.23
+   18/23=78.26%   821/895=91.73%      69/85=81.18%        1/1=100.00%   108/111=97.30%  ?  │   │   └── crossbeam-utils 0.8.23
+   25/25=100.00%  3352/3357=99.85%    330/330=100.00%     23/23=100.00%   742/742=100.00%  ?  │   ├── serde 1.0.229
+    4/6=66.67%    96/133=72.18%      43/44=97.73%        6/6=100.00%    36/38=94.74%  !  │   └── zeroize 1.9.0
+    0/0=100.00%   113/113=100.00%      8/8=100.00%        0/0=100.00%     9/9=100.00%  ?  ├── chacha20poly1305 0.10.1
+    0/0=100.00%   170/170=100.00%     16/16=100.00%       8/8=100.00%    28/28=100.00%  :) │   ├── aead 0.5.2
+    4/17=23.53%   311/1153=26.97%     34/34=100.00%       0/0=100.00%    22/22=100.00%  !  │   ├── chacha20 0.9.1
+    0/0=100.00%     0/0=100.00%        0/0=100.00%        0/0=100.00%     0/0=100.00%  ?  │   │   ├── cfg-if 1.0.4
+    2/2=100.00%   532/539=98.70%      32/32=100.00%      17/17=100.00%    27/27=100.00%  !  │   │   ├── cipher 0.4.4
+    2/3=66.67%     3/15=20.00%        0/0=100.00%        0/0=100.00%     0/0=100.00%  ?  │   │   └── cpufeatures 0.2.17
+    2/2=100.00%   532/539=98.70%      32/32=100.00%      17/17=100.00%    27/27=100.00%  !  │   ├── cipher 0.4.4
+    6/11=54.55%  1049/2024=51.83%     42/42=100.00%       0/0=100.00%    41/53=77.36%  !  │   ├── poly1305 0.8.0
+    2/3=66.67%     3/15=20.00%        0/0=100.00%        0/0=100.00%     0/0=100.00%  ?  │   │   ├── cpufeatures 0.2.17
+    0/0=100.00%     0/0=100.00%        0/0=100.00%        0/0=100.00%     0/0=100.00%  ?  │   │   ├── opaque-debug 0.3.1
+    1/1=100.00%    48/49=97.96%        4/4=100.00%        3/3=100.00%     2/2=100.00%  !  │   │   ├── universal-hash 0.5.1
+    4/6=66.67%    96/133=72.18%      43/44=97.73%        6/6=100.00%    36/38=94.74%  !  │   │   └── zeroize 1.9.0
+    4/6=66.67%    96/133=72.18%      43/44=97.73%        6/6=100.00%    36/38=94.74%  !  │   └── zeroize 1.9.0
+   69/71=97.18% 16681/17487=95.39%   302/302=100.00%      7/7=100.00%   484/484=100.00%  !  ├── curve25519-dalek 4.1.3
+    0/0=100.00%     0/0=100.00%        0/0=100.00%        0/0=100.00%     0/0=100.00%  ?  │   ├── cfg-if 1.0.4
+    2/3=66.67%     3/15=20.00%        0/0=100.00%        0/0=100.00%     0/0=100.00%  ?  │   ├── cpufeatures 0.2.17
+   14/14=100.00%   351/351=100.00%      8/8=100.00%        0/0=100.00%    11/11=100.00%  ?  │   ├── curve25519-dalek-derive 0.1.1
+  100/100=100.00%  3403/3417=99.59%    147/147=100.00%      3/3=100.00%   338/341=99.12%  !  │   │   ├── proc-macro2 1.0.107
+   25/25=100.00%   291/291=100.00%     74/74=100.00%      10/10=100.00%    75/75=100.00%  ?  │   │   ├── quote 1.0.47
+  825/825=100.00% 38027/38114=99.77%  2045/2048=99.85%     26/26=100.00%  2034/2036=99.90%  !  │   │   └── syn 2.0.119
+    6/6=100.00%   651/651=100.00%     58/58=100.00%      21/21=100.00%    76/76=100.00%  :) │   ├── digest 0.10.7
+   10/10=100.00%   541/543=99.63%      28/28=100.00%       6/6=100.00%    54/54=100.00%  !  │   ├── rand_core 0.6.4
+   25/25=100.00%  3352/3357=99.85%    330/330=100.00%     23/23=100.00%   742/742=100.00%  ?  │   ├── serde 1.0.229
+    1/1=100.00%   209/217=96.31%      29/29=100.00%       5/5=100.00%    36/36=100.00%  !  │   ├── subtle 2.6.1
+    4/6=66.67%    96/133=72.18%      43/44=97.73%        6/6=100.00%    36/38=94.74%  !  │   └── zeroize 1.9.0
+   17/17=100.00%   878/878=100.00%     73/73=100.00%       0/0=100.00%   110/110=100.00%  ?  ├── ed25519-dalek 2.2.0
+   69/71=97.18% 16681/17487=95.39%   302/302=100.00%      7/7=100.00%   484/484=100.00%  !  │   ├── curve25519-dalek 4.1.3
+    0/0=100.00%   299/299=100.00%     36/36=100.00%       0/0=100.00%    45/45=100.00%  :) │   ├── ed25519 2.2.3
+   25/25=100.00%  3352/3357=99.85%    330/330=100.00%     23/23=100.00%   742/742=100.00%  ?  │   │   ├── serde 1.0.229
+    0/0=100.00%    69/69=100.00%      14/14=100.00%      14/14=100.00%    15/15=100.00%  :) │   │   ├── signature 2.2.0
+    6/6=100.00%   651/651=100.00%     58/58=100.00%      21/21=100.00%    76/76=100.00%  :) │   │   │   ├── digest 0.10.7
+   10/10=100.00%   541/543=99.63%      28/28=100.00%       6/6=100.00%    54/54=100.00%  !  │   │   │   └── rand_core 0.6.4
+    4/6=66.67%    96/133=72.18%      43/44=97.73%        6/6=100.00%    36/38=94.74%  !  │   │   └── zeroize 1.9.0
+   10/10=100.00%   541/543=99.63%      28/28=100.00%       6/6=100.00%    54/54=100.00%  !  │   ├── rand_core 0.6.4
+   25/25=100.00%  3352/3357=99.85%    330/330=100.00%     23/23=100.00%   742/742=100.00%  ?  │   ├── serde 1.0.229
+   42/60=70.00%  1020/1727=59.06%     16/16=100.00%       0/0=100.00%    10/10=100.00%  !  │   ├── sha2 0.10.9
+    0/0=100.00%     0/0=100.00%        0/0=100.00%        0/0=100.00%     0/0=100.00%  ?  │   │   ├── cfg-if 1.0.4
+    2/3=66.67%     3/15=20.00%        0/0=100.00%        0/0=100.00%     0/0=100.00%  ?  │   │   ├── cpufeatures 0.2.17
+    6/6=100.00%   651/651=100.00%     58/58=100.00%      21/21=100.00%    76/76=100.00%  :) │   │   └── digest 0.10.7
+    0/0=100.00%    69/69=100.00%      14/14=100.00%      14/14=100.00%    15/15=100.00%  :) │   ├── signature 2.2.0
+    1/1=100.00%   209/217=96.31%      29/29=100.00%       5/5=100.00%    36/36=100.00%  !  │   ├── subtle 2.6.1
+    4/6=66.67%    96/133=72.18%      43/44=97.73%        6/6=100.00%    36/38=94.74%  !  │   └── zeroize 1.9.0
+   14/14=100.00%   259/259=100.00%      8/8=100.00%        2/2=100.00%    11/11=100.00%  ?  ├── hex 0.4.3
+   25/25=100.00%  3352/3357=99.85%    330/330=100.00%     23/23=100.00%   742/742=100.00%  ?  │   └── serde 1.0.229
+    3/3=100.00%   146/146=100.00%     11/11=100.00%       2/2=100.00%    22/22=100.00%  :) ├── hkdf 0.12.4
+    1/1=100.00%   146/146=100.00%     21/21=100.00%       0/0=100.00%    15/15=100.00%  :) │   └── hmac 0.12.1
+    6/6=100.00%   651/651=100.00%     58/58=100.00%      21/21=100.00%    76/76=100.00%  :) │       └── digest 0.10.7
+   11/11=100.00%    21/28=75.00%        2/3=66.67%         1/1=100.00%     2/2=100.00%  !  ├── lazy_static 1.5.0
+   19/19=100.00%   979/979=100.00%     59/59=100.00%       9/9=100.00%    63/63=100.00%  ?  ├── ml-kem 0.3.2
+    2/2=100.00%   286/415=68.92%      79/83=95.18%        7/8=87.50%   103/105=98.10%  !  │   ├── hybrid-array 0.4.15
+    0/0=100.00%    25/25=100.00%       2/2=100.00%        6/6=100.00%     2/2=100.00%  :) │   ├── kem 0.3.0
+    0/0=100.00%    74/74=100.00%      17/17=100.00%      18/18=100.00%    13/13=100.00%  :) │   │   ├── crypto-common 0.2.2
+    6/6=100.00%   318/318=100.00%     24/24=100.00%      10/10=100.00%    38/38=100.00%  ?  │   │   └── rand_core 0.10.1
+    8/8=100.00%   396/396=100.00%     59/59=100.00%       8/8=100.00%    57/57=100.00%  ?  │   ├── module-lattice 0.2.3
+    8/8=100.00%   700/700=100.00%     81/81=100.00%      12/12=100.00%   149/149=100.00%  :) │   │   ├── ctutils 0.4.8
+    2/2=100.00%   286/415=68.92%      79/83=95.18%        7/8=87.50%   103/105=98.10%  !  │   │   ├── hybrid-array 0.4.15
+   18/18=100.00%   586/586=100.00%     44/44=100.00%      56/56=100.00%    45/45=100.00%  ?  │   │   ├── num-traits 0.2.19
+    4/6=66.67%    96/133=72.18%      43/44=97.73%        6/6=100.00%    36/38=94.74%  !  │   │   └── zeroize 1.9.0
+    6/6=100.00%   318/318=100.00%     24/24=100.00%      10/10=100.00%    38/38=100.00%  ?  │   ├── rand_core 0.10.1
+    1/1=100.00%   148/148=100.00%     22/22=100.00%       0/0=100.00%    14/14=100.00%  :) │   ├── sha3 0.11.0
+   10/10=100.00%   707/707=100.00%     69/69=100.00%      25/25=100.00%    75/75=100.00%  :) │   │   ├── digest 0.11.3
+    2/8=25.00%   176/417=42.21%       7/7=100.00%        3/3=100.00%    18/18=100.00%  !  │   │   └── keccak 0.2.2
+    0/0=100.00%     0/0=100.00%        0/0=100.00%        0/0=100.00%     0/0=100.00%  ?  │   │       ├── cfg-if 1.0.4
+    2/2=100.00%   286/415=68.92%      79/83=95.18%        7/8=87.50%   103/105=98.10%  !  │   │       └── hybrid-array 0.4.15
+    4/6=66.67%    96/133=72.18%      43/44=97.73%        6/6=100.00%    36/38=94.74%  !  │   └── zeroize 1.9.0
+   21/21=100.00%     9/9=100.00%        0/0=100.00%        0/0=100.00%     0/0=100.00%  ?  ├── pqcrypto-hqc 0.2.2
+   59/152=38.82%  6023/6761=89.08%     51/61=83.61%        0/0=100.00%    17/118=14.41%  !  │   ├── libc 0.2.189
+    0/1=0.00%     0/3=0.00%          0/0=100.00%        0/0=100.00%     0/0=100.00%  !  │   ├── pqcrypto-internals 0.2.11
+   73/89=82.02%   763/1096=69.62%     18/18=100.00%       1/1=100.00%    18/18=100.00%  !  │   │   ├── getrandom 0.3.4
+    0/0=100.00%     0/0=100.00%        0/0=100.00%        0/0=100.00%     0/0=100.00%  ?  │   │   │   ├── cfg-if 1.0.4
+   59/152=38.82%  6023/6761=89.08%     51/61=83.61%        0/0=100.00%    17/118=14.41%  !  │   │   │   └── libc 0.2.189
+   59/152=38.82%  6023/6761=89.08%     51/61=83.61%        0/0=100.00%    17/118=14.41%  !  │   │   └── libc 0.2.189
+    0/0=100.00%     5/5=100.00%        4/4=100.00%        8/8=100.00%     2/2=100.00%  ?  │   ├── pqcrypto-traits 0.3.5
+   25/25=100.00%  3352/3357=99.85%    330/330=100.00%     23/23=100.00%   742/742=100.00%  ?  │   └── serde 1.0.229
+   36/36=100.00%   351/351=100.00%     12/12=100.00%       0/0=100.00%    18/18=100.00%  ?  ├── pqcrypto-mldsa 0.1.2
+   59/152=38.82%  6023/6761=89.08%     51/61=83.61%        0/0=100.00%    17/118=14.41%  !  │   ├── libc 0.2.189
+   28/28=100.00%   767/767=100.00%      3/3=100.00%        0/0=100.00%     4/4=100.00%  ?  │   ├── paste 1.0.15
+    0/1=0.00%     0/3=0.00%          0/0=100.00%        0/0=100.00%     0/0=100.00%  !  │   ├── pqcrypto-internals 0.2.11
+    0/0=100.00%     5/5=100.00%        4/4=100.00%        8/8=100.00%     2/2=100.00%  ?  │   ├── pqcrypto-traits 0.3.5
+   25/25=100.00%  3352/3357=99.85%    330/330=100.00%     23/23=100.00%   742/742=100.00%  ?  │   └── serde 1.0.229
+    0/0=100.00%     5/5=100.00%        4/4=100.00%        8/8=100.00%     2/2=100.00%  ?  ├── pqcrypto-traits 0.3.5
+   16/16=100.00%  1320/1352=97.63%     93/94=98.94%       18/18=100.00%   141/141=100.00%  !  ├── rand 0.8.8
+   59/152=38.82%  6023/6761=89.08%     51/61=83.61%        0/0=100.00%    17/118=14.41%  !  │   ├── libc 0.2.189
+    5/5=100.00%   315/315=100.00%      6/6=100.00%        0/0=100.00%    13/13=100.00%  ?  │   ├── rand_chacha 0.3.1
+   11/13=84.62%   865/1545=55.99%    209/209=100.00%     33/33=100.00%   204/229=89.08%  !  │   │   ├── ppv-lite86 0.2.21
+  134/146=91.78%  2264/2728=82.99%    218/292=74.66%      37/66=56.06%   260/297=87.54%  !  │   │   │   └── zerocopy 0.8.57
+   10/10=100.00%   541/543=99.63%      28/28=100.00%       6/6=100.00%    54/54=100.00%  !  │   │   ├── rand_core 0.6.4
+   25/25=100.00%  3352/3357=99.85%    330/330=100.00%     23/23=100.00%   742/742=100.00%  ?  │   │   └── serde 1.0.229
+   10/10=100.00%   541/543=99.63%      28/28=100.00%       6/6=100.00%    54/54=100.00%  !  │   ├── rand_core 0.6.4
+   25/25=100.00%  3352/3357=99.85%    330/330=100.00%     23/23=100.00%   742/742=100.00%  ?  │   └── serde 1.0.229
+   10/10=100.00%   541/543=99.63%      28/28=100.00%       6/6=100.00%    54/54=100.00%  !  ├── rand_core 0.6.4
+   25/25=100.00%  3352/3357=99.85%    330/330=100.00%     23/23=100.00%   742/742=100.00%  ?  ├── serde 1.0.229
+   42/60=70.00%  1020/1727=59.06%     16/16=100.00%       0/0=100.00%    10/10=100.00%  !  ├── sha2 0.10.9
+    8/8=100.00%   200/200=100.00%      4/4=100.00%        0/0=100.00%     6/6=100.00%  :) ├── sha3 0.10.9
+    6/6=100.00%   651/651=100.00%     58/58=100.00%      21/21=100.00%    76/76=100.00%  :) │   ├── digest 0.10.7
+    5/6=83.33%    35/37=94.59%        0/0=100.00%        1/1=100.00%     0/0=100.00%  !  │   ├── keccak 0.1.6
+    4/6=66.67%    96/133=72.18%      43/44=97.73%        6/6=100.00%    36/38=94.74%  !  │   └── zeroize 1.9.0
+    1/1=100.00%   209/217=96.31%      29/29=100.00%       5/5=100.00%    36/36=100.00%  !  ├── subtle 2.6.1
+   35/35=100.00%    21/21=100.00%      25/25=100.00%       6/6=100.00%    16/16=100.00%  ?  ├── thiserror 1.0.69
+   32/32=100.00%  2173/2173=100.00%    21/21=100.00%       1/1=100.00%    34/34=100.00%  ?  │   └── thiserror-impl 1.0.69
+  100/100=100.00%  3403/3417=99.59%    147/147=100.00%      3/3=100.00%   338/341=99.12%  !  │       ├── proc-macro2 1.0.107
+   25/25=100.00%   291/291=100.00%     74/74=100.00%      10/10=100.00%    75/75=100.00%  ?  │       ├── quote 1.0.47
+  825/825=100.00% 38027/38114=99.77%  2045/2048=99.85%     26/26=100.00%  2034/2036=99.90%  !  │       └── syn 2.0.119
+   22/22=100.00%  1023/1040=98.37%    143/144=99.31%       5/5=100.00%   202/202=100.00%  !  ├── tracing 0.1.44
+   66/66=100.00%    70/261=26.82%      93/93=100.00%      17/17=100.00%    42/44=95.45%  !  │   ├── pin-project-lite 0.2.17
+   84/85=98.82%  1057/1057=100.00%    26/26=100.00%       0/0=100.00%    29/29=100.00%  ?  │   ├── tracing-attributes 0.1.31
+  100/100=100.00%  3403/3417=99.59%    147/147=100.00%      3/3=100.00%   338/341=99.12%  !  │   │   ├── proc-macro2 1.0.107
+   25/25=100.00%   291/291=100.00%     74/74=100.00%      10/10=100.00%    75/75=100.00%  ?  │   │   ├── quote 1.0.47
+  825/825=100.00% 38027/38114=99.77%  2045/2048=99.85%     26/26=100.00%  2034/2036=99.90%  !  │   │   └── syn 2.0.119
+   18/18=100.00%  1503/1601=93.88%    159/164=96.95%       6/6=100.00%   313/315=99.37%  !  │   └── tracing-core 0.1.36
+   21/21=100.00%   720/848=84.91%      53/62=85.48%        0/0=100.00%   113/118=95.76%  !  │       └── once_cell 1.21.4
+    3/3=100.00%    83/83=100.00%      13/13=100.00%       0/0=100.00%    27/27=100.00%  ?  ├── x25519-dalek 2.0.1
+   69/71=97.18% 16681/17487=95.39%   302/302=100.00%      7/7=100.00%   484/484=100.00%  !  │   ├── curve25519-dalek 4.1.3
+   10/10=100.00%   541/543=99.63%      28/28=100.00%       6/6=100.00%    54/54=100.00%  !  │   ├── rand_core 0.6.4
+   25/25=100.00%  3352/3357=99.85%    330/330=100.00%     23/23=100.00%   742/742=100.00%  ?  │   ├── serde 1.0.229
+    4/6=66.67%    96/133=72.18%      43/44=97.73%        6/6=100.00%    36/38=94.74%  !  │   └── zeroize 1.9.0
+    4/6=66.67%    96/133=72.18%      43/44=97.73%        6/6=100.00%    36/38=94.74%  !  └── zeroize 1.9.0
+
+ 3803/4158=91.46% 181641/197384=92.02%  9879/10293=95.98%   606/645=93.95% 11315/11612=97.44%
+
+error: Found 30 warnings

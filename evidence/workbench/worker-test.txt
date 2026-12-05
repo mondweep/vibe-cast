@@ -1,0 +1,11 @@
+✔ current and archived browser imports keep their release on a custom origin (20.970363ms)
+✔ root and embed stay isolated and the pinned accelerator can control root (0.897434ms)
+✔ a guest package cache miss verifies the complete release before serving a range (5.282719ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 84.109566
