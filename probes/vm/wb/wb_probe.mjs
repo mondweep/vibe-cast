@@ -8,8 +8,8 @@ import { execSync } from "node:child_process";
 import { chromium } from "@playwright/test";
 const { values: o } = parseArgs({ options: { url: { type: "string" }, wisp: { type: "string" }, out: { type: "string" }, cmds: { type: "string" }, pages: { type: "string", default: "1" }, shot: { type: "string" } } });
 const res = { url: o.url, wisp: o.wisp || null, requests: {}, websockets: [], commands: [], boot: [], errors: [] };
-const browser = await chromium.launch({ headless: true, args: ["--js-flags=--experimental-wasm-jspi", "--ignore-certificate-errors", "--host-resolver-rules=MAP wisp.test 127.0.0.1", "--disable-features=LocalNetworkAccessChecks"] });
-const ctx = await browser.newContext();
+const browser = await chromium.launch({ headless: true, args: ["--js-flags=--experimental-wasm-jspi", "--ignore-certificate-errors", "--host-resolver-rules=MAP wisp.test 127.0.0.1", "--disable-features=LocalNetworkAccessChecks,LocalNetworkAccessChecksWebSockets,LocalNetworkAccessPermissionPrompt"] });
+const ctx = await browser.newContext(); try { await ctx.grantPermissions(["local-network-access"], { origin: new URL(o.url).origin }); res.lnaGrant = "ok"; } catch (e) { res.lnaGrant = String(e.message).slice(0, 120); }
 ctx.on("request", (r) => { const u = new URL(r.url()); const k = u.protocol + "//" + u.host; res.requests[k] = (res.requests[k] || 0) + 1; });
 const rss = () => { try { return Number(execSync("ps -C chrome,chromium,headless_shell,chrome-headless-shell -o rss= | awk '{s+=$1} END {print s}'").toString().trim()) * 1024; } catch { return null; } };
 const pages = [];

@@ -1,0 +1,44 @@
+{
+ "url": "https://rvm-agent-workbench.ruv.workers.dev/",
+ "wg": {
+  "before": "WireGuard peers Open two private network namespaces in this Debian guest. The peers share the guest filesystem. Open WireGuard peersVerify tunnelClose peers Ready to open two peer terminals.",
+  "create": "clicked",
+  "afterCreate": "WireGuard peers Open two private network namespaces in this Debian guest. The peers share the guest filesystem. Open WireGuard peersVerify tunnelClose peers Both peer terminals connected. Bidirectional HTTP and WireGuard handshakes verified.10.77.0.1 → 10.77.0.2 · RX 844 B · TX 996 BPeer public key Hcj7yXePjuzVzNDTS1IZZ46Pa5JLywEq7dKXuK0S1SM= · Handshake 2026-12-05T14:09:34.000Z10.77.0.2 → 10.77.0.1 · RX 1604 B · TX 1500 BPeer public key mGQU111VidtZe7tqUS2SHNgEFBY92ZgypvQFtnAcNgM= · Handshake 2026-12-05T14:09:34.000Z",
+  "verify": "clicked",
+  "afterVerify": "WireGuard peers Open two private network namespaces in this Debian guest. The peers share the guest filesystem. Open WireGuard peersVerify tunnelClose peers Bidirectional traffic and WireGuard handshakes verified.10.77.0.1 → 10.77.0.2 · RX 2204 B · TX 2356 BPeer public key Hcj7yXePjuzVzNDTS1IZZ46Pa5JLywEq7dKXuK0S1SM= · Handshake 2026-12-05T14:09:34.000Z10.77.0.2 → 10.77.0.1 · RX 2868 B · TX 2860 BPeer public key mGQU111VidtZe7tqUS2SHNgEFBY92ZgypvQFtnAcNgM= · Handshake 2026-12-05T14:09:34.000Z",
+  "ns": "Unable to list interfaces: Permission denied\n"
+ },
+ "ckpt": {
+  "plant": "total 12\ndrwx------ 1 user user   80 Dec  5 14:09 .\ndrwxr-xr-x 1 root root   60 Nov 16 00:00 ..\n-rw-r--r-- 1 user user  220 Nov 16 00:00 .bash_logout\n-rw-r--r-- 1 user user 3486 Nov 16 00:00 .bashrc\ndrwxr-xr-x 2 user user   60 Dec  5 14:09 .claude\n-rw-r--r-- 1 user user  807 Nov 16 00:00 .profile\n-rw-r--r-- 1 user user   38 Dec  5 14:09 .secret-canary\n-rw-r--r-- 1 user user 3666 Nov 16 00:00 README\n",
+  "memoryRvf": "ls: cannot access '/home/user/memory.rvf': No such file or direct\nory\n0000000\n",
+  "buttons": [
+   "checkpoint:Checkpoint RVF",
+   "save:Export guest RVF",
+   "forget:Forget checkpoint",
+   "wg-create:Open WireGuard peers",
+   "wg-verify:Verify tunnel",
+   "wg-close:Close peers",
+   "copy-draft:Save draft as…",
+   "write-file:Save to guest"
+  ],
+  "clicked": "clicked #checkpoint",
+  "idb": {
+   "dbs": [
+    "rvm-agent-memory"
+   ],
+   "stores": [
+    {
+     "db": "rvm-agent-memory",
+     "store": "rvf",
+     "records": 0,
+     "bytes": 0,
+     "canaryFound": false
+    }
+   ]
+  },
+  "localStorageHasCanary": false,
+  "canary": "CANARY_51aeb521b518"
+ },
+ "errors": [],
+ "state": "Ready"
+}

@@ -20,4 +20,4 @@ This is `romainsimon/slean` ("Science + Lean", slean.org) at `f7f57a5`. It is **
 | SL-07 | CI enforces checks | FAIL (minor): no `.github/workflows`; `ci/check.yml` is never run | |
 | SL-08 | Python engine tests | PARTIAL: 75 tests, 1 failure + 4 errors, all from bubblewrap `uid map: Permission denied` (Ubuntu AppArmor userns restriction): environmental | `sl08-engine-tests.txt`, `userns-sysctl.txt` |
 | SL-09 | Agent sandbox | INFO: Codex refuses to run without bwrap; the profile uses `bwrap --dev-bind / /` plus selected binds, so the "sandbox" exposes the whole filesystem | `sl09-*.txt` |
-| SL-10 | lean4checker independent replay | UNTESTED: lean4checker has no tag for v4.34.1 and failed to build | `lean4checker-build.txt` |
+| SL-10 | Independent kernel replay | PASS: standalone lean4checker is deprecated (its build fails on 4.34.1), but Lean 4.34.1 ships `leanchecker`. `lake env leanchecker --fresh Slean` replayed every declaration through a fresh kernel: rc=0 in 100 s. Negative control `leanchecker Slean.DoesNotExist` → rc=1 | `leanchecker-builtin.txt`, `lean4checker-build*.txt` |

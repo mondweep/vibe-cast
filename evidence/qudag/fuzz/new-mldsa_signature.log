@@ -53,3 +53,7 @@ INFO: A corpus is not provided, starting from an empty corpus
 #67108864	pulse  cov: 40 ft: 40 corp: 1/1b lim: 65536 exec/s: 154628 rss: 424Mb
 #134217728	pulse  cov: 40 ft: 40 corp: 1/1b lim: 65536 exec/s: 159214 rss: 424Mb
 #268435456	pulse  cov: 40 ft: 40 corp: 1/1b lim: 65536 exec/s: 161708 rss: 424Mb
+#536870912	pulse  cov: 40 ft: 40 corp: 1/1b lim: 65536 exec/s: 161903 rss: 424Mb
+#1073741824	pulse  cov: 40 ft: 40 corp: 1/1b lim: 65536 exec/s: 158228 rss: 425Mb
+#1141246717	DONE   cov: 40 ft: 40 corp: 1/1b lim: 65536 exec/s: 158484 rss: 425Mb
+Done 1141246717 runs in 7201 second(s)

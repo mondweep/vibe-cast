@@ -1,0 +1,5 @@
+  Declaration → Except Kernel.Exception Kernel.Environment
+Some required targets logged failures:
+- Lean4CheckerTests.AddFalse
+- Lean4Checker.Replay
+error: build failed

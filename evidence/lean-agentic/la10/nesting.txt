@@ -1,0 +1,20 @@
+paren n=10 -> ok in 21.494µs
+paren n=1000 -> ok in 1.353442ms
+paren n=10000 -> CRASH status=ExitStatus(unix_wait_status(134)) thread 'main' (2263740) has overflowed its stack
+paren n=100000 -> CRASH status=ExitStatus(unix_wait_status(134)) thread 'main' (2263746) has overflowed its stack
+paren n=1000000 -> CRASH status=ExitStatus(unix_wait_status(134)) thread 'main' (2263752) has overflowed its stack
+lambda n=10 -> ok in 25.357µs
+lambda n=1000 -> ok in 1.17301ms
+lambda n=10000 -> CRASH status=ExitStatus(unix_wait_status(134)) thread 'main' (2263760) has overflowed its stack
+lambda n=100000 -> CRASH status=ExitStatus(unix_wait_status(134)) thread 'main' (2263766) has overflowed its stack
+lambda n=1000000 -> CRASH status=ExitStatus(unix_wait_status(134)) thread 'main' (2263774) has overflowed its stack
+arrow n=10 -> ok in 16.519µs
+arrow n=1000 -> ok in 303.74µs
+arrow n=10000 -> ok in 2.915683ms
+arrow n=100000 -> ok in 30.489424ms
+arrow n=1000000 -> CRASH status=ExitStatus(unix_wait_status(134)) thread 'main' (2263784) has overflowed its stack
+unclosed n=10 -> err in 23.521µs
+unclosed n=1000 -> err in 1.19851ms
+unclosed n=10000 -> CRASH status=ExitStatus(unix_wait_status(134)) thread 'main' (2263792) has overflowed its stack
+unclosed n=100000 -> CRASH status=ExitStatus(unix_wait_status(134)) thread 'main' (2263839) has overflowed its stack
+unclosed n=1000000 -> CRASH status=ExitStatus(unix_wait_status(134)) thread 'main' (2263911) has overflowed its stack

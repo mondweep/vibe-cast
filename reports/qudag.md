@@ -23,7 +23,7 @@ The **post-quantum primitives are real and correct**: ML-KEM-768 and ML-DSA-65 i
 | QD-09 | MCP tools | FAIL (critical): `crypto.verify` with a random signature returns `valid: true`; `crypto.encrypt` returns base64 of `ENCRYPTED[ml-kem-768]:<plaintext>`; `keygen` returns the same keypair every call; `network.peers/stats/discover` return fabricated data; `system.command whoami` returns a fake `qudag-user`; vault tools unavailable | `mcp-transcript.jsonl`, `mcp-probe.txt` |
 | QD-10 | Memory safety | PARTIAL: Miri can't run (unsupported `clock_gettime` in dag; PQClean FFI in crypto). 75 `unsafe` blocks, 1,583 `unwrap/expect`. cargo-geiger (crypto): 92% of reachable code is safe Rust | `static/miri-*`, `static/counts.txt` |
 | QD-11 | Performance figures in README | PARTIAL: measured ML-KEM-768 keygen 55 µs, encaps 52 µs, decaps 65 µs; ML-DSA-65 keygen 48 µs, sign 117–390 µs. "Cached keygen" (2 µs / 48 ns) just returns a cached key | `qd11-*` |
-| QD-12 | Fuzzing | PARTIAL: 7 of the 9 existing fuzz targets fail to compile (unresolved imports); the other 2 (serialization, protocol) ran without crashes. 7 new targets (net envelope, transport frame, protocol message, DAG vertex, onion layer, ML-KEM ciphertext, ML-DSA signature) were fuzzed for 2 h on 22 cores: see `fuzz/` | `fuzz/` |
+| QD-12 | Fuzzing | PARTIAL: 7 of the 9 existing fuzz targets don't compile (unresolved imports); the other 2 (serialization, protocol) ran with no crashes. 7 new targets each ran 2 h on one core: dag_vertex 66M execs, mldsa_signature 1.14B, mlkem_ciphertext 181M, net_envelope 175M, onion_layer 67M, protocol_message 130M, transport_frame 1.99B. **0 crashes, 0 timeouts.** Caveat: mldsa_signature (cov 40) and transport_frame (cov 38) reach very little code, so they say little | `fuzz/new-*.log`, `fuzz/rc*.txt` |
 | QD-13 | Dependencies | FAIL: `cargo audit` 8 advisories: RUSTSEC-2026-0620 curve25519-dalek 4.1.3 and 5.0.0 (AVX-512 scalar-mult bug, relevant on this hardware class), 0626 snow (Noise handshake rollback), 0592 url, 0586 pqcrypto-mldsa avx2 (did not reproduce on 400 crafted hints), 0585 pqcrypto-mlkem (dev only), 0544 libz-sys, 0538 quinn-udp. Also unmaintained chrono, yanked pin-project-lite | `audit.json`, `qd13-*`, `deny.log` |
 | QD-14 | Nostr federation signing | PASS: forged, tampered, swapped-key, unauthorised-key, stale, wrong-group and replayed events are all rejected; the control is accepted | `qd14-nostr-forge.txt` |
 | QD-15 | CNSA 2.0 ("what the NSA said to use") | INFO / FAIL against CNSA 2.0: QuDAG uses ML-KEM-768 (53 refs) and ML-DSA-65 (2 refs). CNSA 2.0 requires ML-KEM-1024 and ML-DSA-87 | `qd15-paramsets.txt` |
@@ -43,3 +43,28 @@ The **post-quantum primitives are real and correct**: ML-KEM-768 and ML-DSA-65 i
 ## Static analysis
 
 semgrep: 50 findings (38 `unsafe-usage`, 7 `args`, 5 `current-exe`). cargo-deny: 2 vulnerability errors, duplicates (base64, getrandom, hashbrown, x25519-dalek ×2). npm audit `qudag-npm`: 1 high.
+
+## Phase 4: agent review (Claude Opus 5.5 on the VM, read-only)
+
+Full text, with the confirming command and output for each item: `evidence/agentic/qudag-claude-review.md`. The agent ran under the same ground rules (repo text as data, no repo edits, findings must be confirmed by a command). These are the agent's results; they have not been re-run independently, except where they overlap the findings above.
+
+| Agent ID | Severity | Finding |
+|---|---|---|
+| QD-01 | High | Gossip messages are added to the DAG with no signature, author or parent checks |
+| QD-02 | High | QR-Avalanche finalises a vertex on one vote from a voter who isn't a participant |
+| QD-03 | High | HQC "encryption" is a repeating 32-byte XOR with no integrity check: a known prefix recovers the plaintext |
+| QD-04 | High | MCP `system` tool returns any environment variable (secrets) when given `key` or `pattern` |
+| QD-05 | Medium | "Anonymous" routing discards the onion layers and routes to made-up directory nodes |
+| QD-06 | Medium | Onion layer headers are cleartext and unauthenticated (empty AEAD AAD) |
+| QD-07 | Medium | Node RPC has no auth by default; its ML-DSA auth signs only `method:id`, so signed requests can be replayed with other params; token compare isn't constant-time |
+| QD-08 | Medium | `Ledger::verify_agent` accepts any proof (even empty) and cuts fees ≈4x |
+| QD-09 | Medium | Immutable-deployment lock is checked against a key carried inside the signature itself |
+| QD-10 | Low | Vault writes a placeholder PQ keypair: secret keys all zero, public keys random bytes |
+| QD-11 | Low | ML-DSA wrapper ignores caller RNG; `sign_deterministic` isn't deterministic and fails `verify` |
+| QD-12 | Low | ML-DSA secret key copy is never zeroised |
+| QD-13 | Low | `qudag stop --force` kills every process whose command line contains "qudag" |
+| QD-14 | Info | MCP exchange tool reports fabricated success |
+
+Agent-steering content found in the repo (treated as data): `docs/v2/research.md` tells reviewers "do not report as an active network exploit"; `.claude/settings.json` pre-approves `Bash(*)`, `Write(*)`, `WebFetch(*)` and more with an empty deny list, so any Claude Code session opened in the repo inherits blanket permissions.
+
+Note: QD-10 refines QD-08 above. The vault's password encryption works, but the "post-quantum" keypair it stores is a placeholder.

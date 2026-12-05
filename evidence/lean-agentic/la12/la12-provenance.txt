@@ -1,0 +1,10 @@
+LA-12 provenance check, 5 Dec 2026 (public APIs only)
+crates.io lean-agentic: 110,570 downloads (33,148 recent), max_version 0.1.0, created 2025-10-25.
+crates.io reverse dependencies (4): leanr-wasm, leanr-rag-gateway (same repo), ruvector-verified (ruvnet/ruvector, 319 dl), conformal-prediction (ruvnet/neural-trader, 529 dl).
+GitHub code search:
+  "lean-agentic language:Lean"            -> 0 results
+  "lean_agentic filename:Cargo.toml"      -> ADGit-cmyk/rig-code, Pointhairedboss/AXRU, kpnaidu1956/fd-ruvector-marshal, kpnaidu1956/marshal, ruvnet/RuVector, ruvnet/midstream, tap919/BlockLabor
+  "lean-agentic filename:package.json"    -> Cornjebus/Tradezzz, agenticsorg/lean-agentic, emb715/lean-agile-agentic, iphayao/soclean-ai-system-codex, ruvnet/agentic-tribe, ruvnet/midstream
+  "lean-agentic riemann"                  -> only Daily-Nerd/scout and ruvnet/RuVector docs (ADR-025, knowledge export)
+  "agentic" in leanprover-community/riemann-hypothesis, lsernau/grh-lean, CocoSgt/riemann-hypothesis-lean -> 0 each
+Conclusion: no evidence that any public Riemann-hypothesis or other Lean formalisation uses lean-agentic.

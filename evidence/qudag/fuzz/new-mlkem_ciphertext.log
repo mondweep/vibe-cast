@@ -170,3 +170,19 @@ INFO: A corpus is not provided, starting from an empty corpus
 #16777216	pulse  cov: 547 ft: 703 corp: 57/65Kb lim: 65536 exec/s: 25458 rss: 498Mb
 #33554432	pulse  cov: 547 ft: 703 corp: 57/65Kb lim: 65536 exec/s: 25420 rss: 498Mb
 #67108864	pulse  cov: 547 ft: 703 corp: 57/65Kb lim: 65536 exec/s: 25381 rss: 498Mb
+#134217728	pulse  cov: 547 ft: 703 corp: 57/65Kb lim: 65536 exec/s: 26006 rss: 498Mb
+#180785511	DONE   cov: 547 ft: 703 corp: 57/65Kb lim: 65536 exec/s: 25105 rss: 498Mb
+###### Recommended dictionary. ######
+"\377\377\377\377" # Uses: 1531043
+"\000\000\000\000" # Uses: 1525704
+"\001\000\000\000\000\000\000\347" # Uses: 1497891
+"\025\000\000\000\000\000\000\000" # Uses: 1497123
+"e%\007\000" # Uses: 1523846
+"<\232\312\000" # Uses: 1521824
+"\374\000\000\000\000\000\000\000" # Uses: 1493413
+"\000\000\000\000\000\000\000\007" # Uses: 1493829
+"\377\377\377\377\377\377\004\324" # Uses: 1491517
+"\000\014\037\014" # Uses: 1501059
+"\214U\014\000" # Uses: 1501225
+###### End of recommended dictionary. ######
+Done 180785511 runs in 7201 second(s)

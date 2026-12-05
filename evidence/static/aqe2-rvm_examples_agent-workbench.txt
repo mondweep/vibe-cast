@@ -1,0 +1,3 @@
+[14:13:07.497] [WARN ] [security-compliance] No model providers available for consensus verification
+[14:13:07.523] [WARN ] [QueenCoordinator] Dependency graph: 1 warning(s) {"warnings":["Agents directory not found: /home/assess/assess/src/.claude/agents/v3"]}
+Output written to: /home/assess/assess/evidence/static/aqe2-rvm_examples_agent-workbench.json

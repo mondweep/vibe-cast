@@ -1,0 +1,307 @@
+{
+  "vulnerabilities": [],
+  "target": "/home/assess/assess/src/qudag/integrations",
+  "scanType": "SAST",
+  "checks": [
+    {
+      "name": "SAST",
+      "status": "partial"
+    }
+  ],
+  "status": "partial",
+  "discovery": {
+    "status": "complete",
+    "policy": "aqe-security-source-files@1",
+    "issues": [],
+    "excludedPaths": [
+      "/home/assess/assess/src/qudag/integrations/ruflo-nostr/node_modules"
+    ]
+  },
+  "coverage": {
+    "filesScanned": 21,
+    "linesScanned": 1220,
+    "rulesApplied": 35,
+    "rulesAppliedScope": "built-in-patterns"
+  },
+  "evidence": {
+    "schemaVersion": 1,
+    "completeness": "partial",
+    "requestedFiles": 22,
+    "requestedPaths": [
+      "/home/assess/assess/src/qudag/integrations/agentbbs/build-upstream-harness.mjs",
+      "/home/assess/assess/src/qudag/integrations/agentbbs/client.mjs",
+      "/home/assess/assess/src/qudag/integrations/agentbbs/fixture.mjs",
+      "/home/assess/assess/src/qudag/integrations/agentbbs/test.mjs",
+      "/home/assess/assess/src/qudag/integrations/agentbbs/upstream-harness.rs",
+      "/home/assess/assess/src/qudag/integrations/agentbbs/upstream-smoke.mjs",
+      "/home/assess/assess/src/qudag/integrations/ruflo-nostr/benchmark.mjs",
+      "/home/assess/assess/src/qudag/integrations/ruflo-nostr/cli.mjs",
+      "/home/assess/assess/src/qudag/integrations/ruflo-nostr/client.mjs",
+      "/home/assess/assess/src/qudag/integrations/ruflo-nostr/fixture.mjs",
+      "/home/assess/assess/src/qudag/integrations/ruflo-nostr/test.mjs",
+      "/home/assess/assess/src/qudag/integrations/ruflo-x/benchmark.mjs",
+      "/home/assess/assess/src/qudag/integrations/ruflo-x/bridge.mjs",
+      "/home/assess/assess/src/qudag/integrations/ruflo-x/client.mjs",
+      "/home/assess/assess/src/qudag/integrations/ruflo-x/fixture.mjs",
+      "/home/assess/assess/src/qudag/integrations/ruflo-x/test.mjs",
+      "/home/assess/assess/src/qudag/integrations/ruv-stack/cli.mjs",
+      "/home/assess/assess/src/qudag/integrations/ruv-stack/hub.mjs",
+      "/home/assess/assess/src/qudag/integrations/ruv-stack/test.mjs",
+      "/home/assess/assess/src/qudag/integrations/ruvector-index/benchmark.mjs",
+      "/home/assess/assess/src/qudag/integrations/ruvector-index/index.mjs",
+      "/home/assess/assess/src/qudag/integrations/ruvector-index/test.mjs"
+    ],
+    "duplicateInputs": 0,
+    "files": [
+      {
+        "path": "/home/assess/assess/src/qudag/integrations/agentbbs/build-upstream-harness.mjs",
+        "engineId": "patterns",
+        "readLines": 17,
+        "analyzedLines": 17,
+        "sourceDigest": "c7d25e6f86022c3df7919cd58b03791556dc350854c99905184cbc43b802298e",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/qudag/integrations/agentbbs/client.mjs",
+        "engineId": "patterns",
+        "readLines": 97,
+        "analyzedLines": 97,
+        "sourceDigest": "b2f5a5cc49c1dac7363cedad90f22e897edc19e08b646ba4e28d137c98141e5a",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/qudag/integrations/agentbbs/fixture.mjs",
+        "engineId": "patterns",
+        "readLines": 16,
+        "analyzedLines": 16,
+        "sourceDigest": "147535ffc4a6e4d53cc08df922df0d116ce96b42bb6138c3e1f7d7d0e76b8a14",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/qudag/integrations/agentbbs/test.mjs",
+        "engineId": "patterns",
+        "readLines": 47,
+        "analyzedLines": 47,
+        "sourceDigest": "98b886fe578da900668e0dce0fde55d654d10d4f41b44fbc9bedc68b452c50d8",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/qudag/integrations/agentbbs/upstream-harness.rs",
+        "engineId": "patterns",
+        "readLines": 12,
+        "analyzedLines": 0,
+        "sourceDigest": "2ff2b0119f71fdb6b459f346c2a462e27c09e234c50fa0dd17a4df01d74f349e",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/qudag/integrations/agentbbs/upstream-smoke.mjs",
+        "engineId": "patterns",
+        "readLines": 17,
+        "analyzedLines": 17,
+        "sourceDigest": "d5f28ba47a4879ce7275dc05f55f663da80d1e039dfc9b4142e8ba0ba74ad444",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/qudag/integrations/ruflo-nostr/benchmark.mjs",
+        "engineId": "patterns",
+        "readLines": 32,
+        "analyzedLines": 32,
+        "sourceDigest": "38d8c6ad820c8208a44428b4e1e07d9e0af03d8d756913f6632bc9fd31dbe20b",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/qudag/integrations/ruflo-nostr/cli.mjs",
+        "engineId": "patterns",
+        "readLines": 28,
+        "analyzedLines": 28,
+        "sourceDigest": "19e91f50ae6612d3caad76be69e3b6f98563d5e1013e10ea9652fc62babc1bc9",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/qudag/integrations/ruflo-nostr/client.mjs",
+        "engineId": "patterns",
+        "readLines": 154,
+        "analyzedLines": 154,
+        "sourceDigest": "963fab4be3aade22f30c38aaeb689bbb45fd9b8b19f5e512bf584f52705b07bd",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/qudag/integrations/ruflo-nostr/fixture.mjs",
+        "engineId": "patterns",
+        "readLines": 24,
+        "analyzedLines": 24,
+        "sourceDigest": "03808a8af072dda191c74b6e76f6cbcab34ec383b4fe23d4bea00beeb86b46b6",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/qudag/integrations/ruflo-nostr/test.mjs",
+        "engineId": "patterns",
+        "readLines": 130,
+        "analyzedLines": 130,
+        "sourceDigest": "1e7ee916b23eec2f437400cbf43bb8bc3689fc1fcc2ccb4dc0a313b447404be2",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/qudag/integrations/ruflo-x/benchmark.mjs",
+        "engineId": "patterns",
+        "readLines": 23,
+        "analyzedLines": 23,
+        "sourceDigest": "1e9f01d9f9805e9584265e0287d11aff2d6852e9d0090ba1d9bbe9378745619b",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/qudag/integrations/ruflo-x/bridge.mjs",
+        "engineId": "patterns",
+        "readLines": 48,
+        "analyzedLines": 48,
+        "sourceDigest": "38448af73c2b0d2d0aee58b5697b6c241f8779f8c35f871e6c04cd6b1e340ab3",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/qudag/integrations/ruflo-x/client.mjs",
+        "engineId": "patterns",
+        "readLines": 130,
+        "analyzedLines": 130,
+        "sourceDigest": "9e9de8a06b9817ba7d305ba5661e29376f0783a0ad81b3586cfe9c69017ee93c",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/qudag/integrations/ruflo-x/fixture.mjs",
+        "engineId": "patterns",
+        "readLines": 19,
+        "analyzedLines": 19,
+        "sourceDigest": "ea91bba4e6694cb16df23b4e7e4d6ea8a4f4367050426b0c8a912a9a6c303e3b",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/qudag/integrations/ruflo-x/test.mjs",
+        "engineId": "patterns",
+        "readLines": 114,
+        "analyzedLines": 114,
+        "sourceDigest": "9903ec2770e12c6bb2a8a074d96ee12b609e685ee7a197702454f64b96abc13b",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/qudag/integrations/ruv-stack/cli.mjs",
+        "engineId": "patterns",
+        "readLines": 55,
+        "analyzedLines": 55,
+        "sourceDigest": "c4de4c1444db29962d898163d982945e84f495511542ecbe3120d7275b8295a6",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/qudag/integrations/ruv-stack/hub.mjs",
+        "engineId": "patterns",
+        "readLines": 90,
+        "analyzedLines": 90,
+        "sourceDigest": "5a853d0f59405b7fb83d0c3dbb8fa6239371677d7be36f9a2eb2a9bb784fae35",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/qudag/integrations/ruv-stack/test.mjs",
+        "engineId": "patterns",
+        "readLines": 74,
+        "analyzedLines": 74,
+        "sourceDigest": "e0fe30ee5af3e0a43ba0993d25d356c18faef73b43b0fcac04907c4ab3953405",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/qudag/integrations/ruvector-index/benchmark.mjs",
+        "engineId": "patterns",
+        "readLines": 14,
+        "analyzedLines": 14,
+        "sourceDigest": "a3163bd3cf2349d48609b60c1e45e765a3f96ff946265b1ae3d84d1ae5db215f",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/qudag/integrations/ruvector-index/index.mjs",
+        "engineId": "patterns",
+        "readLines": 62,
+        "analyzedLines": 62,
+        "sourceDigest": "70146949b437c62a2999fec9e513bbda9bd17905e04049041174e584acbd9444",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/qudag/integrations/ruvector-index/test.mjs",
+        "engineId": "patterns",
+        "readLines": 29,
+        "analyzedLines": 29,
+        "sourceDigest": "df21e4e20c1e17def04f85295f3f2906ea9a226b7bb013844da52aec06256cf2",
+        "status": "analyzed"
+      }
+    ],
+    "engines": [
+      {
+        "id": "patterns",
+        "requested": true,
+        "required": true,
+        "scope": "requested-files",
+        "status": "partial",
+        "analyzedFiles": 21,
+        "ruleIds": [
+          "sqli-string-concat",
+          "sqli-template-literal",
+          "sqli-raw-query",
+          "sqli-exec",
+          "xss-innerhtml",
+          "xss-document-write",
+          "xss-dangerously-set",
+          "xss-eval",
+          "xss-new-function",
+          "xss-outerhtml",
+          "secret-aws-access-key",
+          "secret-aws-secret-key",
+          "secret-openai-key",
+          "secret-generic-password",
+          "secret-api-key",
+          "secret-jwt",
+          "secret-private-key",
+          "secret-github-token",
+          "secret-slack-token",
+          "secret-generic-assignment",
+          "path-traversal-readfile",
+          "path-traversal-pattern",
+          "path-traversal-writefile",
+          "path-traversal-createstream",
+          "cmd-injection-exec",
+          "cmd-injection-spawn",
+          "cmd-injection-shell-true",
+          "misc-cors-wildcard",
+          "misc-debug-enabled",
+          "misc-ssl-disabled",
+          "misc-helmet-missing",
+          "deser-yaml-load",
+          "deser-serialize-js",
+          "auth-weak-jwt-secret",
+          "auth-no-algorithm"
+        ],
+        "rulesetDigest": "ddb804c256ddfa750b639fe8b6ef4f628740a85b224ad298efeb57d6190b4385",
+        "ruleCoverage": "known",
+        "errors": [],
+        "limitations": [
+          "Built-in pattern matching covers supported JavaScript and TypeScript inputs only."
+        ]
+      },
+      {
+        "id": "semgrep",
+        "requested": true,
+        "required": false,
+        "status": "failed",
+        "scope": "parent-directory",
+        "target": "/home/assess/assess/src/qudag/integrations",
+        "ruleCoverage": "unknown",
+        "errors": [
+          "Semgrep reported 2 execution error(s)."
+        ],
+        "limitations": [
+          "Optional Semgrep scans a parent directory; requested-file membership and executed-rule coverage are unverified."
+        ]
+      }
+    ],
+    "limitations": [
+      "Built-in pattern matching covers supported JavaScript and TypeScript inputs only.",
+      "Optional Semgrep scans a parent directory; requested-file membership and executed-rule coverage are unverified."
+    ]
+  }
+}

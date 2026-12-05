@@ -1,0 +1,1193 @@
+{
+  "vulnerabilities": [
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/benchmarks/performance.bench.ts",
+      "line": 6,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/benchmarks/performance.bench.ts",
+      "line": 7,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/benchmarks/performance.bench.ts",
+      "line": 8,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/fixtures/rvf-crash-writer.ts",
+      "line": 7,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/fixtures/rvf-crash-writer.ts",
+      "line": 8,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/integration/gateway.test.ts",
+      "line": 7,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/integration/gateway.test.ts",
+      "line": 8,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/integration/gateway.test.ts",
+      "line": 9,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/integration/injection-gateway.test.ts",
+      "line": 23,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/integration/injection-gateway.test.ts",
+      "line": 32,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/integration/injection-gateway.test.ts",
+      "line": 45,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/integration/injection-gateway.test.ts",
+      "line": 54,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/integration/injection-gateway.test.ts",
+      "line": 55,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/unit/agentdb.test.ts",
+      "line": 6,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/unit/agentdb.test.ts",
+      "line": 7,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/unit/agentdb.test.ts",
+      "line": 8,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "critical",
+      "type": "Potential AWS Secret Key Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/unit/detection.test.ts",
+      "line": 170,
+      "message": "Potential hardcoded AWS Secret Access Key found [CWE-798]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/unit/detection.test.ts",
+      "line": 23,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/unit/rvf-store.test.ts",
+      "line": 11,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/unit/rvf-store.test.ts",
+      "line": 12,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/unit/rvf-store.test.ts",
+      "line": 13,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/unit/rvf-store.test.ts",
+      "line": 14,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/unit/rvf-store.test.ts",
+      "line": 15,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/unit/rvf-write-batching.test.ts",
+      "line": 12,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/unit/rvf-write-batching.test.ts",
+      "line": 13,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/unit/rvf-write-batching.test.ts",
+      "line": 14,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/unit/rvf-write-batching.test.ts",
+      "line": 15,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    },
+    {
+      "severity": "medium",
+      "type": "Path Traversal Pattern Detected",
+      "file": "/home/assess/assess/src/midstream/AIMDS/tests/unit/rvf-write-batching.test.ts",
+      "line": 16,
+      "message": "Suspicious path traversal pattern (../) found in code [CWE-22]"
+    }
+  ],
+  "target": "/home/assess/assess/src/midstream/AIMDS",
+  "scanType": "SAST",
+  "checks": [
+    {
+      "name": "SAST",
+      "status": "partial"
+    }
+  ],
+  "status": "partial",
+  "discovery": {
+    "status": "complete",
+    "policy": "aqe-security-source-files@1",
+    "issues": [],
+    "excludedPaths": []
+  },
+  "coverage": {
+    "filesScanned": 40,
+    "linesScanned": 6603,
+    "rulesApplied": 35,
+    "rulesAppliedScope": "built-in-patterns"
+  },
+  "evidence": {
+    "schemaVersion": 1,
+    "completeness": "partial",
+    "requestedFiles": 93,
+    "requestedPaths": [
+      "/home/assess/assess/src/midstream/AIMDS/benches/analysis_bench.rs",
+      "/home/assess/assess/src/midstream/AIMDS/benches/detection_bench.rs",
+      "/home/assess/assess/src/midstream/AIMDS/benches/response_bench.rs",
+      "/home/assess/assess/src/midstream/AIMDS/benches/simple_analysis_bench.rs",
+      "/home/assess/assess/src/midstream/AIMDS/benches/simple_detection_bench.rs",
+      "/home/assess/assess/src/midstream/AIMDS/benches/simple_response_bench.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/src/config.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/src/decode.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/src/detect.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/src/lib.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/src/normalize.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/src/patterns.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/src/pii.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/src/types.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/src/wasm.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/tests/examples.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/tests/parity.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/tests/perf.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/tests/properties.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/tests/shared_patterns.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-analysis/benches/analysis_bench.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-analysis/src/behavioral.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-analysis/src/errors.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-analysis/src/lib.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-analysis/src/ltl_checker.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-analysis/src/metrics.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-analysis/src/policy_verifier.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-analysis/tests/integration_tests.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-core/src/config.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-core/src/error.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-core/src/gate.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-core/src/lib.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-core/src/types.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-detection/benches/detection_bench.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-detection/src/error.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-detection/src/lib.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-detection/src/pattern_matcher.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-detection/src/sanitizer.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-detection/src/scheduler.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-detection/tests/detection_tests.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/benches/meta_learning_bench.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/benches/mitigation_bench.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/examples/advanced_pipeline.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/examples/basic_usage.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/src/adaptive.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/src/audit.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/src/error.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/src/lib.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/src/meta_learning.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/src/mitigations.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/src/rollback.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/tests/common/mod.rs",
+      "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/tests/integration_tests.rs",
+      "/home/assess/assess/src/midstream/AIMDS/examples/basic-usage.ts",
+      "/home/assess/assess/src/midstream/AIMDS/scripts/bench-store.mjs",
+      "/home/assess/assess/src/midstream/AIMDS/scripts/load_test.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/agentdb/client.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/agentdb/memory-store.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/agentdb/reflexion.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/agentdb/rvf-store.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/agentdb/store-factory.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/agentdb/store-types.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/agentdb/vector-search.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/agentdb/write-behind.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/detection/decoders.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/detection/engine.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/detection/index.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/detection/normalize.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/detection/pattern-loader.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/gateway/middleware.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/gateway/router.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/gateway/server.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/index.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/lean-agentic/hash-cons.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/lean-agentic/stub-engine.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/lean-agentic/theorem-prover.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/lean-agentic/verifier.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/monitoring/metrics.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/monitoring/telemetry.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/server.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/types/index.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/utils/config.ts",
+      "/home/assess/assess/src/midstream/AIMDS/src/utils/logger.ts",
+      "/home/assess/assess/src/midstream/AIMDS/tests/benchmarks/performance.bench.ts",
+      "/home/assess/assess/src/midstream/AIMDS/tests/e2e/comprehensive.test.ts",
+      "/home/assess/assess/src/midstream/AIMDS/tests/fixtures/rvf-crash-writer.ts",
+      "/home/assess/assess/src/midstream/AIMDS/tests/integration/gateway.test.ts",
+      "/home/assess/assess/src/midstream/AIMDS/tests/integration/injection-gateway.test.ts",
+      "/home/assess/assess/src/midstream/AIMDS/tests/unit/agentdb.test.ts",
+      "/home/assess/assess/src/midstream/AIMDS/tests/unit/detection.test.ts",
+      "/home/assess/assess/src/midstream/AIMDS/tests/unit/rvf-store.test.ts",
+      "/home/assess/assess/src/midstream/AIMDS/tests/unit/rvf-write-batching.test.ts",
+      "/home/assess/assess/src/midstream/AIMDS/vitest.config.ts"
+    ],
+    "duplicateInputs": 0,
+    "files": [
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/benches/analysis_bench.rs",
+        "engineId": "patterns",
+        "readLines": 1,
+        "analyzedLines": 0,
+        "sourceDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/benches/detection_bench.rs",
+        "engineId": "patterns",
+        "readLines": 1,
+        "analyzedLines": 0,
+        "sourceDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/benches/response_bench.rs",
+        "engineId": "patterns",
+        "readLines": 1,
+        "analyzedLines": 0,
+        "sourceDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/benches/simple_analysis_bench.rs",
+        "engineId": "patterns",
+        "readLines": 59,
+        "analyzedLines": 0,
+        "sourceDigest": "a25b209cb879712b5cc087868ec785b904ae2d6857cf2d81d2527e74951b4d8a",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/benches/simple_detection_bench.rs",
+        "engineId": "patterns",
+        "readLines": 67,
+        "analyzedLines": 0,
+        "sourceDigest": "73fdc5bcbf4dea270b878138e494b8f83ab3ebe73401b413255d757cf90e5871",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/benches/simple_response_bench.rs",
+        "engineId": "patterns",
+        "readLines": 83,
+        "analyzedLines": 0,
+        "sourceDigest": "9f31cae71974cb02075464a09b84263c997d7a126483296d1fbad79c77803515",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/src/config.rs",
+        "engineId": "patterns",
+        "readLines": 132,
+        "analyzedLines": 0,
+        "sourceDigest": "0878fe13192884e1d42b0df6e7c7f6dfafaa7d712f84fa010e62a9bbc992ad20",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/src/decode.rs",
+        "engineId": "patterns",
+        "readLines": 304,
+        "analyzedLines": 0,
+        "sourceDigest": "9731dc00ff2270fd52e5c3cb78417d0afda1b393efa6e31b84eb1450a923c39b",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/src/detect.rs",
+        "engineId": "patterns",
+        "readLines": 342,
+        "analyzedLines": 0,
+        "sourceDigest": "f59ac3dd705cdb8dda39d49ee10ccfdc1118d2e4ce23e01a427cff59706f192d",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/src/lib.rs",
+        "engineId": "patterns",
+        "readLines": 93,
+        "analyzedLines": 0,
+        "sourceDigest": "5c28482b3d61a3b92217b796e56a60c2b147244f50f79eb6d076973770df1a2b",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/src/normalize.rs",
+        "engineId": "patterns",
+        "readLines": 319,
+        "analyzedLines": 0,
+        "sourceDigest": "a63011f95403a165a6b2bebffbd5910e343df680329575f9cc2f6a7fc9e466ea",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/src/patterns.rs",
+        "engineId": "patterns",
+        "readLines": 667,
+        "analyzedLines": 0,
+        "sourceDigest": "6dea3cfa4971c23da7e4e4e282f18dbfebd905c93855ecaaf62e2f7e77613619",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/src/pii.rs",
+        "engineId": "patterns",
+        "readLines": 174,
+        "analyzedLines": 0,
+        "sourceDigest": "e16b37f483188114089de5873123b95eec9ba38ed80bb2c02036c7f8c7dca6c6",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/src/types.rs",
+        "engineId": "patterns",
+        "readLines": 123,
+        "analyzedLines": 0,
+        "sourceDigest": "7b7680e15c54ea77a6fb1a58b57ff6bfa5e74f483077faf44edf5a51b53667d3",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/src/wasm.rs",
+        "engineId": "patterns",
+        "readLines": 35,
+        "analyzedLines": 0,
+        "sourceDigest": "7d4a8f754e96f12cfef2ae497972848a46bae434b64c6df57ec920ab6caf8536",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/tests/examples.rs",
+        "engineId": "patterns",
+        "readLines": 117,
+        "analyzedLines": 0,
+        "sourceDigest": "587f8db5a75c79fb1ece45b205181a2f41a170fcf7c7c9cb165e07b89ae581eb",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/tests/parity.rs",
+        "engineId": "patterns",
+        "readLines": 234,
+        "analyzedLines": 0,
+        "sourceDigest": "631424f3df8ed5b6e2600595ee0d52c42102496851abd352e13d686bb7aeb697",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/tests/perf.rs",
+        "engineId": "patterns",
+        "readLines": 81,
+        "analyzedLines": 0,
+        "sourceDigest": "e12412bcb40aa703b15da9a74ba0cd2e6144d4585c164409560e71551fec75be",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/tests/properties.rs",
+        "engineId": "patterns",
+        "readLines": 61,
+        "analyzedLines": 0,
+        "sourceDigest": "00cce99bcc2dbf8b59233799190d12efe2d4f22173a4958be17ca3da0a600580",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aidefence-core/tests/shared_patterns.rs",
+        "engineId": "patterns",
+        "readLines": 46,
+        "analyzedLines": 0,
+        "sourceDigest": "9d8ff3bffd08e0ae753e5a3808f42bc1d75066c7e90268eb1a8599af2e38c4d0",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-analysis/benches/analysis_bench.rs",
+        "engineId": "patterns",
+        "readLines": 101,
+        "analyzedLines": 0,
+        "sourceDigest": "330c00ee7f848e734dd15be992cfaa23077c8a858621df11fab80650206fb578",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-analysis/src/behavioral.rs",
+        "engineId": "patterns",
+        "readLines": 293,
+        "analyzedLines": 0,
+        "sourceDigest": "8c1e51e7da86773f423ef03fa042db8066cc2d69e81de9b50378d546ad108045",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-analysis/src/errors.rs",
+        "engineId": "patterns",
+        "readLines": 38,
+        "analyzedLines": 0,
+        "sourceDigest": "2723593edf70d52ea985afed46bbdfa91177aa5c8f9ab4b54ce62b4621b999ec",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-analysis/src/lib.rs",
+        "engineId": "patterns",
+        "readLines": 158,
+        "analyzedLines": 0,
+        "sourceDigest": "a0e0fa67da8ae854577f494073e835e43d61d90b3f029bf97c294d3a5883c06b",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-analysis/src/ltl_checker.rs",
+        "engineId": "patterns",
+        "readLines": 183,
+        "analyzedLines": 0,
+        "sourceDigest": "b33eb50327fc9ef6f7b491aef57dfcec6f8f91d7f120014b36206dad91641b56",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-analysis/src/metrics.rs",
+        "engineId": "patterns",
+        "readLines": 82,
+        "analyzedLines": 0,
+        "sourceDigest": "8a9ecca549e2dc6a4e4291cbaa0eff74f5c1b031f271d64d6d4b8feba46c8f36",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-analysis/src/policy_verifier.rs",
+        "engineId": "patterns",
+        "readLines": 273,
+        "analyzedLines": 0,
+        "sourceDigest": "9f6a0a1f2b466c9c954e9de90276171947effa6087b12ea7980a6fca46712835",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-analysis/tests/integration_tests.rs",
+        "engineId": "patterns",
+        "readLines": 257,
+        "analyzedLines": 0,
+        "sourceDigest": "627fcf81b5d423d483f3c8fd3db707ad9898b2113861dd45b2ef43c739810df4",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-core/src/config.rs",
+        "engineId": "patterns",
+        "readLines": 131,
+        "analyzedLines": 0,
+        "sourceDigest": "99b36b9d60d55bc1615904459dded88d249006fb5fe989d652b17ce53c6abf9a",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-core/src/error.rs",
+        "engineId": "patterns",
+        "readLines": 97,
+        "analyzedLines": 0,
+        "sourceDigest": "036c9e0cf90a23e195380b782b19c3b7feeacc2c3a29ae9b03bbfacc6bbc9b82",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-core/src/gate.rs",
+        "engineId": "patterns",
+        "readLines": 133,
+        "analyzedLines": 0,
+        "sourceDigest": "888418e5f5b3f89b1073ad7a7575a2dfecc2cf3047c0d2f434a01a806973c949",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-core/src/lib.rs",
+        "engineId": "patterns",
+        "readLines": 28,
+        "analyzedLines": 0,
+        "sourceDigest": "d92187d34b5686909dd22daf1ff2c8b97b913f54ec6ba94077f33c1371568eef",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-core/src/types.rs",
+        "engineId": "patterns",
+        "readLines": 188,
+        "analyzedLines": 0,
+        "sourceDigest": "2301d36589f004a3246851ad1f7861ab000f03689174b2af99857a0b79954da5",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-detection/benches/detection_bench.rs",
+        "engineId": "patterns",
+        "readLines": 85,
+        "analyzedLines": 0,
+        "sourceDigest": "d9202e378e8dd8860a34e8345a39c0760490f65f184c43dcb9548f3d283a5b74",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-detection/src/error.rs",
+        "engineId": "patterns",
+        "readLines": 49,
+        "analyzedLines": 0,
+        "sourceDigest": "02f5173fcc8cfabaa46678a0fdcf115d2a56f8d2a5168cbb9c21187831cd46ae",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-detection/src/lib.rs",
+        "engineId": "patterns",
+        "readLines": 67,
+        "analyzedLines": 0,
+        "sourceDigest": "9ed4dacb6a39df3bf6d9cbfec24d7fd95a1fc665e6361a3e5ce368ac323191f0",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-detection/src/pattern_matcher.rs",
+        "engineId": "patterns",
+        "readLines": 227,
+        "analyzedLines": 0,
+        "sourceDigest": "cd4937ddaf9eb23713ca5f227c7db910466432a00b39e4f1f6107086b6d4f053",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-detection/src/sanitizer.rs",
+        "engineId": "patterns",
+        "readLines": 280,
+        "analyzedLines": 0,
+        "sourceDigest": "0b591c0f26214c13d4d6defbe270153dd29e1a2ddde42ff430b7e6fbe4cd0e32",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-detection/src/scheduler.rs",
+        "engineId": "patterns",
+        "readLines": 107,
+        "analyzedLines": 0,
+        "sourceDigest": "642e0f086909efcab0c984b0a8e43bb4b114f53e00908f284bdefd0d4d6eabca",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-detection/tests/detection_tests.rs",
+        "engineId": "patterns",
+        "readLines": 147,
+        "analyzedLines": 0,
+        "sourceDigest": "bcf8d06abf85c9047411e3560ea0c26b2bbc5d059feabbb23ea5fa25c49b795f",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/benches/meta_learning_bench.rs",
+        "engineId": "patterns",
+        "readLines": 137,
+        "analyzedLines": 0,
+        "sourceDigest": "f04ce66d9de113e9ab56e0e5af57a2b1ca145dd3d9ab7c6c1ea39fa937ea6fb3",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/benches/mitigation_bench.rs",
+        "engineId": "patterns",
+        "readLines": 179,
+        "analyzedLines": 0,
+        "sourceDigest": "8826a48478ea635429e91e78e9f9ad8b105a9ef9481bfad9c950a6768a447867",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/examples/advanced_pipeline.rs",
+        "engineId": "patterns",
+        "readLines": 129,
+        "analyzedLines": 0,
+        "sourceDigest": "9cdfc82540126f9efdf23a9709854398aefc89cb02e187d93fa107087966b2ba",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/examples/basic_usage.rs",
+        "engineId": "patterns",
+        "readLines": 80,
+        "analyzedLines": 0,
+        "sourceDigest": "6c5275dd6ee0a37295c75b7dda3a4265ce19f566de0e880d4d0537ea91685386",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/src/adaptive.rs",
+        "engineId": "patterns",
+        "readLines": 441,
+        "analyzedLines": 0,
+        "sourceDigest": "2ba8740ec8f1f78fa2f82ad6f8b75260b64b683417f5c19762fbfc2f56406b21",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/src/audit.rs",
+        "engineId": "patterns",
+        "readLines": 486,
+        "analyzedLines": 0,
+        "sourceDigest": "e746a93ec259f9fb17c13b341e4aac95a889e6803c158ff165ef28347b1d3d5d",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/src/error.rs",
+        "engineId": "patterns",
+        "readLines": 84,
+        "analyzedLines": 0,
+        "sourceDigest": "f6038966c1546315bc5b1ff5511ded8e83f4e923d1b5e62159d781d7d3088689",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/src/lib.rs",
+        "engineId": "patterns",
+        "readLines": 165,
+        "analyzedLines": 0,
+        "sourceDigest": "07787d4e1151b3462ba8eff6b9221e07d81506bbbd29a031c88570e66404ffa0",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/src/meta_learning.rs",
+        "engineId": "patterns",
+        "readLines": 507,
+        "analyzedLines": 0,
+        "sourceDigest": "58ad5bce3baa52e26b5401bc8128955357b68f1de71e86809fa89a0735c225b0",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/src/mitigations.rs",
+        "engineId": "patterns",
+        "readLines": 317,
+        "analyzedLines": 0,
+        "sourceDigest": "a3787e539bebc9b8a7ea1ed91b59060ad1ab258203fe940b323f5464b2d80a70",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/src/rollback.rs",
+        "engineId": "patterns",
+        "readLines": 308,
+        "analyzedLines": 0,
+        "sourceDigest": "0a3eeb1f37551ac041068daf348e9d4bff84fca4f32f4f33cd802632234585cd",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/tests/common/mod.rs",
+        "engineId": "patterns",
+        "readLines": 78,
+        "analyzedLines": 0,
+        "sourceDigest": "b341280545dd1f7ca6c410982f4ded4848c50a158005b7cbf42c9e2fdf2630d0",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/crates/aimds-response/tests/integration_tests.rs",
+        "engineId": "patterns",
+        "readLines": 276,
+        "analyzedLines": 0,
+        "sourceDigest": "7f129ae2bee701a10db0bdaf0bffc0c8b0a7ce2cda375ec67fbd230d105f2081",
+        "status": "unsupported",
+        "reason": "Unsupported language for built-in SAST patterns"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/examples/basic-usage.ts",
+        "engineId": "patterns",
+        "readLines": 90,
+        "analyzedLines": 90,
+        "sourceDigest": "b3e91ee636544e70c7e38063432d1955bf23de4e6c4c2dcd50101409316278c3",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/scripts/bench-store.mjs",
+        "engineId": "patterns",
+        "readLines": 101,
+        "analyzedLines": 101,
+        "sourceDigest": "10b301c15be5bb1ac074ffa3a5b5f3be653b831865166b6ccae90b8326cf21d2",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/scripts/load_test.ts",
+        "engineId": "patterns",
+        "readLines": 256,
+        "analyzedLines": 256,
+        "sourceDigest": "5a2e59769c4a9f4addaae3cc596d022037b74342a54123e062fb7683a1eb2b49",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/agentdb/client.ts",
+        "engineId": "patterns",
+        "readLines": 428,
+        "analyzedLines": 428,
+        "sourceDigest": "a37455195c78ff5118ea85a4433da815a806d6acd3609cca4df09f132b976f7a",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/agentdb/memory-store.ts",
+        "engineId": "patterns",
+        "readLines": 157,
+        "analyzedLines": 157,
+        "sourceDigest": "3b99ba7bb8f3cce7363aacdd172546e1299e5886f2f161dc6315920e2106635f",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/agentdb/reflexion.ts",
+        "engineId": "patterns",
+        "readLines": 1,
+        "analyzedLines": 1,
+        "sourceDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/agentdb/rvf-store.ts",
+        "engineId": "patterns",
+        "readLines": 408,
+        "analyzedLines": 408,
+        "sourceDigest": "3a46f30baa9af6b66963ea9eb0328c0a1e8fed4b6b5c88bff606976039ac6f07",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/agentdb/store-factory.ts",
+        "engineId": "patterns",
+        "readLines": 61,
+        "analyzedLines": 61,
+        "sourceDigest": "b7c48bfd29e68acf01af1f7523ba385df0f15649c235d29881b7a1764f4a2a56",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/agentdb/store-types.ts",
+        "engineId": "patterns",
+        "readLines": 87,
+        "analyzedLines": 87,
+        "sourceDigest": "c48648fe94f3c81c19721cd02e90f63149bc77c9e06a14e92525058bd388301a",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/agentdb/vector-search.ts",
+        "engineId": "patterns",
+        "readLines": 1,
+        "analyzedLines": 1,
+        "sourceDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/agentdb/write-behind.ts",
+        "engineId": "patterns",
+        "readLines": 190,
+        "analyzedLines": 190,
+        "sourceDigest": "d0e488af5a0f5116e549573fd1a2ff4b7ff92205c0354ecdd282eb9408d0a0eb",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/detection/decoders.ts",
+        "engineId": "patterns",
+        "readLines": 144,
+        "analyzedLines": 144,
+        "sourceDigest": "6761f12c0b14cf42806701c8c5179d3bfa6375654fae7eb29e0a224e3de929a7",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/detection/engine.ts",
+        "engineId": "patterns",
+        "readLines": 198,
+        "analyzedLines": 198,
+        "sourceDigest": "98c78c926cf29f7660a99d928bdd84b3ce2be2c3d0f24868dadceaa31f169b72",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/detection/index.ts",
+        "engineId": "patterns",
+        "readLines": 29,
+        "analyzedLines": 29,
+        "sourceDigest": "9474407a466ec1e0fa8f4d3e15e02d0eabfeaa38d84a6ef7a3f08d9532f01a1c",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/detection/normalize.ts",
+        "engineId": "patterns",
+        "readLines": 131,
+        "analyzedLines": 131,
+        "sourceDigest": "f6778c738ed969f729d27fc16cbe53ac573d7f8b35785be99fb66e17f05d86ad",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/detection/pattern-loader.ts",
+        "engineId": "patterns",
+        "readLines": 145,
+        "analyzedLines": 145,
+        "sourceDigest": "164cf172740e5ede9b79b165306280a755f7b12a7148fed44754a24ed6fb1770",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/gateway/middleware.ts",
+        "engineId": "patterns",
+        "readLines": 1,
+        "analyzedLines": 1,
+        "sourceDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/gateway/router.ts",
+        "engineId": "patterns",
+        "readLines": 1,
+        "analyzedLines": 1,
+        "sourceDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/gateway/server.ts",
+        "engineId": "patterns",
+        "readLines": 602,
+        "analyzedLines": 602,
+        "sourceDigest": "11cfe01976f87d0877687fa42df8491662cc1b78ef57b69992daa0f9db45e25c",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/index.ts",
+        "engineId": "patterns",
+        "readLines": 17,
+        "analyzedLines": 17,
+        "sourceDigest": "7c5dbdb956046cde80cd0e480af8cc8a164362f4a55582bf91ff6a0637ffbd59",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/lean-agentic/hash-cons.ts",
+        "engineId": "patterns",
+        "readLines": 1,
+        "analyzedLines": 1,
+        "sourceDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/lean-agentic/stub-engine.ts",
+        "engineId": "patterns",
+        "readLines": 119,
+        "analyzedLines": 119,
+        "sourceDigest": "1227a68adbd7f7291854677181f6c28db2e9844c442a23352825ba7ee24a1fac",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/lean-agentic/theorem-prover.ts",
+        "engineId": "patterns",
+        "readLines": 1,
+        "analyzedLines": 1,
+        "sourceDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/lean-agentic/verifier.ts",
+        "engineId": "patterns",
+        "readLines": 476,
+        "analyzedLines": 476,
+        "sourceDigest": "dc5c187f2d323064534b2e4e6aaa4724ff38e3b75f10cbf62986be9cfeb43646",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/monitoring/metrics.ts",
+        "engineId": "patterns",
+        "readLines": 306,
+        "analyzedLines": 306,
+        "sourceDigest": "68e50a7f2969b4f51c3129096994c2d3e01944d06a387d82804f3ae1aaadf43b",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/monitoring/telemetry.ts",
+        "engineId": "patterns",
+        "readLines": 129,
+        "analyzedLines": 129,
+        "sourceDigest": "1d15ca2e32f2b8ce0cbfeaa7be4fcecfb6c0fddd63d18e1be9fc6df1f6564954",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/server.ts",
+        "engineId": "patterns",
+        "readLines": 97,
+        "analyzedLines": 97,
+        "sourceDigest": "77c3453b0dc147720f02e6b469a602533318b7af30783dfd029bcc31c6b6b007",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/types/index.ts",
+        "engineId": "patterns",
+        "readLines": 346,
+        "analyzedLines": 346,
+        "sourceDigest": "08cfa25d5a3815608c3d2cd8f9bdea3b9e68e324ed19cce638566ea734135c97",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/utils/config.ts",
+        "engineId": "patterns",
+        "readLines": 122,
+        "analyzedLines": 122,
+        "sourceDigest": "19260e203aaee79b8b09a8e459cb4878cde7c0ab290cb9350686cf841764befa",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/src/utils/logger.ts",
+        "engineId": "patterns",
+        "readLines": 66,
+        "analyzedLines": 66,
+        "sourceDigest": "72d2fa6d716ba7c43448437f8dc01ff590e7cbd2d51f50a5a556deacf652b28e",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/tests/benchmarks/performance.bench.ts",
+        "engineId": "patterns",
+        "readLines": 79,
+        "analyzedLines": 79,
+        "sourceDigest": "2dc47b7cc916037366eeaf4d6c2b573cc8ac20404b2da906a06707aff3c88007",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/tests/e2e/comprehensive.test.ts",
+        "engineId": "patterns",
+        "readLines": 515,
+        "analyzedLines": 515,
+        "sourceDigest": "323be8211ad5f484ee2667ade2865c44f391106f898025b5df02ca2ebfa1be51",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/tests/fixtures/rvf-crash-writer.ts",
+        "engineId": "patterns",
+        "readLines": 37,
+        "analyzedLines": 37,
+        "sourceDigest": "eef692da0e3ede2b140b2d78f9b1d94c8ffe780771ef0722880c65c38054a610",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/tests/integration/gateway.test.ts",
+        "engineId": "patterns",
+        "readLines": 231,
+        "analyzedLines": 231,
+        "sourceDigest": "c0487b84a48312586dc4a849da2dcd8f4a3bd13529fe394e81e60df220b37b64",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/tests/integration/injection-gateway.test.ts",
+        "engineId": "patterns",
+        "readLines": 141,
+        "analyzedLines": 141,
+        "sourceDigest": "2d8d8985c29bad57e589193bf68ba41ba59464858f679c357180f0fd4f5043ef",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/tests/unit/agentdb.test.ts",
+        "engineId": "patterns",
+        "readLines": 122,
+        "analyzedLines": 122,
+        "sourceDigest": "2c4adf7755c8ba11cc2dc9828496e973659bbf050f1a4d0d7681dfe8358ac7bd",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/tests/unit/detection.test.ts",
+        "engineId": "patterns",
+        "readLines": 191,
+        "analyzedLines": 191,
+        "sourceDigest": "fdd4fb43fd47077118453f50d1b1292aae3c99e56dd16b62a233574c6d89d45e",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/tests/unit/rvf-store.test.ts",
+        "engineId": "patterns",
+        "readLines": 183,
+        "analyzedLines": 183,
+        "sourceDigest": "b2b4cb11510bea63fc30fb44ae6a53c2fa36c28375af3da3a46cedd685d1dbdf",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/tests/unit/rvf-write-batching.test.ts",
+        "engineId": "patterns",
+        "readLines": 371,
+        "analyzedLines": 371,
+        "sourceDigest": "8c248892d359db45169cce029f6f46e6dcf5d2d643d10033434624f3bc004d1b",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/midstream/AIMDS/vitest.config.ts",
+        "engineId": "patterns",
+        "readLines": 22,
+        "analyzedLines": 22,
+        "sourceDigest": "a2d6a3b21ef2705a754960e489f43b02941a598266bb9c1db26578b4af6b1329",
+        "status": "analyzed"
+      }
+    ],
+    "engines": [
+      {
+        "id": "patterns",
+        "requested": true,
+        "required": true,
+        "scope": "requested-files",
+        "status": "partial",
+        "analyzedFiles": 40,
+        "ruleIds": [
+          "sqli-string-concat",
+          "sqli-template-literal",
+          "sqli-raw-query",
+          "sqli-exec",
+          "xss-innerhtml",
+          "xss-document-write",
+          "xss-dangerously-set",
+          "xss-eval",
+          "xss-new-function",
+          "xss-outerhtml",
+          "secret-aws-access-key",
+          "secret-aws-secret-key",
+          "secret-openai-key",
+          "secret-generic-password",
+          "secret-api-key",
+          "secret-jwt",
+          "secret-private-key",
+          "secret-github-token",
+          "secret-slack-token",
+          "secret-generic-assignment",
+          "path-traversal-readfile",
+          "path-traversal-pattern",
+          "path-traversal-writefile",
+          "path-traversal-createstream",
+          "cmd-injection-exec",
+          "cmd-injection-spawn",
+          "cmd-injection-shell-true",
+          "misc-cors-wildcard",
+          "misc-debug-enabled",
+          "misc-ssl-disabled",
+          "misc-helmet-missing",
+          "deser-yaml-load",
+          "deser-serialize-js",
+          "auth-weak-jwt-secret",
+          "auth-no-algorithm"
+        ],
+        "rulesetDigest": "ddb804c256ddfa750b639fe8b6ef4f628740a85b224ad298efeb57d6190b4385",
+        "ruleCoverage": "known",
+        "errors": [],
+        "limitations": [
+          "Built-in pattern matching covers supported JavaScript and TypeScript inputs only."
+        ]
+      },
+      {
+        "id": "semgrep",
+        "requested": true,
+        "required": false,
+        "status": "failed",
+        "scope": "parent-directory",
+        "target": "/home/assess/assess/src/midstream/AIMDS",
+        "ruleCoverage": "unknown",
+        "errors": [
+          "Semgrep reported 2 execution error(s)."
+        ],
+        "limitations": [
+          "Optional Semgrep scans a parent directory; requested-file membership and executed-rule coverage are unverified."
+        ]
+      }
+    ],
+    "limitations": [
+      "Built-in pattern matching covers supported JavaScript and TypeScript inputs only.",
+      "Optional Semgrep scans a parent directory; requested-file membership and executed-rule coverage are unverified."
+    ]
+  }
+}

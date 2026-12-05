@@ -19,9 +19,9 @@ Repo `agenticsorg/lean-agentic` at `a8b10e8` (unchanged since 4 Dec); npm `lean-
 | LA-05 | Hash-consing is collision-safe | PARTIAL: with a 16-bit hash, a collision after 442 interns silently overwrote `Var(v328)`. With the real 64-bit hash the birthday bound is ≈5.06e9 terms, so it's a latent bug, not an immediate one: on collision the arena returns the wrong term instead of comparing structure | `la-extras.txt` |
 | LA-06 | Agent proof validation | FAIL: an ill-typed "proof" of `1 = 2` is marked `mathematically_valid = true`; the check is `contains("→") && contains("λ")` | `la-extras.txt` |
 | LA-07 | Multi-agent quorum signing | FAIL: the quorum auto-signs that invalid proof 5/5 | `la-extras.txt` |
-| LA-10 | Parser robustness | UNTESTED (time) |  |
+| LA-10 | Parser robustness | FAIL (DoS): `leanr-syntax` recurses without a depth limit. 10,000 nested brackets, 10,000 nested `fun x =>` or 10,000 unclosed `(` overflow the stack and abort the process (SIGABRT, exit 134); 1,000,000 chained arrows also overflow. 1,000 levels parse in ≈1 ms. Coverage-guided fuzzing of `parse_decls` (30 min, 6 workers, ≈76M execs, inputs ≤4 KB): 0 crashes, so the bug needs inputs larger than the fuzzer tried | `la10/nesting.txt`, `la10/fuzz.log`, `probes/vm/la-fuzz` |
 | LA-11 | "0.03 ns" / "nanosecond Lean" | FAIL: ≈451 ns per check for a small term, 1,605 ns for the False proof. 0.03 ns is less than one CPU cycle | `la-extras.txt` |
-| LA-12 | Used in the Riemann/OpenAI Lean work | UNTESTED: no public dependency path found; nothing in the repo references it |  |
+| LA-12 | Used in the Riemann/OpenAI Lean work | FAIL (no evidence): 0 Lean-language files on GitHub reference lean-agentic; 0 references in leanprover-community/riemann-hypothesis, lsernau/grh-lean or CocoSgt/riemann-hypothesis-lean. crates.io reverse deps are 4, all from the same author (leanr-wasm, leanr-rag-gateway, ruvector-verified, conformal-prediction). 110,570 downloads, 33,148 recent | `la12/la12-provenance.txt`, `la12/*.json` |
 | LA-13 | Safe Rust | PASS: cargo-geiger 100% safe; 8 `unsafe` blocks in non-kernel code, 202 `unwrap/expect`; semgrep 0 findings | `../static/geiger-lean-agentic.txt` |
 
 npm 0.3.4 exports only `init, LeanDemo, createDemo, quickStart, setDebug, wasm`: a demo wrapper, not a usable checker API.
@@ -31,3 +31,7 @@ npm 0.3.4 exports only `init, LeanDemo, createDemo, quickStart, setDebug, wasm`:
 ```
 cd probes/vm/la-search2 && cargo run --release -- 7
 ```
+
+## Phase 4: agent review
+
+INCOMPLETE. A read-only Claude review of lean-agentic was started on the VM alongside the QuDAG and workbench reviews. It hadn't written its report by 2:57 PM, and the Claude session had ended (the SSH window it ran in closed). No agent findings are recorded for lean-agentic. The findings above all come from the scripted checks.

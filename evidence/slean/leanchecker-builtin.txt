@@ -1,0 +1,7 @@
+== leanchecker --fresh Slean
+rc=0 secs=100
+== leanchecker Slean.DoesNotExist
+uncaught exception: Could not find any oleans for: Slean.DoesNotExist
+rc=1 secs=0
+== leanchecker --help
+rc=0 secs=11

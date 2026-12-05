@@ -185,3 +185,19 @@ INFO: A corpus is not provided, starting from an empty corpus
 #15655446	REDUCE cov: 145 ft: 229 corp: 59/1966b lim: 65536 exec/s: 9269 rss: 84Mb L: 71/72 MS: 5 CMP-CrossOver-CopyPart-CrossOver-EraseBytes- DE: "\002\000\000\000"-
 #16736284	REDUCE cov: 145 ft: 229 corp: 59/1965b lim: 65536 exec/s: 9066 rss: 84Mb L: 70/72 MS: 3 EraseBytes-CrossOver-CrossOver-
 #16777216	pulse  cov: 145 ft: 229 corp: 59/1965b lim: 65536 exec/s: 9068 rss: 84Mb
+#33554432	pulse  cov: 145 ft: 229 corp: 59/1965b lim: 65536 exec/s: 9380 rss: 86Mb
+#37103565	REDUCE cov: 145 ft: 229 corp: 59/1964b lim: 65536 exec/s: 9355 rss: 86Mb L: 69/72 MS: 1 EraseBytes-
+#53535625	REDUCE cov: 145 ft: 229 corp: 59/1962b lim: 65536 exec/s: 9421 rss: 86Mb L: 25/72 MS: 5 ChangeBinInt-ChangeBit-EraseBytes-CrossOver-PersAutoDict- DE: "\377\002"-
+#57909692	REDUCE cov: 145 ft: 229 corp: 59/1961b lim: 65536 exec/s: 9367 rss: 86Mb L: 27/72 MS: 2 EraseBytes-CrossOver-
+#57930039	REDUCE cov: 145 ft: 229 corp: 59/1960b lim: 65536 exec/s: 9367 rss: 86Mb L: 26/72 MS: 2 EraseBytes-CrossOver-
+#66519094	DONE   cov: 145 ft: 229 corp: 59/1960b lim: 65536 exec/s: 9237 rss: 86Mb
+###### Recommended dictionary. ######
+"\377\377" # Uses: 998351
+"\000\000\000\000" # Uses: 995053
+"\377\377\377\377\377\377\377\011" # Uses: 991033
+"\377\002" # Uses: 998310
+"\377\377\377\377\377\017\000\000" # Uses: 915640
+"\000\001" # Uses: 710269
+"\002\000\000\000" # Uses: 688719
+###### End of recommended dictionary. ######
+Done 66519094 runs in 7201 second(s)

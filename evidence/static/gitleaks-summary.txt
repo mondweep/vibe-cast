@@ -1,0 +1,25 @@
+rvm gitleaks rc=0 findings=0
+qudag gitleaks rc=1 findings=10
+lean-agentic gitleaks rc=0 findings=0
+midstream gitleaks rc=1 findings=14
+ruqu gitleaks rc=1 findings=7
+gitleaks-lean-agentic.json {}
+gitleaks-midstream.json {'generic-api-key': 12, 'jwt': 2}
+    jwt AIMDS/tests/fixtures/injection-corpus.json 450 a2ea5bba
+    jwt AIMDS/tests/fixtures/injection-corpus.json 450 bc9c3714
+    generic-api-key docs/npm/VECTOR_CACHE_GUIDE.md 173 35c56aec
+    generic-api-key docs/SECURITY_AUDIT_SUMMARY.md 18 612bb8ff
+    generic-api-key docs/SECURITY_AUDIT_SUMMARY.md 30 612bb8ff
+gitleaks-qudag.json {'generic-api-key': 6, 'curl-auth-header': 4}
+    generic-api-key examples/bitchat/src/protocol/envelope.rs 89 dfd10011
+    curl-auth-header packages/mcp-sse/README.md 180 47ff9665
+    curl-auth-header packages/mcp-sse/API.md 18 47ff9665
+    generic-api-key docs/mcp/security-model.md 205 073ac6a3
+    generic-api-key qudag-testnet/test-mcp-endpoints.sh 174 2e3cc17a
+gitleaks-ruqu.json {'generic-api-key': 7}
+    generic-api-key docs/research/ruqu-research-measured.json 4 5921260d
+    generic-api-key docs/research/ruqu-research-measured.json 102 5921260d
+    generic-api-key docs/research/ruqu-research.rvf.json 1 5921260d
+    generic-api-key docs/research/ruqu-research.rvf.json 1 5921260d
+    generic-api-key docs/research/wasm-manifest.json 43 6ebec77d
+gitleaks-rvm.json {}

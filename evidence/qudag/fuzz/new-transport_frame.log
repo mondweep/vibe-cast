@@ -61,3 +61,6 @@ INFO: A corpus is not provided, starting from an empty corpus
 #134217728	pulse  cov: 38 ft: 38 corp: 5/118b lim: 65536 exec/s: 271146 rss: 532Mb
 #268435456	pulse  cov: 38 ft: 38 corp: 5/118b lim: 65536 exec/s: 278460 rss: 533Mb
 #536870912	pulse  cov: 38 ft: 38 corp: 5/118b lim: 65536 exec/s: 275036 rss: 534Mb
+#1073741824	pulse  cov: 38 ft: 38 corp: 5/118b lim: 65536 exec/s: 285341 rss: 535Mb
+#1985331311	DONE   cov: 38 ft: 38 corp: 5/118b lim: 65536 exec/s: 275702 rss: 535Mb
+Done 1985331311 runs in 7201 second(s)

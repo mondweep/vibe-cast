@@ -1,0 +1,735 @@
+{
+  "vulnerabilities": [
+    {
+      "severity": "high",
+      "type": "XSS via innerHTML Assignment",
+      "file": "/home/assess/assess/src/rvm/examples/agent-workbench/public/agent-terminal-pages.js",
+      "line": 19,
+      "message": "Direct innerHTML assignment with potentially unsanitized content [CWE-79]"
+    },
+    {
+      "severity": "high",
+      "type": "XSS via innerHTML Assignment",
+      "file": "/home/assess/assess/src/rvm/examples/agent-workbench/public/agent-terminal-pages.js",
+      "line": 106,
+      "message": "Direct innerHTML assignment with potentially unsanitized content [CWE-79]"
+    },
+    {
+      "severity": "critical",
+      "type": "SQL Injection via Dynamic Execution",
+      "file": "/home/assess/assess/src/rvm/examples/agent-workbench/public/app.js",
+      "line": 206,
+      "message": "Dynamic SQL execution with string concatenation detected [CWE-89]"
+    },
+    {
+      "severity": "critical",
+      "type": "Command Injection via exec()",
+      "file": "/home/assess/assess/src/rvm/examples/agent-workbench/public/app.js",
+      "line": 206,
+      "message": "Shell command execution with unsanitized input [CWE-78]"
+    },
+    {
+      "severity": "high",
+      "type": "XSS via innerHTML Assignment",
+      "file": "/home/assess/assess/src/rvm/examples/agent-workbench/public/commands.js",
+      "line": 7,
+      "message": "Direct innerHTML assignment with potentially unsanitized content [CWE-79]"
+    },
+    {
+      "severity": "high",
+      "type": "XSS via innerHTML Assignment",
+      "file": "/home/assess/assess/src/rvm/examples/agent-workbench/public/memory-activity-pages.js",
+      "line": 18,
+      "message": "Direct innerHTML assignment with potentially unsanitized content [CWE-79]"
+    },
+    {
+      "severity": "high",
+      "type": "XSS via innerHTML Assignment",
+      "file": "/home/assess/assess/src/rvm/examples/agent-workbench/public/memory-activity-pages.js",
+      "line": 105,
+      "message": "Direct innerHTML assignment with potentially unsanitized content [CWE-79]"
+    },
+    {
+      "severity": "high",
+      "type": "XSS via innerHTML Assignment",
+      "file": "/home/assess/assess/src/rvm/examples/agent-workbench/public/network-page.js",
+      "line": 73,
+      "message": "Direct innerHTML assignment with potentially unsanitized content [CWE-79]"
+    },
+    {
+      "severity": "high",
+      "type": "XSS via innerHTML Assignment",
+      "file": "/home/assess/assess/src/rvm/examples/agent-workbench/public/runner.js",
+      "line": 11,
+      "message": "Direct innerHTML assignment with potentially unsanitized content [CWE-79]"
+    },
+    {
+      "severity": "high",
+      "type": "XSS via innerHTML Assignment",
+      "file": "/home/assess/assess/src/rvm/examples/agent-workbench/public/runtime-health.js",
+      "line": 26,
+      "message": "Direct innerHTML assignment with potentially unsanitized content [CWE-79]"
+    },
+    {
+      "severity": "high",
+      "type": "XSS via innerHTML Assignment",
+      "file": "/home/assess/assess/src/rvm/examples/agent-workbench/public/terminal-sessions.js",
+      "line": 12,
+      "message": "Direct innerHTML assignment with potentially unsanitized content [CWE-79]"
+    },
+    {
+      "severity": "high",
+      "type": "XSS via innerHTML Assignment",
+      "file": "/home/assess/assess/src/rvm/examples/agent-workbench/public/terminal-tools.js",
+      "line": 37,
+      "message": "Direct innerHTML assignment with potentially unsanitized content [CWE-79]"
+    },
+    {
+      "severity": "high",
+      "type": "XSS via innerHTML Assignment",
+      "file": "/home/assess/assess/src/rvm/examples/agent-workbench/public/wireguard.js",
+      "line": 11,
+      "message": "Direct innerHTML assignment with potentially unsanitized content [CWE-79]"
+    },
+    {
+      "severity": "critical",
+      "type": "SQL Injection via Dynamic Execution",
+      "file": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/npx-registry-fixture.mjs",
+      "line": 39,
+      "message": "Dynamic SQL execution with string concatenation detected [CWE-89]"
+    },
+    {
+      "severity": "critical",
+      "type": "SQL Injection via Dynamic Execution",
+      "file": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/npx-registry-fixture.mjs",
+      "line": 74,
+      "message": "Dynamic SQL execution with string concatenation detected [CWE-89]"
+    },
+    {
+      "severity": "high",
+      "type": "Path Traversal via File Read",
+      "file": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/npx-registry-fixture.mjs",
+      "line": 40,
+      "message": "File read operation with concatenated path may allow directory traversal [CWE-22]"
+    },
+    {
+      "severity": "high",
+      "type": "Path Traversal via File Write",
+      "file": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/npx-registry-fixture.mjs",
+      "line": 33,
+      "message": "File write operation with concatenated path may allow directory traversal [CWE-22]"
+    },
+    {
+      "severity": "high",
+      "type": "Path Traversal via File Write",
+      "file": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/npx-registry-fixture.mjs",
+      "line": 34,
+      "message": "File write operation with concatenated path may allow directory traversal [CWE-22]"
+    },
+    {
+      "severity": "critical",
+      "type": "Command Injection via exec()",
+      "file": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/npx-registry-fixture.mjs",
+      "line": 39,
+      "message": "Shell command execution with unsanitized input [CWE-78]"
+    },
+    {
+      "severity": "critical",
+      "type": "Command Injection via exec()",
+      "file": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/npx-registry-fixture.mjs",
+      "line": 74,
+      "message": "Shell command execution with unsanitized input [CWE-78]"
+    }
+  ],
+  "target": "/home/assess/assess/src/rvm/examples/agent-workbench",
+  "scanType": "SAST",
+  "checks": [
+    {
+      "name": "SAST",
+      "status": "complete"
+    }
+  ],
+  "status": "complete",
+  "discovery": {
+    "status": "complete",
+    "policy": "aqe-security-source-files@1",
+    "issues": [],
+    "excludedPaths": [
+      "/home/assess/assess/src/rvm/examples/agent-workbench/node_modules"
+    ]
+  },
+  "coverage": {
+    "filesScanned": 54,
+    "linesScanned": 5365,
+    "rulesApplied": 35,
+    "rulesAppliedScope": "built-in-patterns"
+  },
+  "evidence": {
+    "schemaVersion": 1,
+    "completeness": "complete",
+    "requestedFiles": 54,
+    "requestedPaths": [
+      "/home/assess/assess/src/rvm/examples/agent-workbench/cloudflare/bench-first-result.mjs",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/cloudflare/bench-session.mjs",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/cloudflare/bench.mjs",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/cloudflare/build.mjs",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/cloudflare/profile-clients.mjs",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/cloudflare/profile-hook.mjs",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/cloudflare/worker.mjs",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/cloudflare/worker.test.mjs",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/guest-package-server.mjs",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/headless-agents.mjs",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/playwright.config.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/probe.mjs",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/public/acceleration.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/public/agent-terminal-pages.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/public/app.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/public/checkpoint.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/public/commands.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/public/dashboard.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/public/edge.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/public/editor.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/public/guest-assets.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/public/guest-packages.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/public/guest-programs/ai-defense.mjs",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/public/guest-programs/fann.mjs",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/public/guest-programs/ruflo-latest.mjs",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/public/headless.mjs",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/public/memory-activity-pages.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/public/network-page.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/public/ruflo.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/public/runner.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/public/runtime-health.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/public/terminal-sessions.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/public/terminal-tools.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/public/wireguard.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/public/workspace-pages.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/server.mjs",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/test-results/headless-downloaded-headle-a2a8c-d-executes-a-local-workflow/workflow.mjs",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/tests/agent-task.spec.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/tests/agent-terminal-pages.spec.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/tests/commands.spec.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/tests/disk-boot.spec.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/tests/guest-assets.spec.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/tests/headless.spec.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/tests/memory-activity.spec.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/tests/network-page.spec.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/tests/npx-latest.spec.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/tests/npx-registry-fixture.mjs",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/tests/page-routing.spec.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/tests/provider-fixture.mjs",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/tests/runtime-health.spec.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/tests/terminal-sessions.spec.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/tests/terminal-tools.spec.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/tests/wireguard.spec.js",
+      "/home/assess/assess/src/rvm/examples/agent-workbench/tests/workbench.spec.js"
+    ],
+    "duplicateInputs": 0,
+    "files": [
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/cloudflare/bench-first-result.mjs",
+        "engineId": "patterns",
+        "readLines": 51,
+        "analyzedLines": 51,
+        "sourceDigest": "7bacc6c518ea1f03302a04b1a7b304a87fa28e029799a91bf7d9aaf9ea1dbcd2",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/cloudflare/bench-session.mjs",
+        "engineId": "patterns",
+        "readLines": 73,
+        "analyzedLines": 73,
+        "sourceDigest": "caf60ffd21f03c665a0f5a54901758f6ff9476584828f4a4d9277073a7d51dd1",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/cloudflare/bench.mjs",
+        "engineId": "patterns",
+        "readLines": 82,
+        "analyzedLines": 82,
+        "sourceDigest": "57104f884e50b956e5814fe794ef5d26b552b72faaf717194a69bbed6743ff7c",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/cloudflare/build.mjs",
+        "engineId": "patterns",
+        "readLines": 261,
+        "analyzedLines": 261,
+        "sourceDigest": "ca9a185765f37417b66474fc7b77e03cf0b417d68d24129c8276109b34f774a0",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/cloudflare/profile-clients.mjs",
+        "engineId": "patterns",
+        "readLines": 34,
+        "analyzedLines": 34,
+        "sourceDigest": "deb93c459928de913ea61c000963fec836d2f0b739823028e46ecca003660d6c",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/cloudflare/profile-hook.mjs",
+        "engineId": "patterns",
+        "readLines": 24,
+        "analyzedLines": 24,
+        "sourceDigest": "25acdc0bcb9121563d1ec1518e99dc5032030240c166ab5c164ab8a2d0786584",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/cloudflare/worker.mjs",
+        "engineId": "patterns",
+        "readLines": 176,
+        "analyzedLines": 176,
+        "sourceDigest": "599f38faaf495545c21bdd2c27ff626b647adfb1f380c62b083bf1619649b107",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/cloudflare/worker.test.mjs",
+        "engineId": "patterns",
+        "readLines": 145,
+        "analyzedLines": 145,
+        "sourceDigest": "59c8511b2e513b39c761fd5790ec425624f8cd123288278e1ff5b01beed6c778",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/guest-package-server.mjs",
+        "engineId": "patterns",
+        "readLines": 68,
+        "analyzedLines": 68,
+        "sourceDigest": "327e29d1627c83bfd3abf9c1aa6c550ea4d24d9225bfa57d03bc6a0aebedf72e",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/headless-agents.mjs",
+        "engineId": "patterns",
+        "readLines": 8,
+        "analyzedLines": 8,
+        "sourceDigest": "382e391c9a17d6726f8f42f218f345aecce87f60541c8904f59f1ea1a28f3bd3",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/playwright.config.js",
+        "engineId": "patterns",
+        "readLines": 32,
+        "analyzedLines": 32,
+        "sourceDigest": "706b8f255467ea95105b43ada9dcf2de3167d363a415b9ff75c84b55ed60c61e",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/probe.mjs",
+        "engineId": "patterns",
+        "readLines": 66,
+        "analyzedLines": 66,
+        "sourceDigest": "6ee92f82e018edfdd548273f5fa57da296f2a31a16941ba51a255d07d68d0aae",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/public/acceleration.js",
+        "engineId": "patterns",
+        "readLines": 99,
+        "analyzedLines": 99,
+        "sourceDigest": "7cbd627d4026ff9994113852e0bbb15e0d26d8b956bc5ee0a860b8d16481eb9d",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/public/agent-terminal-pages.js",
+        "engineId": "patterns",
+        "readLines": 204,
+        "analyzedLines": 204,
+        "sourceDigest": "6d51fea98c9b33d0a96e0dc6b095464af7eefd700cb04118b77e51f4d0f42d7b",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/public/app.js",
+        "engineId": "patterns",
+        "readLines": 316,
+        "analyzedLines": 316,
+        "sourceDigest": "59289aa38e3c3e3a45f82b0878aa2dbb6f46da5ddfd0256ab66037ea72ddc0eb",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/public/checkpoint.js",
+        "engineId": "patterns",
+        "readLines": 27,
+        "analyzedLines": 27,
+        "sourceDigest": "7fd8c983b397b7b3c397bff8e10305b56e9f9a98ecebf9412faa220eb416e619",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/public/commands.js",
+        "engineId": "patterns",
+        "readLines": 101,
+        "analyzedLines": 101,
+        "sourceDigest": "ab6131f90a9c191f40b323972b0927522850001338e544ebed1ec33722dd5723",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/public/dashboard.js",
+        "engineId": "patterns",
+        "readLines": 76,
+        "analyzedLines": 76,
+        "sourceDigest": "ac378a991be3d718563fbfa1226a39fd26d53e3e21d594bc53f4e95e26db2310",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/public/edge.js",
+        "engineId": "patterns",
+        "readLines": 72,
+        "analyzedLines": 72,
+        "sourceDigest": "e4f3603775f3ed70ed5b72c212b99d07fde8d68ff6539aea845ffd6a13ba276b",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/public/editor.js",
+        "engineId": "patterns",
+        "readLines": 417,
+        "analyzedLines": 417,
+        "sourceDigest": "749552a5de7d6c601b3325ccdf1ffbd9fce6dbc9a20ce4cab8b10fb2f7a60c96",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/public/guest-assets.js",
+        "engineId": "patterns",
+        "readLines": 75,
+        "analyzedLines": 75,
+        "sourceDigest": "0d669a53a31a0705af29187bc86b6836396c28c681385719bb5288bd0864cc25",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/public/guest-packages.js",
+        "engineId": "patterns",
+        "readLines": 24,
+        "analyzedLines": 24,
+        "sourceDigest": "90da4f53eb8fdaf6e39dde7161ecb6db87a7305fbd1b5390c5dd516d6c15c7aa",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/public/guest-programs/ai-defense.mjs",
+        "engineId": "patterns",
+        "readLines": 39,
+        "analyzedLines": 39,
+        "sourceDigest": "ac9567221e0a44bc9b335359659b693c48c5f2ce5753f422cc963fc5876ee2bc",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/public/guest-programs/fann.mjs",
+        "engineId": "patterns",
+        "readLines": 89,
+        "analyzedLines": 89,
+        "sourceDigest": "a27f802b1c6d5e324677a4ef6ed01983a2e1d46a53531230cc11cf6c8cdb13c7",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/public/guest-programs/ruflo-latest.mjs",
+        "engineId": "patterns",
+        "readLines": 96,
+        "analyzedLines": 96,
+        "sourceDigest": "98a702b0b6f3b57714d21fe5a07d4d47ac482a99645c86a9c9bcc2b74f763e12",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/public/headless.mjs",
+        "engineId": "patterns",
+        "readLines": 63,
+        "analyzedLines": 63,
+        "sourceDigest": "ef9878af2879aa5d5a539be247e30021e9b40c068afc2ee457ae8287bfe03b2e",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/public/memory-activity-pages.js",
+        "engineId": "patterns",
+        "readLines": 177,
+        "analyzedLines": 177,
+        "sourceDigest": "a042528770d80f13277936da6cfaf07ed1ccb981933ae1126eb75190bb47afaa",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/public/network-page.js",
+        "engineId": "patterns",
+        "readLines": 156,
+        "analyzedLines": 156,
+        "sourceDigest": "1ddbeb3ddf71a0a0d47f4968244476845d92eaa49598b934d7e10eed422d941a",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/public/ruflo.js",
+        "engineId": "patterns",
+        "readLines": 111,
+        "analyzedLines": 111,
+        "sourceDigest": "1315d2b45a626b9b3f9c0d24c39b1881906bf8dcec28bd30a6199d91c9925a17",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/public/runner.js",
+        "engineId": "patterns",
+        "readLines": 81,
+        "analyzedLines": 81,
+        "sourceDigest": "3f148fb3874bbbd8c34c3f8709471a7bf0443c63d11ae01ed75db3a402ea52e8",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/public/runtime-health.js",
+        "engineId": "patterns",
+        "readLines": 115,
+        "analyzedLines": 115,
+        "sourceDigest": "ea12a69de836bc0a748281787fbee0941662547a68e720b68aa137157a047726",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/public/terminal-sessions.js",
+        "engineId": "patterns",
+        "readLines": 230,
+        "analyzedLines": 230,
+        "sourceDigest": "dc5b31c49b4d71e13bf1dce6a8313215ae7a724b9a5395bd1563cc65a702b233",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/public/terminal-tools.js",
+        "engineId": "patterns",
+        "readLines": 112,
+        "analyzedLines": 112,
+        "sourceDigest": "72ec6e23b4fe430d2d74260085e46ee75268272e37ba72a81809a3774bdda154",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/public/wireguard.js",
+        "engineId": "patterns",
+        "readLines": 222,
+        "analyzedLines": 222,
+        "sourceDigest": "26b89b9a8b70718fcd3b2c359e02cc4a07871b0e95856e40733cc667937a58e0",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/public/workspace-pages.js",
+        "engineId": "patterns",
+        "readLines": 107,
+        "analyzedLines": 107,
+        "sourceDigest": "4ba85af398d3ac14cb4937e88c8ce14beb0610731d58c28609091acc296ad7a8",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/server.mjs",
+        "engineId": "patterns",
+        "readLines": 38,
+        "analyzedLines": 38,
+        "sourceDigest": "43333b22df0483367d2b10b61fa33669bd5a587510162521ba55f8fd347ef55d",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/test-results/headless-downloaded-headle-a2a8c-d-executes-a-local-workflow/workflow.mjs",
+        "engineId": "patterns",
+        "readLines": 1,
+        "analyzedLines": 1,
+        "sourceDigest": "69d1a45d1055a14aa4933df916423cdc1790ade296f1cc81e1eb26c5f5b51934",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/agent-task.spec.js",
+        "engineId": "patterns",
+        "readLines": 96,
+        "analyzedLines": 96,
+        "sourceDigest": "f595c7c56cbcb60c57e07f60f48bf1c9bdf6f01872a656029badc2b0ed16057f",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/agent-terminal-pages.spec.js",
+        "engineId": "patterns",
+        "readLines": 53,
+        "analyzedLines": 53,
+        "sourceDigest": "5f2981cea5944df740cdeb6f79234fb7e6b6e931edc1f97763efca14d7ca1e7c",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/commands.spec.js",
+        "engineId": "patterns",
+        "readLines": 42,
+        "analyzedLines": 42,
+        "sourceDigest": "ecd0704b6bdf9fb81d12ae94b1230d172434f97f1dd99fd9760116f17bef39c5",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/disk-boot.spec.js",
+        "engineId": "patterns",
+        "readLines": 95,
+        "analyzedLines": 95,
+        "sourceDigest": "4d27379fdda31033d3be649786098c597dc8ae52ef0b641b098f3b7a91f66acb",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/guest-assets.spec.js",
+        "engineId": "patterns",
+        "readLines": 59,
+        "analyzedLines": 59,
+        "sourceDigest": "4bcd77e7446b32414b5bafdf69c7daaaf4e2e20f5b44c54215a07e732a2300f5",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/headless.spec.js",
+        "engineId": "patterns",
+        "readLines": 26,
+        "analyzedLines": 26,
+        "sourceDigest": "5cc9d6a59a9643b73d79e6b25b76aab31febf6c296958661e70f29166fc601cb",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/memory-activity.spec.js",
+        "engineId": "patterns",
+        "readLines": 87,
+        "analyzedLines": 87,
+        "sourceDigest": "c8c2cb4a3f0f91dd1f9ec384915b53ee002596fbf8157b10881903e67532ad13",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/network-page.spec.js",
+        "engineId": "patterns",
+        "readLines": 33,
+        "analyzedLines": 33,
+        "sourceDigest": "74c6ee3b4bd37de33dc434a2d82e3362842116e2c4d462903e3443aecdd64be7",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/npx-latest.spec.js",
+        "engineId": "patterns",
+        "readLines": 65,
+        "analyzedLines": 65,
+        "sourceDigest": "c5a704fafdf26915b38a4e4538d128d47abfa6ee95305c69a60a4f08d4abd0d2",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/npx-registry-fixture.mjs",
+        "engineId": "patterns",
+        "readLines": 102,
+        "analyzedLines": 102,
+        "sourceDigest": "da3fa34bce1e454baf4fae2ade72873decb423ad98ec95926571bb23a8e490f5",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/page-routing.spec.js",
+        "engineId": "patterns",
+        "readLines": 30,
+        "analyzedLines": 30,
+        "sourceDigest": "ba2e078c2c8461db3f296d3bb6a33ccc37b833305921c1d57a42e9097d51ff2a",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/provider-fixture.mjs",
+        "engineId": "patterns",
+        "readLines": 164,
+        "analyzedLines": 164,
+        "sourceDigest": "1c2bed7b8d2abb7567687c4ab059e0de3ac4215059dd90522c42dc8acec4ceeb",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/runtime-health.spec.js",
+        "engineId": "patterns",
+        "readLines": 37,
+        "analyzedLines": 37,
+        "sourceDigest": "69b7a8b48d19f1677c6f8bf0b75779e689e5300072da3216198e4cb8100499a5",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/terminal-sessions.spec.js",
+        "engineId": "patterns",
+        "readLines": 49,
+        "analyzedLines": 49,
+        "sourceDigest": "551cadd917b10307a5884f240123f99deca0d419c36d054c2ab0aec598e3b728",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/terminal-tools.spec.js",
+        "engineId": "patterns",
+        "readLines": 52,
+        "analyzedLines": 52,
+        "sourceDigest": "7c54546d2f15b0a471522c879ffb583f1d8f03fed92daf313c45e50c5b3c907a",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/wireguard.spec.js",
+        "engineId": "patterns",
+        "readLines": 67,
+        "analyzedLines": 67,
+        "sourceDigest": "ced0803eef2e188f3e059d43ebdc23a1a4a64c4bb5eb931672175d2a27d2370d",
+        "status": "analyzed"
+      },
+      {
+        "path": "/home/assess/assess/src/rvm/examples/agent-workbench/tests/workbench.spec.js",
+        "engineId": "patterns",
+        "readLines": 240,
+        "analyzedLines": 240,
+        "sourceDigest": "834bed155eb7ede08fff5be11d438dfed3043343654b70342db581acd9c8def9",
+        "status": "analyzed"
+      }
+    ],
+    "engines": [
+      {
+        "id": "patterns",
+        "requested": true,
+        "required": true,
+        "scope": "requested-files",
+        "status": "completed",
+        "analyzedFiles": 54,
+        "ruleIds": [
+          "sqli-string-concat",
+          "sqli-template-literal",
+          "sqli-raw-query",
+          "sqli-exec",
+          "xss-innerhtml",
+          "xss-document-write",
+          "xss-dangerously-set",
+          "xss-eval",
+          "xss-new-function",
+          "xss-outerhtml",
+          "secret-aws-access-key",
+          "secret-aws-secret-key",
+          "secret-openai-key",
+          "secret-generic-password",
+          "secret-api-key",
+          "secret-jwt",
+          "secret-private-key",
+          "secret-github-token",
+          "secret-slack-token",
+          "secret-generic-assignment",
+          "path-traversal-readfile",
+          "path-traversal-pattern",
+          "path-traversal-writefile",
+          "path-traversal-createstream",
+          "cmd-injection-exec",
+          "cmd-injection-spawn",
+          "cmd-injection-shell-true",
+          "misc-cors-wildcard",
+          "misc-debug-enabled",
+          "misc-ssl-disabled",
+          "misc-helmet-missing",
+          "deser-yaml-load",
+          "deser-serialize-js",
+          "auth-weak-jwt-secret",
+          "auth-no-algorithm"
+        ],
+        "rulesetDigest": "ddb804c256ddfa750b639fe8b6ef4f628740a85b224ad298efeb57d6190b4385",
+        "ruleCoverage": "known",
+        "errors": [],
+        "limitations": [
+          "Built-in pattern matching covers supported JavaScript and TypeScript inputs only."
+        ]
+      },
+      {
+        "id": "semgrep",
+        "requested": true,
+        "required": false,
+        "status": "failed",
+        "scope": "parent-directory",
+        "target": "/home/assess/assess/src/rvm/examples/agent-workbench",
+        "ruleCoverage": "unknown",
+        "errors": [
+          "Semgrep reported 2 execution error(s)."
+        ],
+        "limitations": [
+          "Optional Semgrep scans a parent directory; requested-file membership and executed-rule coverage are unverified."
+        ]
+      }
+    ],
+    "limitations": [
+      "Built-in pattern matching covers supported JavaScript and TypeScript inputs only.",
+      "Optional Semgrep scans a parent directory; requested-file membership and executed-rule coverage are unverified."
+    ]
+  }
+}
