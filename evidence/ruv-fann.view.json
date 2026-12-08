@@ -1,0 +1,195 @@
+{
+  "_id": "ruv-fann@0.3.0",
+  "_rev": "6-6d78c793d2e316286d07d077d5de4589",
+  "name": "ruv-fann",
+  "dist-tags": {
+    "latest": "0.3.0"
+  },
+  "versions": [
+    "0.0.0-stage",
+    "0.1.0",
+    "0.1.1",
+    "0.1.2",
+    "0.2.0",
+    "0.3.0"
+  ],
+  "time": {
+    "created": "2026-11-10T04:21:37.440Z",
+    "modified": "2026-11-11T13:45:56.482Z",
+    "0.0.0-stage": "2026-11-10T04:21:37.440Z",
+    "0.1.0": "2026-11-10T04:22:54.377Z",
+    "0.1.1": "2026-11-10T16:27:55.258Z",
+    "0.1.2": "2026-11-10T16:45:09.451Z",
+    "0.2.0": "2026-11-11T05:09:45.561Z",
+    "0.3.0": "2026-11-11T13:45:56.067Z"
+  },
+  "bugs": {
+    "url": "https://github.com/ruvnet/ruv-FANN/issues"
+  },
+  "license": "MIT",
+  "homepage": "https://ruvnet.github.io/ruv-FANN/",
+  "keywords": [
+    "ruv-fann",
+    "neural-network",
+    "machine-learning",
+    "webassembly",
+    "wasm",
+    "simd",
+    "javascript",
+    "typescript",
+    "nodejs",
+    "browser",
+    "inference",
+    "training",
+    "sgd",
+    "adamw",
+    "weight-space-programming",
+    "model-editing",
+    "bounded-search",
+    "model-evaluation",
+    "agentdb",
+    "agenticow"
+  ],
+  "repository": {
+    "url": "git+https://github.com/ruvnet/ruv-FANN.git",
+    "type": "git",
+    "directory": "packages/core"
+  },
+  "description": "Rust/WASM neural inference and training with bounded weight programming, AgentDB revisions and Agenticow copy-on-write model memory.",
+  "maintainers": [
+    "ruvnet <ruv@ruv.net>"
+  ],
+  "readmeFilename": "README.md",
+  "dist": {
+    "shasum": "ad19d8140e0705fe28bfb1e1d4a4bbd59a104540",
+    "tarball": "https://registry.npmjs.org/ruv-fann/-/ruv-fann-0.3.0.tgz",
+    "fileCount": 38,
+    "integrity": "sha512-QmhBJ6IU2wOiCH+2p2dfpVVIDJmu/meWIjJVUg+YReAEEIBr9WZTwFzK7PgUpNP1NMwzhGUGRUNdqoUKWtswNA==",
+    "signatures": [
+      {
+        "sig": "MEUCIHc3xZE+gGMQMtPJrgHja6HCEa1FS0+t80Jt28h5bInaAiEA/rmyoKvyf1cjPY3z/rGDXGcezbOLmdioD2+1zcCKMcw=",
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+      },
+      {
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+        "sig": "MEUCIQD1jKHrMdmXY2jvFFt804mYKokZJow5KfvNG/lmY7S41QIgLze2xHYqOlu9f4halhqf83TsMI2Kajg+QPO9XW3TSqE="
+      }
+    ],
+    "attestations": {
+      "url": "https://registry.npmjs.org/-/npm/v1/attestations/ruv-fann@0.3.0",
+      "provenance": {
+        "predicateType": "https://slsa.dev/provenance/v1"
+      }
+    },
+    "unpackedSize": 56486
+  },
+  "main": "./src/index.js",
+  "type": "module",
+  "_from": "file:/home/runner/work/_temp/toolkit-candidate/ruv-fann-0.3.0.tgz",
+  "types": "./src/index.d.ts",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./wsp": {
+      "types": "./src/capabilities/wsp.d.ts",
+      "import": "./src/capabilities/wsp.js"
+    },
+    "./loop": {
+      "types": "./src/capabilities/loop.d.ts",
+      "import": "./src/capabilities/loop.js"
+    },
+    "./ruos": {
+      "types": "./src/capabilities/ruos.d.ts",
+      "import": "./src/capabilities/ruos.js"
+    },
+    "./swarm": {
+      "types": "./src/capabilities/swarm.d.ts",
+      "import": "./src/capabilities/swarm.js"
+    },
+    "./search": {
+      "types": "./src/capabilities/search.d.ts",
+      "import": "./src/capabilities/search.js"
+    },
+    "./registry": {
+      "types": "./src/capabilities/registry.d.ts",
+      "import": "./src/capabilities/registry.js"
+    },
+    "./agenticow": {
+      "types": "./src/capabilities/agenticow.d.ts",
+      "import": "./src/capabilities/agenticow.js"
+    },
+    "./contracts": {
+      "types": "./src/capabilities/contracts.d.ts",
+      "import": "./src/capabilities/contracts.js"
+    },
+    "./lifecycle": {
+      "types": "./src/capabilities/lifecycle.d.ts",
+      "import": "./src/capabilities/lifecycle.js"
+    },
+    "./telemetry": {
+      "types": "./src/capabilities/telemetry.d.ts",
+      "import": "./src/capabilities/telemetry.js"
+    },
+    "./cloudflare": {
+      "types": "./src/capabilities/cloudflare.d.ts",
+      "import": "./src/capabilities/cloudflare.js"
+    },
+    "./invariants": {
+      "types": "./src/capabilities/invariants.d.ts",
+      "import": "./src/capabilities/invariants.js"
+    },
+    "./huggingface": {
+      "types": "./src/capabilities/huggingface.d.ts",
+      "import": "./src/capabilities/huggingface.js"
+    },
+    "./constellation": {
+      "types": "./src/capabilities/constellation.d.ts",
+      "import": "./src/capabilities/constellation.js"
+    },
+    "./cloudflare/build": {
+      "types": "./src/capabilities/cloudflare/build.d.ts",
+      "import": "./src/capabilities/cloudflare/build.js"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "benchmark": "node test/benchmark.mjs"
+  },
+  "version": "0.3.0",
+  "_npmUser": "ruvnet <ruv@ruv.net>",
+  "_resolved": "/home/runner/work/_temp/toolkit-candidate/ruv-fann-0.3.0.tgz",
+  "_integrity": "sha512-QmhBJ6IU2wOiCH+2p2dfpVVIDJmu/meWIjJVUg+YReAEEIBr9WZTwFzK7PgUpNP1NMwzhGUGRUNdqoUKWtswNA==",
+  "_npmVersion": "11.19.1",
+  "directories": {},
+  "_nodeVersion": "24.22.1",
+  "dependencies": {
+    "agenticow": "0.3.0",
+    "ruv-fann-wsp": "0.2.0",
+    "ruv-fann-wasm": "0.1.2",
+    "ruv-fann-wsp-loop": "0.1.0",
+    "ruv-fann-wsp-ruos": "0.1.0",
+    "ruv-fann-wsp-swarm": "0.1.0",
+    "ruv-fann-wsp-search": "0.1.0",
+    "ruvnet-constellation": "0.1.0",
+    "ruv-fann-wsp-registry": "0.1.0",
+    "ruv-fann-wsp-lifecycle": "0.1.0",
+    "ruv-fann-wsp-cloudflare": "0.1.0",
+    "ruv-fann-wsp-invariants": "0.1.0",
+    "ruv-fann-wsp-huggingface": "0.1.0",
+    "ruvnet-constellation-contracts": "0.1.0",
+    "ruvnet-constellation-telemetry": "0.1.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "_hasShrinkwrap": false,
+  "_npmOperationalInternal": {
+    "host": "s3://npm-registry-packages-npm-production",
+    "tmp": "tmp/ruv-fann_0.3.0_1794404755967_0.7523662352546472"
+  }
+}

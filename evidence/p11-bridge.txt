@@ -1,0 +1,5 @@
+round 9: mse 0.0277 -> 0.02671
+round 19: mse 0.0194 -> 0.01912
+round 29: mse 0.0149 -> 0.01424
+held-out accuracy (ruv-fann WASM, float64): 77/90
+C float32 vs ruv-fann WASM float64: max abs diff 8.55e-07, same class 90/90, accuracy 77/90, params 123

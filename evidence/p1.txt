@@ -1,0 +1,41 @@
+LIMITS {"maxRows":4096,"maxDimension":65536,"maxLayers":64,"maxParameters":1000000,"maxModelBytes":4194304,"maxBytes":67108864,"maxEpochs":1000,"maxTrainingWork":100000000}
+
+== backend wasm
+quickstart y=2x+1 on 1,2,3 -> [ 3, 5, 7 ]
+train y=2x: loss 14 -> 0.0000012164211504872127 predict(4)= 7.998400301256513
+ref cross-check Linear: max |wasm-ref| over 50 inputs = 8.88e-16
+ref cross-check ReLU: max |wasm-ref| over 50 inputs = 4.44e-16
+ref cross-check Tanh: max |wasm-ref| over 50 inputs = 8.88e-16
+ref cross-check Sigmoid: max |wasm-ref| over 50 inputs = 8.88e-16
+XOR sgd error: epochs must be an integer from 1 to 1000
+XOR adamw error: epochs must be an integer from 1 to 1000
+adv NaN input: rejected (RangeError: inputs must be finite)
+adv Infinity weight: rejected (RangeError: weights must be finite)
+adv wrong weight count: rejected (RangeError: invalid weights shape)
+adv layer shape mismatch: rejected (RangeError: layers must have adjacent dimensions)
+adv unknown activation: ACCEPTED -> object
+adv plain array input: rejected (TypeError: inputs must be a JS-owned, nonshared, nondetached Float64Array)
+adv use after dispose: rejected (Error: prepared model is disposed)
+adv huge model (2000x2000): rejected (RangeError: parameter count must be an integer from 1 to 1000000)
+adv training epochs over limit: rejected (RangeError: epochs must be an integer from 1 to 1000)
+bench 16-32-4 ReLU, 128-row batch: 1.51 M rows/s
+
+== backend wasm-simd
+quickstart y=2x+1 on 1,2,3 -> [ 3, 5, 7 ]
+train y=2x: loss 14 -> 0.0000012164211504872127 predict(4)= 7.998400301256513
+ref cross-check Linear: max |wasm-ref| over 50 inputs = 8.88e-16
+ref cross-check ReLU: max |wasm-ref| over 50 inputs = 4.44e-16
+ref cross-check Tanh: max |wasm-ref| over 50 inputs = 8.88e-16
+ref cross-check Sigmoid: max |wasm-ref| over 50 inputs = 8.88e-16
+XOR sgd error: epochs must be an integer from 1 to 1000
+XOR adamw error: epochs must be an integer from 1 to 1000
+adv NaN input: rejected (RangeError: inputs must be finite)
+adv Infinity weight: rejected (RangeError: weights must be finite)
+adv wrong weight count: rejected (RangeError: invalid weights shape)
+adv layer shape mismatch: rejected (RangeError: layers must have adjacent dimensions)
+adv unknown activation: ACCEPTED -> object
+adv plain array input: rejected (TypeError: inputs must be a JS-owned, nonshared, nondetached Float64Array)
+adv use after dispose: rejected (Error: prepared model is disposed)
+adv huge model (2000x2000): rejected (RangeError: parameter count must be an integer from 1 to 1000000)
+adv training epochs over limit: rejected (RangeError: epochs must be an integer from 1 to 1000)
+bench 16-32-4 ReLU, 128-row batch: 2.03 M rows/s

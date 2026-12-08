@@ -1,0 +1,118 @@
+{
+  "_id": "ruv-fann-wsp@0.2.1",
+  "_rev": "4-a0c161233dc552ff2c070f7e4f746151",
+  "name": "ruv-fann-wsp",
+  "dist-tags": {
+    "latest": "0.2.1"
+  },
+  "versions": [
+    "0.0.0-stage",
+    "0.1.0",
+    "0.2.0",
+    "0.2.1"
+  ],
+  "time": {
+    "created": "2026-11-10T18:15:45.036Z",
+    "modified": "2026-11-11T15:17:21.157Z",
+    "0.0.0-stage": "2026-11-10T18:15:45.036Z",
+    "0.1.0": "2026-11-10T18:17:00.861Z",
+    "0.2.0": "2026-11-10T20:49:15.361Z",
+    "0.2.1": "2026-11-11T15:17:20.652Z"
+  },
+  "bugs": {
+    "url": "https://github.com/ruvnet/ruv-FANN/issues"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/ruvnet/ruv-FANN/tree/main/packages/wsp#readme",
+  "keywords": [
+    "ruv-fann",
+    "weight-space-programming",
+    "neural-network",
+    "webassembly",
+    "wasm",
+    "model-editing",
+    "weight-patches",
+    "model-evaluation",
+    "javascript",
+    "typescript",
+    "nodejs",
+    "browser",
+    "gradient-free",
+    "activation-tracing",
+    "neuron-ablation",
+    "sensitivity-analysis",
+    "finite-differences",
+    "regression-testing",
+    "checkpoint",
+    "sha256",
+    "rollback",
+    "agentdb"
+  ],
+  "repository": {
+    "url": "git+https://github.com/ruvnet/ruv-FANN.git",
+    "type": "git",
+    "directory": "packages/wsp"
+  },
+  "description": "Bounded weight-space programming, real WASM activation traces, neuron ablation and numerical sensitivity",
+  "maintainers": [
+    "ruvnet <ruv@ruv.net>"
+  ],
+  "readmeFilename": "README.md",
+  "dist": {
+    "shasum": "164da2c58928f7313acb7dc696303efa8dab263e",
+    "tarball": "https://registry.npmjs.org/ruv-fann-wsp/-/ruv-fann-wsp-0.2.1.tgz",
+    "fileCount": 8,
+    "integrity": "sha512-UrldpThLqffNOyDc/zdZ61kYcclHXs4JACjIZiWq1g1+5lTDpp6LfNVVNDKv5waqQnqCzC68S4X7G1ieQCGNIw==",
+    "signatures": [
+      {
+        "sig": "MEQCIArn2MeU9KLIwSKUfo2Qp7XzTasW+ZT3BLhwqh562orpAiAVzepJCtoxhawXsQA1a6AFSTmQz5nG90GzPRRAL4XqVg==",
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+      },
+      {
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+        "sig": "MEUCIQC5mtMe8wR2rGzJCKjtQjIGrfnOJI2dQk0IgSIck4uNDAIgGbJAiJ72WrBsSELeju18kGPoozZaKi9XZJzodkcnc4Q="
+      }
+    ],
+    "attestations": {
+      "url": "https://registry.npmjs.org/-/npm/v1/attestations/ruv-fann-wsp@0.2.1",
+      "provenance": {
+        "predicateType": "https://slsa.dev/provenance/v1"
+      }
+    },
+    "unpackedSize": 53007
+  },
+  "main": "./src/index.js",
+  "type": "module",
+  "_from": "file:/home/runner/work/_temp/metadata-candidate/ruv-fann-wsp-0.2.1.tgz",
+  "types": "./src/index.d.ts",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "version": "0.2.1",
+  "_npmUser": "ruvnet <ruv@ruv.net>",
+  "_resolved": "/home/runner/work/_temp/metadata-candidate/ruv-fann-wsp-0.2.1.tgz",
+  "_integrity": "sha512-UrldpThLqffNOyDc/zdZ61kYcclHXs4JACjIZiWq1g1+5lTDpp6LfNVVNDKv5waqQnqCzC68S4X7G1ieQCGNIw==",
+  "_npmVersion": "11.19.1",
+  "directories": {},
+  "_nodeVersion": "24.22.1",
+  "dependencies": {
+    "ruv-fann": "0.1.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "_hasShrinkwrap": false,
+  "_npmOperationalInternal": {
+    "host": "s3://npm-registry-packages-npm-production",
+    "tmp": "tmp/ruv-fann-wsp_0.2.1_1794410240556_0.17299215522169664"
+  }
+}

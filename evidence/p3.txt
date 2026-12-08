@@ -1,0 +1,27 @@
+README XOR repair: accepted true baseline mse 0.5 candidate mse 0
+promoted revision 2
+patch with stale baseHash: rejected (patch baseHash does not match source model)
+promote same proposal twice: rejected (unknown, expired, or stale proposal)
+worsening patch evaluation.accepted = false [
+  'candidate MSE exceeds maxMSE',
+  'candidate MSE regression exceeds maxRegressionMSE',
+  'candidate max absolute error exceeds maxAbsoluteError'
+]
+promote failing proposal: rejected (proposal was not accepted by its evaluation policy)
+promote with wrong expectedRevision: rejected (stale expectedRevision)
+out-of-range index: rejected (edit index must be an integer in 0..1)
+duplicate location: rejected (duplicate edit location)
+extra field (topology change attempt): rejected (edit parameter must be weights or bias)
+snapshot defensive copy holds: true
+trace layer0 pre [
+  0,  0, -1, 1,
+  1, -1,  0, 0
+] act [
+  0, 0, 0, 1,
+  1, 0, 0, 0
+]
+ablate hidden 0: mse 0 -> 0.25 accepted false
+sensitivity central-finite-difference derivative 0 (analytic 0 at optimum)
+sensitivity at unrepaired model -0.49999999999994493 (analytic: 2/4*(0-1)*1 = -0.5)
+LLM prompt length 1645 chars; contains hash true
+fingerprint -0 == 0: true

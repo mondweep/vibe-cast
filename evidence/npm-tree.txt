@@ -1,0 +1,87 @@
+proj@1.0.0 /tmp/rf/proj
++-- ruv-fann-wsp@0.2.1
+| `-- ruv-fann@0.1.2
+|   `-- ruv-fann-wasm@0.1.2 deduped
+`-- ruv-fann@0.3.0
+  +-- agenticow@0.3.0
+  | `-- @ruvector/rvf-node@0.4.7
+  +-- ruv-fann-wasm@0.1.2
+  +-- ruv-fann-wsp-cloudflare@0.1.0
+  | +-- esbuild@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/aix-ppc64@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/android-arm@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/android-arm64@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/android-x64@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/darwin-arm64@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/darwin-x64@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/freebsd-arm64@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/freebsd-x64@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/linux-arm@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/linux-arm64@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/linux-ia32@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/linux-loong64@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/linux-mips64el@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/linux-ppc64@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/linux-riscv64@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/linux-s390x@0.28.2
+  | | +-- @esbuild/linux-x64@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/netbsd-arm64@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/netbsd-x64@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/openbsd-arm64@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/openbsd-x64@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/openharmony-arm64@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/sunos-x64@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/win32-arm64@0.28.2
+  | | +-- UNMET OPTIONAL DEPENDENCY @esbuild/win32-ia32@0.28.2
+  | | `-- UNMET OPTIONAL DEPENDENCY @esbuild/win32-x64@0.28.2
+  | +-- ruv-fann-wasm@0.1.2 deduped
+  | `-- ruv-fann-wsp@0.2.0
+  |   `-- ruv-fann@0.1.2
+  |     `-- ruv-fann-wasm@0.1.2 deduped
+  +-- ruv-fann-wsp-huggingface@0.1.0
+  | `-- ruv-fann-wsp@0.2.0
+  |   `-- ruv-fann@0.1.2
+  |     `-- ruv-fann-wasm@0.1.2 deduped
+  +-- ruv-fann-wsp-invariants@0.1.0
+  | +-- ruv-fann-wsp@0.2.0
+  | | `-- ruv-fann@0.1.2 deduped
+  | `-- ruv-fann@0.1.2
+  |   `-- ruv-fann-wasm@0.1.2 deduped
+  +-- ruv-fann-wsp-lifecycle@0.1.0
+  | `-- ruv-fann-wsp@0.2.0
+  |   `-- ruv-fann@0.1.2
+  |     `-- ruv-fann-wasm@0.1.2 deduped
+  +-- ruv-fann-wsp-loop@0.1.0
+  | +-- ruv-fann-wsp-invariants@0.1.0 deduped
+  | +-- ruv-fann-wsp-lifecycle@0.1.0 deduped
+  | +-- ruv-fann-wsp-swarm@0.1.0 deduped
+  | `-- ruv-fann-wsp@0.2.0
+  |   `-- ruv-fann@0.1.2
+  |     `-- ruv-fann-wasm@0.1.2 deduped
+  +-- ruv-fann-wsp-registry@0.1.0
+  | +-- UNMET OPTIONAL DEPENDENCY agentdb@3.10.0
+  | `-- ruv-fann-wsp@0.2.0
+  |   `-- ruv-fann@0.1.2
+  |     `-- ruv-fann-wasm@0.1.2 deduped
+  +-- ruv-fann-wsp-ruos@0.1.0
+  | `-- ruv-fann-wsp@0.2.0
+  |   `-- ruv-fann@0.1.2
+  |     `-- ruv-fann-wasm@0.1.2 deduped
+  +-- ruv-fann-wsp-search@0.1.0
+  | +-- ruv-fann-wsp@0.2.0
+  | | `-- ruv-fann@0.1.2 deduped
+  | `-- ruv-fann@0.1.2
+  |   `-- ruv-fann-wasm@0.1.2 deduped
+  +-- ruv-fann-wsp-swarm@0.1.0
+  | +-- ruv-fann-wsp-search@0.1.0 deduped
+  | `-- ruv-fann-wsp@0.2.0
+  |   `-- ruv-fann@0.1.2
+  |     `-- ruv-fann-wasm@0.1.2 deduped
+  +-- ruv-fann-wsp@0.2.0
+  | `-- ruv-fann@0.1.2
+  |   `-- ruv-fann-wasm@0.1.2 deduped
+  +-- ruvnet-constellation-contracts@0.1.0
+  +-- ruvnet-constellation-telemetry@0.1.0
+  `-- ruvnet-constellation@0.1.0
+    `-- ruvnet-constellation-contracts@0.1.0 deduped
+

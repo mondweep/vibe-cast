@@ -1,0 +1,16 @@
+activation "Gelu": f(-2,-0.5,0.5,2) = [ -0.0454, -0.1543, 0.3457, 1.9546 ]
+activation "relu": rejected undefined
+activation "Sigmoid": f(-2,-0.5,0.5,2) = [ 0.1192, 0.3775, 0.6225, 0.8808 ]
+activation "SigmoidSymmetric": f(-2,-0.5,0.5,2) = [ -0.964, -0.4621, 0.4621, 0.964 ]
+activation "Banana": rejected undefined
+activation "": rejected undefined
+XOR sgd seed 1: mse 0.254 -> 1.15e-4 out 0.01,0.99,0.99,0.01 SOLVED
+XOR sgd seed 2: mse 0.249 -> 1.43e-4 out 0.01,0.99,0.99,0.01 SOLVED
+XOR sgd seed 3: mse 0.250 -> 1.21e-4 out 0.00,0.99,0.99,0.01 SOLVED
+XOR sgd seed 4: mse 0.288 -> 1.21e-4 out 0.01,0.99,0.99,0.01 SOLVED
+XOR sgd seed 5: mse 0.307 -> 8.87e-5 out 0.01,0.99,0.99,0.01 SOLVED
+XOR adamw seed 1: mse 0.254 -> 3.64e-11 out 0.00,1.00,1.00,0.00 SOLVED
+XOR adamw seed 2: mse 0.249 -> 3.67e-11 out 0.00,1.00,1.00,0.00 SOLVED
+XOR adamw seed 3: mse 0.250 -> 3.63e-11 out 0.00,1.00,1.00,0.00 SOLVED
+XOR adamw seed 4: mse 0.288 -> 3.71e-11 out 0.00,1.00,1.00,0.00 SOLVED
+XOR adamw seed 5: mse 0.307 -> 1.73e-11 out 0.00,1.00,1.00,0.00 SOLVED

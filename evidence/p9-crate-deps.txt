@@ -1,0 +1,7 @@
+non-optional dep: getrandom {'version': '0.2', 'features': ['js']}
+non-optional dep: num-traits {'version': '0.2'}
+non-optional dep: rand {'version': '0.8', 'features': ['small_rng']}
+non-optional dep: rand_distr {'version': '0.4'}
+non-optional dep: thiserror {'version': '1.0'}
+files using std:: = 58, occurrences = 322
+#![no_std] attributes: 0

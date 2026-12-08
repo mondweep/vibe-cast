@@ -1,0 +1,2 @@
+npm error Failed to download
+npm error A complete log of this run can be found in: /root/.npm/_logs/2026-12-08T17_49_58_455Z-debug-0.log

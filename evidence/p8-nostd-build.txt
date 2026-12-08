@@ -1,0 +1,45 @@
+    Updating crates.io index
+     Locking 34 packages to latest compatible versions
+ Downloading crates ...
+  Downloaded unicode-ident v1.0.27
+  Downloaded rand_chacha v0.3.1
+  Downloaded cfg-if v1.0.5
+  Downloaded ppv-lite86 v0.2.21
+  Downloaded autocfg v1.5.1
+  Downloaded getrandom v0.2.17
+  Downloaded rand_core v0.6.4
+  Downloaded thiserror v1.0.69
+  Downloaded thiserror-impl v1.0.69
+  Downloaded quote v1.0.47
+  Downloaded num-traits v0.2.19
+  Downloaded proc-macro2 v1.0.107
+  Downloaded rand_distr v0.4.3
+  Downloaded rand v0.8.8
+  Downloaded libm v0.2.16
+  Downloaded syn v2.0.119
+  Downloaded zerocopy v0.8.66
+  Downloaded libc v0.2.191
+   Compiling zerocopy v0.8.66
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling cfg-if v1.0.5
+   Compiling quote v1.0.47
+   Compiling getrandom v0.2.17
+error[E0463]: can't find crate for `std`
+ --> /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/getrandom-0.2.17/src/error_impls.rs:1:1
+  |
+1 | extern crate std;
+  | ^^^^^^^^^^^^^^^^^ can't find crate
+  |
+  = note: the `riscv32imc-unknown-none-elf` target may not support the standard library
+
+error: target is not supported, for more information see: https://docs.rs/getrandom/#unsupported-targets
+   --> /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/getrandom-0.2.17/src/lib.rs:351:9
+    |
+351 | /         compile_error!("target is not supported, for more information see: \
+352 | |                         https://docs.rs/getrandom/#unsupported-targets");
+    | |________________________________________________________________________^
+
+For more information about this error, try `rustc --explain E0463`.
+error: could not compile `getrandom` (lib) due to 2 previous errors
+warning: build failed, waiting for other jobs to finish...

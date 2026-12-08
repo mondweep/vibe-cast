@@ -1,0 +1,124 @@
+    Updating crates.io index
+     Locking 41 packages to highest compatible versions
+ Downloading crates ...
+  Downloaded zmij v1.0.23
+  Downloaded itoa v1.0.19
+  Downloaded serde_json v1.0.157
+  Downloaded serde_derive v1.0.229
+  Downloaded serde_core v1.0.229
+  Downloaded serde v1.0.229
+  Downloaded memchr v2.8.4
+  Downloaded syn v3.0.10
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded addr2line v0.27.1
+  Downloaded adler2 v2.0.1
+  Downloaded cfg-if v1.0.4
+  Downloaded getopts v0.2.24
+  Downloaded rustc-literal-escaper v0.0.8
+  Downloaded rustc-demangle v0.1.28
+  Downloaded foldhash v0.2.0
+  Downloaded miniz_oxide v0.9.1
+  Downloaded memchr v2.8.3
+  Downloaded hashbrown v0.17.1
+  Downloaded gimli v0.34.0
+  Downloaded object v0.39.1
+   Compiling compiler_builtins v0.1.160 (/root/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/compiler-builtins/compiler-builtins)
+   Compiling core v0.0.0 (/root/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core)
+   Compiling libc v0.2.191
+   Compiling object v0.39.1
+   Compiling std v0.0.0 (/root/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/std)
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling zerocopy v0.8.66
+   Compiling autocfg v1.5.1
+   Compiling serde_core v1.0.229
+   Compiling libm v0.2.16
+   Compiling num-traits v0.2.19
+   Compiling zmij v1.0.23
+   Compiling syn v3.0.10
+   Compiling syn v2.0.119
+   Compiling thiserror v1.0.69
+   Compiling serde v1.0.229
+   Compiling serde_json v1.0.157
+   Compiling serde_derive v1.0.229
+   Compiling thiserror-impl v1.0.69
+   Compiling rustc-std-workspace-core v1.99.0 (/root/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/rustc-std-workspace-core)
+   Compiling alloc v0.0.0 (/root/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc)
+   Compiling adler2 v2.0.1
+   Compiling memchr v2.8.3
+   Compiling unwind v0.0.0 (/root/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/unwind)
+   Compiling cfg-if v1.0.4
+   Compiling rustc-demangle v0.1.28
+   Compiling rustc-literal-escaper v0.0.8
+   Compiling rustc-std-workspace-alloc v1.99.0 (/root/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/rustc-std-workspace-alloc)
+   Compiling panic_unwind v0.0.0 (/root/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/panic_unwind)
+   Compiling panic_abort v0.0.0 (/root/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/panic_abort)
+   Compiling gimli v0.34.0
+   Compiling hashbrown v0.17.1
+   Compiling miniz_oxide v0.9.1
+   Compiling std_detect v0.1.5 (/root/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/std_detect)
+   Compiling addr2line v0.27.1
+error[E0609]: no field `st_mtime` on type `libc::stat`
+   --> /root/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/std/src/sys/fs/unix.rs:596:35
+    |
+596 |         SystemTime::new(self.stat.st_mtime as i64, 0)
+    |                                   ^^^^^^^^ unknown field
+    |
+help: a field with a similar name exists
+    |
+596 -         SystemTime::new(self.stat.st_mtime as i64, 0)
+596 +         SystemTime::new(self.stat.st_mtim as i64, 0)
+    |
+
+error[E0609]: no field `st_atime` on type `libc::stat`
+   --> /root/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/std/src/sys/fs/unix.rs:636:35
+    |
+636 |         SystemTime::new(self.stat.st_atime as i64, 0)
+    |                                   ^^^^^^^^ unknown field
+    |
+help: a field with a similar name exists
+    |
+636 -         SystemTime::new(self.stat.st_atime as i64, 0)
+636 +         SystemTime::new(self.stat.st_atim as i64, 0)
+    |
+
+error[E0609]: no field `st_atime` on type `&libc::stat`
+  --> /root/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/std/src/os/espidf/fs.rs:89:36
+   |
+89 |         self.as_inner().as_inner().st_atime as i64
+   |                                    ^^^^^^^^ unknown field
+   |
+help: a field with a similar name exists
+   |
+89 -         self.as_inner().as_inner().st_atime as i64
+89 +         self.as_inner().as_inner().st_atim as i64
+   |
+
+error[E0609]: no field `st_mtime` on type `&libc::stat`
+  --> /root/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/std/src/os/espidf/fs.rs:95:36
+   |
+95 |         self.as_inner().as_inner().st_mtime as i64
+   |                                    ^^^^^^^^ unknown field
+   |
+help: a field with a similar name exists
+   |
+95 -         self.as_inner().as_inner().st_mtime as i64
+95 +         self.as_inner().as_inner().st_mtim as i64
+   |
+
+error[E0609]: no field `st_ctime` on type `&libc::stat`
+   --> /root/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/std/src/os/espidf/fs.rs:101:36
+    |
+101 |         self.as_inner().as_inner().st_ctime as i64
+    |                                    ^^^^^^^^ unknown field
+    |
+help: a field with a similar name exists
+    |
+101 -         self.as_inner().as_inner().st_ctime as i64
+101 +         self.as_inner().as_inner().st_ctim as i64
+    |
+
+For more information about this error, try `rustc --explain E0609`.
+error: could not compile `std` (lib) due to 5 previous errors

@@ -1,0 +1,6 @@
+https://github.com/npm/attestation/tree/main/specs/publish/v0.1
+{}
+""
+https://slsa.dev/provenance/v1
+{"workflow": {"ref": "refs/heads/main", "repository": "https://github.com/ruvnet/ruv-FANN", "path": ".github/workflows/protected-toolkit-release.yml"}}
+[{"uri": "git+https://github.com/ruvnet/ruv-FANN@refs/heads/main", "digest": {"gitCommit": "56dd158757751ae7d036f9379003c205994fdea7"}}]

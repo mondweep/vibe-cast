@@ -1,0 +1,6 @@
+split 1: 43/45
+split 2: 41/45
+split 3: 42/45
+split 4: 44/45
+split 5: 42/45
+mean held-out accuracy 94.22% (site claims 96.00% with its own protocol)
